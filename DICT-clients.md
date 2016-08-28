@@ -1,7 +1,3 @@
----
-title: DICT clients
----
-
 This page lists only selected clients; for the full list, see the [DICT wiki](http://www.dict.org/w/software/software).
 
 You might also like to have a look at the web interface of the University Of

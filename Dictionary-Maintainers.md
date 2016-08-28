@@ -1,7 +1,3 @@
----
-title: Dictionary maintainers
----
-
 Adopt a dictionary!
 -------------------
 

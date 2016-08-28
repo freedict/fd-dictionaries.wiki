@@ -1,7 +1,3 @@
----
-title: Main Page
----
-
 # Welcome to the wiki of the [FreeDict project](http://freedict.org)
 
 After the conversion to [TEI P5](http://www.tei-c.org/Guidelines/P5/), the

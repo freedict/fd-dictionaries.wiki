@@ -1,8 +1,3 @@
----
-title: Inconsistencies with ISO 639-3
-permalink: /Inconsistencies_with_ISO_639-3/
----
-
 Inconsistencies between symbols used by Freedict and those of ISO 639-3
 -----------------------------------------------------------------------
 

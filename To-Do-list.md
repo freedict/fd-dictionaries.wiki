@@ -1,8 +1,3 @@
----
-title: To-Do list
-permalink: /To-Do_list/
----
-
 An informal and messy list of things to do. May be used for quick notes before they are ripe enough to be entered into the project tracker
 
 To-Dos proper

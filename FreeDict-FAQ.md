@@ -1,7 +1,3 @@
----
-title: FreeDict FAQ
----
-
 How can I access your dictionaries?
 ---------------------------------------------
 

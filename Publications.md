@@ -1,7 +1,3 @@
----
-title: Publications
-permalink: /Publications/
----
 
 -   Bański, Piotr. 2010. [Setting data free – on two open-content, data-sharing, TEI-related projects](http://octc.sourceforge.net/papers/Banski-CLARIN-2010.pdf). Proceedings of the [CLARIN LRT standards](http://www.clarin.eu/events/lrt-standards-workshop) workshop, part of LREC-2010.
 -   De Pauw, Guy, de Schryver, Gilles-Maurice and Peter W. Wagacha. 2010. [A Corpus-based Survey of Four Electronic Swahili–English Bilingual Dictionaries](http://tshwanedje.com/publications/SwaEDs.pdf). *Lexikos 19*: 340–352.
