@@ -9,7 +9,7 @@ Currently only one output format is supported: the dict format. All you need is
 a dictionary program understanding it. You can find the list of dict clients and
 dictionary programs [[here|DICT-clients]].
 
-There's also a [list of Freedict servers](http://luetzschena-stahmeln.de/dictd/index.php?freedictonly) is available, where you can find those which offer web front-ends. The one with the most up-to-date dictionaries from _FreeDict_ can be found on <http://dict.uni-leipzig.de/dictd>.
+There's also a [list of Freedict servers](http://luetzschena-stahmeln.de/dictd/index.php?freedictonly), where you can find those which offer web front-ends. The one with the most up-to-date dictionaries from _FreeDict_ can be found on <http://dict.uni-leipzig.de/dictd>.
 
 How do I get all the dictionaries from the Git repository onto my machine?
 --------------------------------------------------------------------------
@@ -46,7 +46,7 @@ FreeDict uses [ISO 639-3](http://www.sil.org/iso639-3/codes.asp) language codes 
 I want to contribute to the project. What can I do?
 --------------------------------------------------
 
-Great news :-). Now, the first thing that will never hurt is to announce your plans on [Freedict-beta](https://lists.sourceforge.net/lists/.../freedict-beta), the project mailing list. The next step depends on a lot of issues, here are a few possibilities:
+Great news :-). Now, the first thing that will never hurt is to announce your plans on [Freedict-beta](https://lists.sourceforge.net/lists/listinfo/freedict-beta), the project mailing list. The next step depends on a lot of issues, here are a few possibilities:
 
 ### I have access to an interesting dictionary in a different format
 
