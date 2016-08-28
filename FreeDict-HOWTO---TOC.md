@@ -1,0 +1,57 @@
+---
+title: FreeDict HOWTO - Table Of Contents
+---
+
+Table of Contents
+-----------------
+
+-   [Introduction](FreeDict_HOWTO_-_0)
+-   Part I. Basic Requirements
+
+    This part describes the basic requirements for inclusion in the FreeDict Project. Before we can accept a dictionary, we ask that it meets a common set of specifications. This section gives an overview of those requirements. Essentially, a dictionary must meet clear copyright and licensing guidelines and must be presented in a particular XML format.
+
+    -   [1. Licensing and Copyright](FreeDict_HOWTO_-_1)
+    -   [2. XML Markup](FreeDict_HOWTO_-_2)
+    -   [3. Unicode](FreeDict_HOWTO_-_3)
+-   Part II. Constructing a translating dictionary
+    -   [4. Installing the TEI DTDs](FreeDict_HOWTO_-_4)
+    -   [5. Writing a FreeDict Dictionary](FreeDict_HOWTO_-_5)
+    -   [6. Writing Text Encoding Initiative XML files](FreeDict_HOWTO_-_6)
+    -   [7. The Dictd Approach](FreeDict_HOWTO_-_7)
+-   Part III. FreeDict Build System and Submitting New Dictionaries
+
+    As soon as you have got a dictionary database fulfilling the requirements
+    for inclusion into FreeDict, you can read now about the steps and
+    background to get your dictionary into FreeDict.
+
+    -   [8. FreeDict Build System](FreeDict_HOWTO_-_8)
+    -   [9. FreeDict Version Control](FreeDict_HOWTO_-_9)
+-   Part IV. Developer's toolkit
+
+    <small>Here we outline the tools needed or useful for building, editing and maintaining translating dictionaries.</small>
+
+    <small>Most scripts and stylesheets mentioned in the following chapters can be found in the [tools module in the CVS repository](http://cvs.sourceforge.net/viewcvs.py/freedict/tools/) of the FreeDict project.</small>
+
+    -   [10. Editing TEI XML](FreeDict_HOWTO_-_10)
+    -   [11. Validating TEI dictionaries](FreeDict_HOWTO_-_11)
+    -   [12. Converting Into TEI format](FreeDict_HOWTO_-_12)
+    -   [13. Supported And Unsupported Platforms](FreeDict_HOWTO_-_13)
+    -   [14. Stylesheets](FreeDict_HOWTO_-_14)
+About the document
+------------------
+
+This document describes how to build, install and improve FreeDict project dictionaries. It is aimed at developers rather than end users and was written from the point of view of a GNU/Linux based platform. Generally the information should be portable across any open operating system. The approach is reasonably comprehensive. Information is given on installation issues, XML basics, editor selection/setup, developer tools etc.
+
+Epigram
+-------
+
+The bait is the means to get the fish where you want it,
+catch the fish and you forget the bait.
+The snare is the means to get the rabbit where you want it,
+catch the rabbit and forget the snare.
+Words are the means to get the idea where you want it,
+catch on to the idea and you forget about the words.
+ Where shall I find a man who forgets about words, and have a word with him?
+
+Chuang Tzu
+
