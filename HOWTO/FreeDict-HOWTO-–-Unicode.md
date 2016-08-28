@@ -1,9 +1,5 @@
----
-title: FreeDict HOWTO - Unicode
----
-
-Chapter 3: Unicode
-============
+Unicode
+=======
 
 [[__TOC__]]
 

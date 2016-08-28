@@ -12,7 +12,7 @@ Table of Contents
     <!-- careful, the dashes are not the ascii hypens, but some unicode dash; otherwise GitHub will swallow them -->
     -   [[1. Licensing And Copyright|FreeDict-HOWTO-–-Licensing-And-Copyright]]
     -   [[2. XML Markup|FreeDict HOWTO – XML Markup]]
-    -   [3. Unicode](FreeDict_HOWTO_-_3)
+    -   [[3. Unicode|FreeDict-HOWTO-–-Unicode]]
 -   Part II. Constructing a translating dictionary
     -   [4. Installing the TEI DTDs](FreeDict_HOWTO_-_4)
     -   [5. Writing a FreeDict Dictionary](FreeDict_HOWTO_-_5)
