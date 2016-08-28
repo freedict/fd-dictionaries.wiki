@@ -1,6 +1,5 @@
----
-title: FreeDict HOWTO - Table Of Contents
----
+This document describes how to build, install and improve FreeDict project dictionaries. It is aimed at developers rather than end users and was written from the point of view of a GNU/Linux based platform. Generally the information should be portable across any open operating system. The approach is reasonably comprehensive. Information is given on installation issues, XML basics, editor selection/setup, developer tools etc.
+
 
 Table of Contents
 -----------------
@@ -37,11 +36,6 @@ Table of Contents
     -   [12. Converting Into TEI format](FreeDict_HOWTO_-_12)
     -   [13. Supported And Unsupported Platforms](FreeDict_HOWTO_-_13)
     -   [14. Stylesheets](FreeDict_HOWTO_-_14)
-About the document
-------------------
-
-This document describes how to build, install and improve FreeDict project dictionaries. It is aimed at developers rather than end users and was written from the point of view of a GNU/Linux based platform. Generally the information should be portable across any open operating system. The approach is reasonably comprehensive. Information is given on installation issues, XML basics, editor selection/setup, developer tools etc.
-
 Epigram
 -------
 
