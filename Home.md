@@ -24,7 +24,7 @@ The most frequently asked question is probably:
 Getting Started
 --------------
 
--   **[[FreeDict HOWTO|FreeDict-HOWTO]]** - a bottom-up guide to learn about FreeDict and its technology
+-   **[[FreeDict HOWTO|HOWTO/FreeDict-HOWTO]]** - a bottom-up guide to learn about FreeDict and its technology
 -   [Freedict-beta](https://lists.sourceforge.net/lists/listinfo/freedict-beta) – the project mailing list; any questions should go there
 -   [The release page](https://sourceforge.net/projects/freedict/files/)
 -   [[Publications and presentations|Publications]] concerning the project
