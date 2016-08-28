@@ -1,9 +1,5 @@
----
-title: FreeDict HOWTO - XML Markup
----
-
-Chapter 2: XML Markup
-============================
+XML Markup
+==========
 
 FreeDict dictionaries are marked up using the XML version of the [Text Encoding Initiative](https://de.wikipedia.org/wiki/Text_Encoding_Initiative), [Chapter 9 (Dictionaries)](http://www.tei-c.org/release/doc/tei-p5-doc/en/html/DI.html). This format has been widely adopted throughout the linguistics community and can serve both as base for human-readable dictionaries as well as machine-readable corpora.
 
