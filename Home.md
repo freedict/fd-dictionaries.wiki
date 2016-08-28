@@ -22,7 +22,8 @@ Regarding the usage of dictionaries, the following is planned:
 MFAQ
 ----
 
-The most frequently asked question is probably: *how can I access those dictionaries of yours?!* Please see the [relevant FAQ entry](/FreeDict-FAQ#How-can-I-access-those-dictionaries-of-yours.3F "wikilink").
+The most frequently asked question is probably: 
+[["How can I access these dictionaries?"|FreeDict-FAQ#How-can-I-access-those-dictionaries-of-yours]]. This and a few more questions are answered in your [[FAQ|FreeDict-FAQ]].
 
 Contents
 --------
