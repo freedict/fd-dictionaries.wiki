@@ -23,12 +23,12 @@ MFAQ
 ----
 
 The most frequently asked question is probably: 
-[["How can I access these dictionaries?"|FreeDict-FAQ#How-can-I-access-those-dictionaries-of-yours]]. This and a few more questions are answered in your [[FAQ|FreeDict-FAQ]].
+[["How can I access your dictionaries?"|FreeDict-FAQ#user-content-how-can-i-access-your-dictionaries]]. This and and many more questions are answered in the [[FAQ|FreeDict-FAQ]].
 
 Contents
 --------
 
--   **[FreeDict HOWTO](/FreeDict_HOWTO_-_TOC "wikilink")**
+-   **[[FreeDict HOWTO]]**
 -   [Freedict-beta](https://lists.sourceforge.net/lists/.../freedict-beta) – the project mailing list; any questions should go there
 -   [The release page](https://sourceforge.net/projects/freedict/files/)
 -   [Publications and presentations](/Publications "wikilink") concerning the project
