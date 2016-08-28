@@ -28,7 +28,7 @@ The most frequently asked question is probably:
 Getting Started
 --------------
 
--   **[[FreeDict HOWTO|freedict-howto]]** - a bottom-up guide to learn about FreeDict and its technology
+-   **[[FreeDict HOWTO|FreeDict-HOWTO]]** - a bottom-up guide to learn about FreeDict and its technology
 -   [Freedict-beta](https://lists.sourceforge.net/lists/listinfo/freedict-beta) – the project mailing list; any questions should go there
 -   [The release page](https://sourceforge.net/projects/freedict/files/)
 -   [[Publications and presentations|Publications]] concerning the project
@@ -41,11 +41,12 @@ Where else to go
 -   The FreeDict homepage, <http://www.freedict.org/>
 -   The GitHub page <https://github.com/freedict>
 -   The Debian package site with a list of all available FreeDict dictionaries
-    in Debian <https://packages.debian.org/source/freedict>
+    in Debian, and in fact in Ubuntu as well: <https://packages.debian.org/source/freedict>
+-   a very short list of DICT [[servers|DICT-servers]] and [[clients|DICT-clients]] (see the DICT wiki for more)
 -   [The DICT wiki](http://www.dict.org/w/start)
--   a very short list of DICT [servers](/dict_servers "wikilink") and [clients](/dict_clients "wikilink") (see the DICT wiki for more)
 -   The [TEI Guidelines](http://www.tei-c.org/Guidelines/)
 
 ------------------------------------------------------------------------
 
 Please bear in mind that our home page is located at [freedict.<span style="color:red">org</span>](http://freedict.org/). We have no affiliation with sites represented by addresses with other suffixes.  Some of them are meant to make a buck by luring people and showing them a lot of advertisements, but this is not our doing, this is just the nature of some humans.
+
