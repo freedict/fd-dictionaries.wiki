@@ -4,7 +4,7 @@ This document describes how to build, install and improve FreeDict project dicti
 Table of Contents
 -----------------
 
--   [Introduction](FreeDict_HOWTO_-_0)
+-   [[Introduction|FreeDict-HOWTO---Introduction]]
 -   Part I. Basic Requirements
 
     This part describes the basic requirements for inclusion in the FreeDict Project. Before we can accept a dictionary, we ask that it meets a common set of specifications. This section gives an overview of those requirements. Essentially, a dictionary must meet clear copyright and licensing guidelines and must be presented in a particular XML format.
