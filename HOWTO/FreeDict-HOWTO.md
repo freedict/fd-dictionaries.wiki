@@ -10,7 +10,7 @@ Table of Contents
     This part describes the basic requirements for inclusion in the FreeDict Project. Before we can accept a dictionary, we ask that it meets a common set of specifications. This section gives an overview of those requirements. Essentially, a dictionary must meet clear copyright and licensing guidelines and must be presented in a particular XML format.
 
     <!-- careful, the dashes are not the ascii hypens, but some unicode dash; otherwise GitHub will swallow them -->
-    -   [1. Licensing and Copyright](FreeDict_HOWTO_-_1)
+    -   [[1. Licensing And Copyright|FreeDict-HOWTO-–-Licensing-And-Copyright]]
     -   [[2. XML Markup|FreeDict HOWTO – XML Markup]]
     -   [3. Unicode](FreeDict_HOWTO_-_3)
 -   Part II. Constructing a translating dictionary

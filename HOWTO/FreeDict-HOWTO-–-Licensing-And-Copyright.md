@@ -1,9 +1,5 @@
----
-title: FreeDict HOWTO - Licensing And Copyright
----
-
-Chapter 1: Licensing and Copyright
-==================================
+Licensing and Copyright
+=======================
 
 The FreeDict project including all content, documentation and tools is Free Software. Any dictionary to be considered for archiving and release by this project must first be Free, Open Source Software (or free and open data).
 
