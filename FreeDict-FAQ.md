@@ -1,12 +1,13 @@
 ---
 title: FreeDict FAQ
-permalink: /FreeDict_FAQ/
 ---
 
-How can I access those dictionaries of yours?
+How can I access your dictionaries?
 ---------------------------------------------
 
-Currently only one output format is supported: the dict format. All you need is a dictionary program understanding it. You can find the list of dict clients and dictionaries programs [here](DICT_clients).
+Currently only one output format is supported: the dict format. All you need is
+a dictionary program understanding it. You can find the list of dict clients and
+dictionary programs [[here|DICT-clients]].
 
 There's also a [list of Freedict servers](http://luetzschena-stahmeln.de/dictd/index.php?freedictonly) is available, where you can find those which offer web front-ends. The one with the most up-to-date dictionaries from _FreeDict_ can be found on <http://dict.uni-leipzig.de/dictd>.
 
@@ -61,7 +62,8 @@ Contact us on the list, please :-) And we'll move on from there.
 
 ### I want to expand/change/fix an existing dictionary
 
-Again, the list is a good place to begin. Also, please have a look at the header section of the dictionary, where you may find information on the current developer and their contact details. You can view the header, along with other accompanying documents (e.g. AUTHORS, ChangeLog, etc.) in the [web SVN browser](http://freedict.svn.sourceforge.net/viewvc/freedict/trunk/) -- this is much better than downloading a distribution, because it may happen that some work is being carried out on a dictionary that has not yet been released as a new version. (If the SVN page doesn't come up, please wait some five minutes and retry.) We also have a separate page listing the [dictionary maintainers](/dictionary_maintainers) -- you might want to see if someone has already registered their interest in the given language pair and possibly team up with them.
+Again, the list is a good place to begin. Also, please have a look at the header section of the dictionary, where you may find information on the current developer and their contact details. You can view the header, along with other accompanying documents (e.g. AUTHORS, ChangeLog, etc.) in the [GitHub web view](https://github.com/freedict/fd-dictionaries) -- this is much better than downloading a distribution, because it may happen that some work is being carried out on a dictionary that has not yet been released as a new version.
+We also have a separate page listing the [dictionary maintainers](/dictionary_maintainers) -- you might want to see if someone has already registered their interest in the given language pair and possibly team up with them.
 
 Is this a lexicographic project?
 --------------------------------
@@ -167,7 +169,7 @@ Initially, it's OK to keep the equivalents inside `<def>`, and it's OK to separa
          </sense>
     </entry>
 
-And if you want to move past this stage, please contact the [Freedict-beta](https://lists.sourceforge.net/lists/.../freedict-beta) list, so that we can talk about that. While we adhere to the schema documented in [ch. 9 of the TEI Guidelines](http://www.tei-c.org/release/doc/tei-p5-doc/en/html/DI.html), there are some constraints on what out conversion tools can digest. (BTW, above, I assumed that there is a `xml:id="eng"` attribute on the `<body>`; it is also a good idea to keep one `<pos>` per entry, and treat pairs such as the English verb and noun <i>record</i> as separate; if you need to handle this differently, do contact the mailing list).
+And if you want to move past this stage, please contact the [Freedict-beta mailing list](https://lists.sourceforge.net/lists/listinfo/freedict-beta), so that we can talk about that. While we adhere to the schema documented in [ch. 9 of the TEI Guidelines](http://www.tei-c.org/release/doc/tei-p5-doc/en/html/DI.html), there are some constraints on what out conversion tools can digest. (BTW, above, I assumed that there is a `xml:id="eng"` attribute on the `<body>`; it is also a good idea to keep one `<pos>` per entry, and treat pairs such as the English verb and noun `<i>`record</i> as separate; if you need to handle this differently, do contact the mailing list).
 
 What is the minimal header allowed by the TEI?
 ----------------------------------------------

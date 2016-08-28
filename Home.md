@@ -23,7 +23,7 @@ MFAQ
 ----
 
 The most frequently asked question is probably: 
-[["How can I access your dictionaries?"|FreeDict-FAQ#user-content-how-can-i-access-your-dictionaries]]. This and and many more questions are answered in the [[FAQ|FreeDict-FAQ]].
+[["How can I access your dictionaries?"|FreeDict-FAQ#user-content-how-can-i-access-your-dictionaries]]. This and many more questions are answered in the [[FAQ|FreeDict-FAQ]].
 
 Getting Started
 --------------
