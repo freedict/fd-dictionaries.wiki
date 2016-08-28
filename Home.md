@@ -1,6 +1,5 @@
 ---
 title: Main Page
-permalink: /Main_Page/
 ---
 
 # Welcome to the wiki of the [FreeDict project](http://freedict.org)
@@ -23,7 +22,7 @@ Regarding the usage of dictionaries, the following is planned:
 MFAQ
 ----
 
-The most frequently asked question is probably: *how can I access those dictionaries of yours?!* Please see the [relevant FAQ entry](/FreeDict_FAQ#How_can_I_access_those_dictionaries_of_yours.3F "wikilink").
+The most frequently asked question is probably: *how can I access those dictionaries of yours?!* Please see the [relevant FAQ entry](/FreeDict-FAQ#How-can-I-access-those-dictionaries-of-yours.3F "wikilink").
 
 Contents
 --------
