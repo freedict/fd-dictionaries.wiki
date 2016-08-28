@@ -6,8 +6,9 @@ How can I access your dictionaries?
 ---------------------------------------------
 
 Currently only one output format is supported: the dict format. All you need is
-a dictionary program understanding it. You can find the list of dict clients and
-dictionary programs [[here|DICT-clients]].
+a dictionary program understanding it. We have a short list of [[DICT
+clients|DICT-clients]] and
+[[DICT servers|DICT-servers]].
 
 There's also a [list of Freedict servers](http://luetzschena-stahmeln.de/dictd/index.php?freedictonly), where you can find those which offer web front-ends. The one with the most up-to-date dictionaries from _FreeDict_ can be found on <http://dict.uni-leipzig.de/dictd>.
 
@@ -63,7 +64,8 @@ Contact us on the list, please :-) And we'll move on from there.
 ### I want to expand/change/fix an existing dictionary
 
 Again, the list is a good place to begin. Also, please have a look at the header section of the dictionary, where you may find information on the current developer and their contact details. You can view the header, along with other accompanying documents (e.g. AUTHORS, ChangeLog, etc.) in the [GitHub web view](https://github.com/freedict/fd-dictionaries) -- this is much better than downloading a distribution, because it may happen that some work is being carried out on a dictionary that has not yet been released as a new version.
-We also have a separate page listing the [dictionary maintainers](/dictionary_maintainers) -- you might want to see if someone has already registered their interest in the given language pair and possibly team up with them.
+We also have a separate page listing the
+[dictionary maintainers](http://freedict.org/de/list.html).
 
 Is this a lexicographic project?
 --------------------------------
@@ -378,10 +380,10 @@ How else can I help?
 
 In many ways. You can for example make sure to tell us about any mistake or inconsistency in the FAQ or in the HOWTO that you notice. Even a typo counts.
 
-In general, issues are best reported at our [issues
-page](https://github.com/freedict/fd-dictionaries/issues, but it doesn't hurt to
-notify us at our [mailing
-list](https://lists.sourceforge.net/lists/listinfo/freedict-beta).
+In general, issues are best reported at our
+[issues page](https://github.com/freedict/fd-dictionaries/issues, but it doesn't hurt to
+notify us at our
+[mailing list](https://lists.sourceforge.net/lists/listinfo/freedict-beta).
 
 
 Similarly with the dictionaries themselves. We'll be grateful for error reports. With omissions it's a bit different: if you suggest a new translation and provide a means for us to verify it (just in case -- let's say it's a prank-avoidance mechanism), it can surely be added within hours or days. If you just complain about some word missing, the procedure becomes more difficult and may take a long time to complete. Still, the project trackers are the best way to get such reports to us.

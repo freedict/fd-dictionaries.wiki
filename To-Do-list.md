@@ -21,15 +21,16 @@ To-Dos proper
 -   project
 -   introduce changes for OLAC
 -   restrict the ODD further (hmm, create a higher level ODD, that is... enumerate @type for cit ("dicteg", "trans"?), types of notes(?), etc.)
--   think of setting up an ontology for grammatical stuff, either GOLD or (perhaps easier?) ISOCat (see [a proposal](http://freedict.svn.sourceforge.net/viewvc/freedict/trunk/shared/FreeDict_ontology.xml))
--   look at the TEI2stardict stuff for Sebastian (done: I don't think I want to continue talking to them, let someone else take over -PB)
--   keep bugging Michael about switching to XSLT 2.0...
--   implement symlinks to schemas and such at last (?) -- but some software (oXygen) doesn't understand symlinks (post in oXygen forums); this is **important**, because otherwise we'll have to update stuff by hand from [shared/](http://freedict.svn.sourceforge.net/viewvc/freedict/trunk/shared/)
--   post at least some of this list to the tracker...
+-   think of setting up an ontology for grammatical stuff, either GOLD or (perhaps easier?) ISOCat (see [a proposal](https://github.com/freedict/fd-dictionaries/blob/master/shared/FreeDict_ontology.xml))
+-   look at other dictionary formats
+    -   StarDict people seemed not interested in cooperation
+    -   SimiDic: hard to get contact to developers
+-   consider the switch to XSLT 2.0 for the style sheets
+    -2016: no full and free open-source implementation available
+-   implement symlinks to schemas and such at last (?) -- but some software (oXygen) doesn't understand symlinks (post in oXygen forums); this is **important**, because otherwise we'll have to update stuff by hand from [shared/](https://github.com/freedict/fd-dictionaries/tree/master/shared)
+-   post at least some of this list to the issue tracker...
 -   don't forget about the idea of getting rid of the "Maintainer" field from dictionary headers
--   rename the non-ISO-named packages (consulting Kęstutis about the timing, do all of them at the same time, when it's convenient for him to grab the renamed packages for packaging) \[being done\]
--   ask Kevin again whether to deprecate or rename wel (whether Kevin's cym is independent and should be versioned separately) --&gt; Kevin suggests deprecation \[ok, deleting them\]
--   modify gender symbols to be more readable than e.g. <n m> (<n masc> seems better), e.g. in [Khasi-English](https://freedict.svn.sourceforge.net/svnroot/freedict/trunk/kha-eng/kha-eng.tei)
+-   modify gender symbols to be more readable than e.g. `<n m>` (`<n masc>` seems better), e.g. in [Khasi-English](https://github.com/freedict/fd-dictionaries/tree/master/kha-eng)
 
 ### Open Issues From TEI P5-P5 migration
 notes written during the switch to TEI-P5
@@ -37,10 +38,9 @@ notes written during the switch to TEI-P5
 -   use the xml:lang codes: for the source language, target language and the metalanguage
 -   introduce the header plug-in to the ontology interface
 -   there are still brackets used in some of them (kha-deu, but also others)
--   some equivalents are back to the stage from before Michael's second, rolled-back Ergane import: they are lacking spaces: use the hidden databases to straighten out the equivalents (that is surely not a violation of their license, whatever it is now)
--   in those databases, sometimes multi-word entry words are trimmed -- make sure to fix that, too
--   talk to Ergane about re-licensing of either the old databases to us (so that they can be un-rolled-back \[unrollbacked ? :-)\]) or their current databases
--   some equivalents are repeated
+-   Ergane dictionaries:
+    -   some multi-word entry words are trimmed -- make sure to fix that, too
+    -   some equivalents are repeated
 -   some English pronunciation info is suboptimal or just wrong; stress marks are missing, too; possibly, use the English-Polish dictionary as the template, or go for something else that is standard.
 -   the distribution of equivalents across senses or just cits within a single sense may sometimes be odd (this is a general lexicographic issue)
 -   possible task: sensible reversal of an existing monodirectional dictionary
