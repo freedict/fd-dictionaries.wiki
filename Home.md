@@ -31,9 +31,9 @@ Getting Started
 -   **[[FreeDict HOWTO|freedict-howto]]** - a bottom-up guide to learn about FreeDict and its technology
 -   [Freedict-beta](https://lists.sourceforge.net/lists/listinfo/freedict-beta) – the project mailing list; any questions should go there
 -   [The release page](https://sourceforge.net/projects/freedict/files/)
--   [[Publications and presentations|publications-ans]] concerning the project
--   **[[Adopt a dictionary|dictionary-maintainers]]** – a new community programme for those who care about neglected dictionaries!
--   [[To Do list|to-do-list]]
+-   [[Publications and presentations|Publications]] concerning the project
+-   **[[Adopt a dictionary|Dictionary-Maintainers]]** – a community programme for those who care about neglected dictionaries!
+-   [[To Do list|To-Do-list]]
 
 Where else to go
 ----------------
