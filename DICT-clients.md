@@ -1,6 +1,5 @@
 ---
 title: DICT clients
-permalink: /DICT_clients/
 ---
 
 This page lists only selected clients; for the full list, see the [DICT wiki](http://www.dict.org/w/software/software).
@@ -30,6 +29,6 @@ Leipzig: <http://dict.uni-leipzig.de/dictd?Form=dict3&Database=lat-deu>
 
 **See also:**
 
--   [dict servers](/DICT_servers "wikilink")
+-   [[DICT servers|DICT-servers]]
 -   [DICT wiki software page](http://www.dict.org/w/software/software)
 
