@@ -1,7 +1,7 @@
 Unicode
 =======
 
-[[_TOC_]]
+<!-- [[_TOC_]] -->
 
 From the Unicode HOWTO
 ----------------------

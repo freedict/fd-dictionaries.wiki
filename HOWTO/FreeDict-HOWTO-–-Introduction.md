@@ -1,7 +1,3 @@
----
-title: FreeDict HOWTO - Introduction
----
-
 Introduction
 ============
 

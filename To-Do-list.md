@@ -5,7 +5,10 @@ To-Dos proper
 
 ### Wiki
 
--   MFAQ: add the non-server method of access (Open Dict)
+-   MFAQ: add the non-server method of access (GoldenDict)
+-   check whether `[[_TOC_]]` is supported in GitHub wikis and use them for the
+    HOWTO chapters
+-   update Chapter 4
 -   modify the maintainer list (see the maintainers issue)
 -   add information on using SVN (HOWTO, FAQ)
 

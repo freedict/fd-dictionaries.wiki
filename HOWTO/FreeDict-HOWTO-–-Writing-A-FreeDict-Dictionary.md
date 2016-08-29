@@ -1,12 +1,8 @@
----
-title: FreeDict HOWTO - Writing A FreeDict Dictionary
----
-
-Chapter 5: Writing A FreeDict Dictionary
-========================================
+Writing A FreeDict Dictionary
+=============================
 
 
-[[__TOC__]]
+<!-- [[__TOC__]] -->
 
 **Abstract**
 

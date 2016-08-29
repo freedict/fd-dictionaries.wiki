@@ -1,11 +1,21 @@
 # Welcome to the wiki of the [FreeDict project](http://freedict.org)
 
-After the conversion to [TEI P5](http://www.tei-c.org/Guidelines/P5/), the
-priorities are:
+This wiki documents the software and formats that we use within FreeDict. It
+serves as an entrance point for new starters as well as for developers, which
+organize priorities and tasks.
+
+As a normal user, you probably simply ask yourself:
+[["How can I access your dictionaries?"|FreeDict-FAQ#user-content-how-can-i-access-your-dictionaries]]. This and many more questions are answered in the [[FAQ|FreeDict-FAQ]].
+
+Priorities
+----------
+
+Top priorities for the project were and still are:
 
 -   work on tightening the dictionary schemas,
 -   making the databases fully machine-readable,
 -   aligning the content of grammatical descriptions against a reference ontology.
+-   update the web site
 
 Regarding the usage of dictionaries, the following is planned:
 
@@ -14,12 +24,6 @@ Regarding the usage of dictionaries, the following is planned:
 -   interface with the SimiDic project to get our dictionaries onto Android
 -   provide a more helpful web interface for dictionary lookup
 -   create a Windows installer to bundle a dictionary program with dictionaries
-
-MFAQ
-----
-
-The most frequently asked question is probably: 
-[["How can I access your dictionaries?"|FreeDict-FAQ#user-content-how-can-i-access-your-dictionaries]]. This and many more questions are answered in the [[FAQ|FreeDict-FAQ]].
 
 Getting Started
 --------------
@@ -44,5 +48,5 @@ Where else to go
 
 ------------------------------------------------------------------------
 
-Please bear in mind that our home page is located at [freedict.<span style="color:red">org</span>](http://freedict.org/). We have no affiliation with sites represented by addresses with other suffixes.  Some of them are meant to make a buck by luring people and showing them a lot of advertisements, but this is not our doing, this is just the nature of some humans.
+***Please bear in mind that our home page is located at [freedict.<span style="color:red">org</span>](http://freedict.org/). We have no affiliation with sites represented by addresses with other suffixes.  Some of them are meant to make a buck by luring people and showing them a lot of advertisements, but this is not our doing, this is just the nature of some humans.***
 

@@ -1,14 +1,13 @@
----
-title: FreeDict HOWTO - Installing the TEI DTDs
----
+Installing the TEI DTDs
+=======================
 
 **Please note:** This chapter is largely **obsolete**. The current version of the TEI Guidelines describes a purely XML-based system with RELAXNG as the primary schema language. DTDs are still an option, but you should be aware that they are derived from a RELAXNG base and lose some of the original properties (type checking, namespace handling) in the conversion from .RNG.
 
-In most cases, you should be able to find a binary package with TEI schemas in your distribution. Otherwise, look at <https://sourceforge.net/projects/tei/files/TEI-P5-separate-components/> under the latest version. [Piotr](/User:Bansp "wikilink") 23:06, 26 December 2009 (UTC)
+In most cases, you should be able to find a binary package with TEI schemas in your distribution. Otherwise, look at <https://sourceforge.net/projects/tei/files/TEI-P5-separate-components/> under the latest version. Piotr, 23:06, 26 December 2009 (UTC)
 
 You are of course welcome to update this chapter.
 
-[[__TOC__]]
+<!-- [[__TOC__]] -->
 
 A step through installing the [Text Encoding Initiative](http://www.tei-c.org/) DTDs
 

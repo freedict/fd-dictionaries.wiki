@@ -14,8 +14,8 @@ Table of Contents
     -   [[2. XML Markup|FreeDict HOWTO – XML Markup]]
     -   [[3. Unicode|FreeDict-HOWTO-–-Unicode]]
 -   Part II. Constructing a translating dictionary
-    -   [4. Installing the TEI DTDs](FreeDict_HOWTO_-_4)
-    -   [5. Writing a FreeDict Dictionary](FreeDict_HOWTO_-_5)
+    -   [[4. Installing the TEI DTDs|FreeDict-HOWTO-–-Installing-the-TEI-DTDs]]
+    -   [[5. Writing a FreeDict Dictionary|FreeDict-HOWTO-–-Writing-A-FreeDict-Dictionary]]
     -   [6. Writing Text Encoding Initiative XML files](FreeDict_HOWTO_-_6)
     -   [7. The Dictd Approach](FreeDict_HOWTO_-_7)
 -   Part III. FreeDict Build System and Submitting New Dictionaries

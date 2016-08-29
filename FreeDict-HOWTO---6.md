@@ -1,11 +1,7 @@
----
-title: FreeDict HOWTO - Writing Text Encoding Initiative XML files
----
+Writing Text Encoding Initiative XML files
+==========================================
 
-Chapter 6: Writing Text Encoding Initiative XML files
-=====================================================
-
-[[_TOC_]]
+<!-- [[_TOC_]] -->
 
 **Abstract**
 
