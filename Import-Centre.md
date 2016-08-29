@@ -25,7 +25,8 @@ lower case).
 Documented Importers
 --------------------
 
-Please document your importers here Include the used language, usage hints and
-other instructions. If more than 4 lines, create a separate wiki page.
+Please document importers here Include the used language, usage hints, the
+location in the Git repository and other instructions.
+If it requires more than 4 lines, create a separate wiki page.
 
 -   ToDo

@@ -1,11 +1,7 @@
----
-title: FreeDict HOWTO - The Dictd Approach
----
-
-The Dictd Approach
+Importing A Dictionary From The `.dict` Format
 ==================
 
-[[_TOC_]]
+<!-- [[_TOC_]] -->
 
 Abstract
 ---------

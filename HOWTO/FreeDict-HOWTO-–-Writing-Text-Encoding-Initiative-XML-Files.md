@@ -1,4 +1,4 @@
-Writing Text Encoding Initiative XML files
+Writing Text Encoding Initiative XML Files
 ==========================================
 
 <!-- [[_TOC_]] -->
