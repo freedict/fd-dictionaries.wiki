@@ -25,11 +25,12 @@ Regarding the usage of dictionaries, the following is planned:
 -   provide a more helpful web interface for dictionary lookup
 -   create a Windows installer to bundle a dictionary program with dictionaries
 
-Getting Started
---------------
+Development
+-----------
 
 -   **[[FreeDict HOWTO|FreeDict-HOWTO]]** - a bottom-up guide to learn about FreeDict and its technology
 -   [Freedict-beta](https://lists.sourceforge.net/lists/listinfo/freedict-beta) – the project mailing list; any questions should go there
+-   [[the **import centre**|Import-Centre]], a place to document programs and scripts which we use to import dictionaries
 -   [The release page](https://sourceforge.net/projects/freedict/files/)
 -   [[Publications and presentations|Publications]] concerning the project
 -   **[[Adopt a dictionary|Dictionary-Maintainers]]** – a community programme for those who care about neglected dictionaries!
