@@ -1,12 +1,8 @@
----
-title: FreeDict HOWTO - Stylesheets
----
-
 Stylesheets
 ===========
 
 
-[[__TOC__]]
+<!-- [[__TOC__]] -->
 
 FreeDict uses stylesheets written in the XSLT language to describe the transformation of entries into other formats. XSLT was devised for conversion of XML data and as such is very well adapted to it. Using stylesheets we hope to make the conversion process open and adjustable by users to their needs, because now "only" the stylesheets need to be adjusted in order to adjust the arrangement of information inside entries, no more knowledge of converter programming should be required.
 

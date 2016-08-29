@@ -1,8 +1,3 @@
----
-title: FreeDict HOWTO - Editing TEI XML
-permalink: /FreeDict_HOWTO_-_11/
----
-
 <!-- [[__TOC__]] --<! 
 
 Editing TEI XML
@@ -34,7 +29,7 @@ list of Vim plugins, which help to edit TEI xml.
 
     If SnipMate has been set up locally in ~/.vim, a folder called "snippets"
     exists. In there are all the snippets which SnipMate understands. If you
-    want to edit a file, rename it, append "-my" to the file name, so that the
+    want to edit a file, rename it by appending "-my" to the file name, so that the
     files won't be overridden, when an update is installed.
 
     The tei-my.snippets can look like this (see explanations below):
@@ -80,9 +75,9 @@ list of Vim plugins, which help to edit TEI xml.
         		${2}
         	</$1>
 
-    The first thing to note is, that the indentation within the file HAS TO BE a
+    The first thing to note is that the indentation within the file HAS TO BE a
     tab character. In the first declaration, a snippet called `"<"` is created.
-    If I type `"<"` in a TEI file and press tab, `<tag></tag>` is inserted and
+    If `"<"` is typed in a TEI file and followed by a tab key press, `<tag></tag>` is inserted and
     the curser is at `tag`. If the user now starts typing, e.g.  "foo", tag will
     be replaced with the typed character. So after typing foo, the text is
     `<foo></foo>` (the second foo is inserted automatically). Another tab will

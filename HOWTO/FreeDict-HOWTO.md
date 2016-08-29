@@ -34,10 +34,14 @@ Table of Contents
     <small>Most scripts and stylesheets mentioned in the following chapters can be found in the [tools module in the Git repository](http://github.com/freedict/fd-dictionaries/tree/master/tools) of the FreeDict project.</small>
 
     -   [[10. Editing TEI XML|FreeDict-HOWTO-–-Editing-TEI-XML]]
-    -   [11. Validating TEI dictionaries](FreeDict_HOWTO_-_11)
-    -   [12. Converting Into TEI format](FreeDict_HOWTO_-_12)
+    -   [[11. Validating TEI Cictionaries|FreeDict-HOWTO-–-Validating-TEI-Dictionaries]]
+    -   [[12. Stylesheets|FreeDict-HOWTO-–-Stylesheets]]
+-   Obsolete:
+
+    This/these chapter(s) are obsolete and need to be rewritten or removed:
+
     -   [13. Supported And Unsupported Platforms](FreeDict_HOWTO_-_13)
-    -   [14. Stylesheets](FreeDict_HOWTO_-_14)
+
 Epigram
 -------
 
