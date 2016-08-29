@@ -17,7 +17,8 @@ Table of Contents
     -   [[4. Installing the TEI DTDs|FreeDict-HOWTO-–-Installing-the-TEI-DTDs]]
     -   [[5. Writing a FreeDict Dictionary|FreeDict-HOWTO-–-Writing-A-FreeDict-Dictionary]]
     -   [[6. Writing Text Encoding Initiative XML Files|FreeDict-HOWTO-–-Writing-Text-Encoding-Initiative-XML-Files]]
-    -   [[7. The Dictd Approach|FreeDict-HOWTO-–-Importing-A-Dictionary-From-The-.dict-Format.md]]
+    -   [[7. Importing A Dictionary from the `.dict` Format|FreeDict-HOWTO-–-Importing-A-Dictionary-From-The-.dict-Format]]
+
 -   Part III. FreeDict Build System and Submitting New Dictionaries
 
     As soon as you have got a dictionary database fulfilling the requirements
