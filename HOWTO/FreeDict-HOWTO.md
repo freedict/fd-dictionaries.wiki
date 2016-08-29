@@ -17,15 +17,16 @@ Table of Contents
     -   [[4. Installing the TEI DTDs|FreeDict-HOWTO-–-Installing-the-TEI-DTDs]]
     -   [[5. Writing a FreeDict Dictionary|FreeDict-HOWTO-–-Writing-A-FreeDict-Dictionary]]
     -   [[6. Writing Text Encoding Initiative XML Files|FreeDict-HOWTO-–-Writing-Text-Encoding-Initiative-XML-Files]]
-    -   [[7. The Dictd Approach|FreeDict-HOWTO-–-Importing-A-Dictionary-From-The-.dict-Format.md]]
+    -   [[7. Importing A Dictionary from the `.dict` Format|FreeDict-HOWTO-–-Importing-A-Dictionary-From-The-.dict-Format]]
+
 -   Part III. FreeDict Build System and Submitting New Dictionaries
 
     As soon as you have got a dictionary database fulfilling the requirements
     for inclusion into FreeDict, you can read now about the steps and
     background to get your dictionary into FreeDict.
 
-    -   [8. FreeDict Build System](FreeDict_HOWTO_-_8)
-    -   [9. FreeDict Version Control](FreeDict_HOWTO_-_9)
+    -   [[8. FreeDict Build System|FreeDict-HOWTO-–-FreeDict-Build-System]]
+    -   [[9. Version Control|FreeDict-HOWTO-–-Version-Control]]
 -   Part IV. Developer's toolkit
 
     <small>Here we outline the tools needed or useful for building, editing and maintaining translating dictionaries.</small>

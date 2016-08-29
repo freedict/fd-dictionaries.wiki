@@ -1,10 +1,7 @@
----
-title: FreeDict HOWTO - FreeDict Build System
----
 FreeDict Build System
 =====================
 
-[[__TOC__]]
+<!-- [[__TOC__]] -->
 
 Introduction
 ------------

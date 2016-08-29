@@ -1,9 +1,5 @@
----
-title: FreeDict HOWTO - FreeDict Version Control
----
-
-FreeDict Version Control
-========================
+Version Control
+===============
 
 History
 -------
