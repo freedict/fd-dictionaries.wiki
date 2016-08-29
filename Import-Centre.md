@@ -31,11 +31,16 @@ below [`tools/`](https://github.com/freedict/fd-dictionaries/tree/master/tools).
 Please create a separate wiki site, with an entry from here pointing to it, if
 your explanations are too long.
 
+-   dict2tei.py - conversion of an already formatted dictd database into TEI format
+
+
 -   ding2tei.pl - conversion of the [ding database](http://dict.tu-chemnitz.de/help.html#download) (English/German) into TEI format
 -   hd2tei.pl - conversion of the "hd" format (which dictfmt also understands) into TEI format
+-   JMdict`*.xsl`:
+    Style sheets to create dictionaries out of the JMdict project. The process
+    is documented
+    [here](https://github.com/freedict/fd-dictionaries/blob/master/tools/JMdict/README.md).
 
 -   tab2tei.pl - conversion of tab delimited plain text file into TEI format
-
--   dict2tei.py - conversion of an already formatted dictd database into TEI format
 
 
