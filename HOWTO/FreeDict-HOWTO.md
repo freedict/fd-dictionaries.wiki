@@ -34,7 +34,7 @@ Table of Contents
     <small>Most scripts and stylesheets mentioned in the following chapters can be found in the [tools module in the Git repository](http://github.com/freedict/fd-dictionaries/tree/master/tools) of the FreeDict project.</small>
 
     -   [[10. Editing TEI XML|FreeDict-HOWTO-–-Editing-TEI-XML]]
-    -   [[11. Validating TEI Cictionaries|FreeDict-HOWTO-–-Validating-TEI-Dictionaries]]
+    -   [[11. Validating TEI Dictionaries|FreeDict-HOWTO-–-Validating-TEI-Dictionaries]]
     -   [[12. Stylesheets|FreeDict-HOWTO-–-Stylesheets]]
 -   Obsolete:
 
