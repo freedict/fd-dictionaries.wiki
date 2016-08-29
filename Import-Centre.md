@@ -3,13 +3,14 @@ What Is "Importing"?
 
 FreeDict not only distributes dictionaries crafted by hand, but imports and
 exports also various free and open data sources. The advantage is that we
-provide a common format for all dictionaries and hence every dictionaries
+provide a common format for all dictionary and hence every dictionaries
 benefits from measures, that we take to bring dictionaries to new platforms.
 
 Importing Dictionaries
 ----------------------
 
-Dictionaries should be imported by a repeatably-running program or script. The
+Dictionaries should be imported by a program or script, which produces
+repeatably the output source for the same input source. The
 program must be open source, preferably GPL3+. The program/script has to export
 to TEI P5.
 
