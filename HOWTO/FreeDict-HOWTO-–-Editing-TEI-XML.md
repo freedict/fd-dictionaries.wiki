@@ -3,7 +3,7 @@ title: FreeDict HOWTO - Editing TEI XML
 permalink: /FreeDict_HOWTO_-_11/
 ---
 
-[[__TOC__]]
+<!-- [[__TOC__]] --<! 
 
 Editing TEI XML
 ===============
@@ -17,6 +17,81 @@ ask for more input here or on the mailing list.
 The editor you choose should have at least syntax highlighting and some XML
 support. You can try the most nerdy ones like VIM or EMACS, you can use Eclipse
 (only if you're familiar with it) or switch to something like Gedit.
+
+Vim
+---
+
+Vi improved is a text editor for the command line and the graphical user
+interface. It has a steep learning curve, but it pays off with very efficient
+editing speed. This section will give a short and not by and means exhaustive
+list of Vim plugins, which help to edit TEI xml.
+
+-   [Snipmate:](https://github.com/garbas/vim-snipmate)
+
+    Snipmate is able to provide completion and auto-fill-in-capabilities on a
+    per-keyword basis. It is able to execute functions to fill in certain parts
+    in the code and offers many more features not listed here.
+
+    If SnipMate has been set up locally in ~/.vim, a folder called "snippets"
+    exists. In there are all the snippets which SnipMate understands. If you
+    want to edit a file, rename it, append "-my" to the file name, so that the
+    files won't be overridden, when an update is installed.
+
+    The tei-my.snippets can look like this (see explanations below):
+
+        snippet <
+        	<${1:tag}>${2}</$1>
+        snippet <<
+        	<${1:tag}>
+        		${2}
+        	</$1>
+        snippet orth
+        	<orth>${1}</orth>${2}
+        snippet entry
+        	<entry>
+        		${1}
+        	</entry>
+        snippet form
+        	<form>
+        		${1}
+        	</form>
+        snippet sense
+        	<sense>
+        		${1}
+        	</sense>
+        snippet gram
+        	<gramGrp>
+        		${1}
+        	</gramGrp>
+        snippet pos
+        	<pos>${1:v}</pos>${2}
+        snippet note
+        	<note type="usage">${1}</note>
+        snippet cit
+        	<cit type="trans">
+        		<quote>${1}</quote>
+        	</cit>
+        snippet gen
+        	<gen>${1}</gen>${2}
+        snippet <
+        	<${1:tag}>${2}</$1>
+        snippet <<
+        	<${1:tag}>
+        		${2}
+        	</$1>
+
+    The first thing to note is, that the indentation within the file HAS TO BE a
+    tab character. In the first declaration, a snippet called `"<"` is created.
+    If I type `"<"` in a TEI file and press tab, `<tag></tag>` is inserted and
+    the curser is at `tag`. If the user now starts typing, e.g.  "foo", tag will
+    be replaced with the typed character. So after typing foo, the text is
+    `<foo></foo>` (the second foo is inserted automatically). Another tab will
+    bring the user to the contents of the tag.  
+    The `$` signs within the snippet body can be used to address the regions to
+    tab to, i.e. the arguments.
+
+-   [XML.vim](www.vim.org/scripts/script.php?script_id=1397)
+    This plugin eases the editing of Vim scripts.
 
 Xemacs
 ------

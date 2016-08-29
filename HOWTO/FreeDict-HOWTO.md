@@ -31,9 +31,9 @@ Table of Contents
 
     <small>Here we outline the tools needed or useful for building, editing and maintaining translating dictionaries.</small>
 
-    <small>Most scripts and stylesheets mentioned in the following chapters can be found in the [tools module in the CVS repository](http://cvs.sourceforge.net/viewcvs.py/freedict/tools/) of the FreeDict project.</small>
+    <small>Most scripts and stylesheets mentioned in the following chapters can be found in the [tools module in the Git repository](http://github.com/freedict/fd-dictionaries/tree/master/tools) of the FreeDict project.</small>
 
-    -   [10. Editing TEI XML](FreeDict_HOWTO_-_10)
+    -   [[10. Editing TEI XML|FreeDict-HOWTO-–-Editing-TEI-XML]]
     -   [11. Validating TEI dictionaries](FreeDict_HOWTO_-_11)
     -   [12. Converting Into TEI format](FreeDict_HOWTO_-_12)
     -   [13. Supported And Unsupported Platforms](FreeDict_HOWTO_-_13)
