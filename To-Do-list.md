@@ -1,4 +1,4 @@
-An informal and messy list of things to do. May be used for quick notes before they are ripe enough to be entered into the project tracker
+An informal and messy list of things to do. May be used for quick notes before they are ripe enough to be entered into the [project issue page](https://github.com/freedict/fd-dictionaries/issues).
 
 To-Dos proper
 -------------
@@ -9,14 +9,11 @@ To-Dos proper
 -   check whether `[[_TOC_]]` is supported in GitHub wikis and use them for the
     HOWTO chapters
 -   update Chapter 4
--   modify the maintainer list (see the maintainers issue)
--   add information on using SVN (HOWTO, FAQ)
 
-### Front-End:
+### Front-End
 
 -   how about upgrading Michael's freedict-editor to a simple form of TEI-P5?
 -   Beata and Piotr use FLEx for the non-FreeDict Swahili-Polish dictionary; Piotr plans to create a LIFT-TEI roundtripping system that could be used for FreeDict as well
--   project
 -   introduce changes for OLAC
 -   restrict the ODD further (hmm, create a higher level ODD, that is... enumerate @type for cit ("dicteg", "trans"?), types of notes(?), etc.)
 -   think of setting up an ontology for grammatical stuff, either GOLD or (perhaps easier?) ISOCat (see [a proposal](https://github.com/freedict/fd-dictionaries/blob/master/shared/FreeDict_ontology.xml))
@@ -24,7 +21,7 @@ To-Dos proper
     -   StarDict people seemed not interested in cooperation
     -   SimiDic: hard to get contact to developers
 -   consider the switch to XSLT 2.0 for the style sheets
-    -2016: no full and free open-source implementation available
+    -   2016: no full and free open-source implementation available
 -   implement symlinks to schemas and such at last (?) -- but some software (oXygen) doesn't understand symlinks (post in oXygen forums); this is **important**, because otherwise we'll have to update stuff by hand from [shared/](https://github.com/freedict/fd-dictionaries/tree/master/shared)
 -   post at least some of this list to the issue tracker...
 -   don't forget about the idea of getting rid of the "Maintainer" field from dictionary headers
@@ -33,7 +30,6 @@ To-Dos proper
 ### Open Issues From TEI P5-P5 migration
 notes written during the switch to TEI-P5
 
--   use the xml:lang codes: for the source language, target language and the metalanguage
 -   introduce the header plug-in to the ontology interface
 -   there are still brackets used in some of them (kha-deu, but also others)
 -   Ergane dictionaries:
@@ -57,8 +53,9 @@ Ontological issues
 
 These came up in the process of introducing references to externally defined data categories.
 
--   redundancy between <pos>n</pos> and @ana="\#n" -- should we address it somehow?
+-   redundancy between `<pos>n</pos>` and `@ana="\#n"` -- should we address it somehow?
     -   it doesn't seem like it can be addressed at tagUsage level
--   how to ensure equivalence between <pos>vt</pos> and <pos>v</pos><subc>trans</subc> (neither repository has "transitivity" as a general category (GOLD's transitivity is different))
+-   how to ensure equivalence between `<pos>vt</pos>` and `<pos>v</pos><subc>trans</subc>` (neither repository has "transitivity" as a general category (GOLD's transitivity is different))
 -   which of the three "masculine"s (etc.) to choose from ISOCat? (weird)
 -   ensure that the masc gender in entry/gramGrp (and rel/gramGrp) need not be the same masc as that used in cit/gramGrp -- because they may very well realise **different networks of oppositions**.
+
