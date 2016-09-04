@@ -25,8 +25,17 @@ Regarding the usage of dictionaries, the following is planned:
 -   provide a more helpful web interface for dictionary lookup
 -   create a Windows installer to bundle a dictionary program with dictionaries
 
-Development
------------
+Development And Contributions
+-----------------------------
+
+Below is a list of resources which help to understand the internals of the
+FreeDict project. If you want to contribute and 
+are unsure what to do, please ask on the
+[Freedict mailing list](https://lists.sourceforge.net/lists/listinfo/freedict-beta).
+If you don't have a technical background, please don't hesitate to contact us,
+you can be certainly of great help to our project. If you however are a skilled
+programmer, we definitely are in need for your skills.
+
 
 -   **[[FreeDict HOWTO|FreeDict-HOWTO]]** - a bottom-up guide to learn about FreeDict and its technology
 -   [Freedict-beta](https://lists.sourceforge.net/lists/listinfo/freedict-beta) – the project mailing list; any questions should go there
