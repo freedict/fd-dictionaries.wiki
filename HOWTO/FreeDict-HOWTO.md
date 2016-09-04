@@ -1,5 +1,6 @@
 This document describes how to build, install and improve FreeDict project dictionaries. It is aimed at developers rather than end users and was written from the point of view of a GNU/Linux based platform. Generally the information should be portable across any open operating system. The approach is reasonably comprehensive. Information is given on installation issues, XML basics, editor selection/setup, developer tools etc.
 
+Please see the [[Copyright|FreeDict-HOWTO-Copyright]] for any licensing issues.
 
 Table of Contents
 -----------------
@@ -26,7 +27,7 @@ Table of Contents
     background to get your dictionary into FreeDict.
 
     -   [[8. FreeDict Build System|FreeDict-HOWTO-–-FreeDict-Build-System]]
-    -   [[9. Project Structure, VCS, Bugs And More|FreeDict-HOWTO-–-Project-Structure,-VCS,-Bugs-And-More]]
+    -   [[9. Project Structure, VCS, Bugs And More|FreeDict-HOWTO-–-Project-Structure-VCS-Bugs-And-More]]
 -   Part IV. Developer's toolkit
 
     <small>Here we outline the tools needed or useful for building, editing and maintaining translating dictionaries.</small>

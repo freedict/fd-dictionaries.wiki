@@ -1,13 +1,9 @@
----
-title: FreeDict HOWTO - Copyright
-permalink: /FreeDict_HOWTO_-_original_header/
----
-
 Original Copyright Notice
 -------------------------
 
-Copyright (c) 2004-2005 Peter Gossner and Michael Bunk.
-Copyright (c) 2016 Sebastian Humenda
+Copyright (C) 2004-2005 Peter Gossner and Michael Bunk.
+Copyright (C) 2005-2016 The FreeDict project
+
 
 Permission is granted to copy, distribute and/or modify this document under the terms of the GNU Free Documentation License, Version 1.2 or [any later version](http://www.gnu.org/copyleft/fdl.html) published by the Free Software Foundation; with no Invariant Sections, no Front-Cover Texts, and no Back-Cover Texts.
 
