@@ -26,7 +26,7 @@ Table of Contents
     background to get your dictionary into FreeDict.
 
     -   [[8. FreeDict Build System|FreeDict-HOWTO-–-FreeDict-Build-System]]
-    -   [[9. Version Control|FreeDict-HOWTO-–-Version-Control]]
+    -   [[9. Project Structure, VCS, Bugs And More|FreeDict-HOWTO-–-Project-Structure,-VCS,-Bugs-And-More]]
 -   Part IV. Developer's toolkit
 
     <small>Here we outline the tools needed or useful for building, editing and maintaining translating dictionaries.</small>

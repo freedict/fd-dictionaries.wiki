@@ -88,3 +88,15 @@ default target. It currently converts to dictd database format without packaging
 clean
 
 removes the non-source files generated during the build of anything from the dictionary module.
+
+
+The releases directory
+----------------------
+
+The releases directory is created whenever `make release` is executed. It
+contains all the files which are generated from a TEI file and are released
+through the appropriate `make` command.
+
+Currently, files for a release are the source archive and the DICT databases.
+These files are never committed to the repository, since they are generated.
+
