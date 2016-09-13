@@ -386,4 +386,17 @@ Similarly with the dictionaries themselves. We'll be grateful for error reports.
 
 We will also ultimately benefit from your bug reports concerning e.g. DICT clients or servers -- just make sure to direct them to the appropriate address :-)
 
+What Is The FREEDICTDIR?
+------------------------
+
+The `FREEDICTDIR` is the path to the root of the FreeDict source. It is most
+probably the path to the Git repository.  It is required to locate the tools
+directory, which contains the FreeDict build system.
+
+To build a dictionary, set the FREEDICTDIR environment variable.
+Windows users can have a look [here](https://kb.wisc.edu/cae/page.php?id=24500)
+and GNU/Linux users should edit their shell configuration (e.g. `~/.bashrc` or
+`~/.zshrc`), and add:
+
+    FREEDICTDIR=/path/to/dir
 
