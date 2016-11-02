@@ -2,9 +2,7 @@ How can I access your dictionaries?
 ---------------------------------------------
 
 Currently only one output format is supported: the dict format. All you need is
-a dictionary program understanding it. We have a short list of [[DICT
-clients|DICT-clients]] and
-[[DICT servers|DICT-servers]].
+a dictionary program understanding it. We have a list of [[Dictionary clients|Dictionary clients]] and [[DICT servers|DICT-servers]].
 
 There's also a [list of Freedict servers](http://luetzschena-stahmeln.de/dictd/index.php?freedictonly), where you can find those which offer web front-ends. The one with the most up-to-date dictionaries from _FreeDict_ can be found on <http://dict.uni-leipzig.de/dictd>.
 
