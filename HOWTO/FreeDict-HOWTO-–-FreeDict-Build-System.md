@@ -24,7 +24,7 @@ This is enabled by two factors. First, XML is purposely very flexible. Second, t
 Makefile.common
 ---------------
 
-The backbone of the FreeDict build system is the file Makefile.common in the tools module. It is designed to be included by the Makefile of each dictionary module.
+The backbone of the FreeDict build system is the file `Makefile.common` in the `tools` module. It is designed to be included by the Makefile of each dictionary module.
 
 Every Makefile of a dictionary module should start with these lines:
 
@@ -49,45 +49,49 @@ Makefile.common provides the support for the following targets (as well as some 
 
 ### Public targets in Makefile.common
 
-validation
+#### all
 
-validates the TEI file of the dictionary module.
+The default target currently converts to the DICT and Stardict format and compresses them as a release.
 
-find-homographs
+#### dbupdate
 
-looks for "double-entries" in the TEI file of the dictionary module, ie. entries with headwords that follow the same orthography.
+This extracts interesting information from the dictionary module and writes it into freedict-database.xml.
 
-test, test-reverse
+#### dist
 
-tests whether all words can be looked up from the dictionary in dictd by extracting a list of headwords, starting a dictd server and looking up each headword in turn
+This puts a release file of the dictionary module source into $(FREEDICTDIR)/release/src.
 
-release-dict-tgz, release-dict-tgz-reverse, release-dict-tbz2, release-dict-tbz2-reverse, release-dict-tbz2-c5, release-dict-tbz2-c5-reverse, release-evolutionary, release-rpm, release-bedic, release-zaurus
+#### clean
 
-puts a release file for the specified platform into the corresponding directory of $(FREEDICTDIR)/release.
+This removes the non-source files generated during the build of anything from the dictionary module.
 
-query-PLATFORM
+#### find-homographs
+
+Looks for "double-entries" in the TEI file of the dictionary module, ie. entries with headwords that follow the same orthography.
+
+
+#### query-PLATFORM
 
 Make will exit with an error message and an exit status of 1 if the PLATFORM in question is not supported by this dictionary module. Which platforms are supported is determined by the UNSUPPORTED_PLATFORMS variable. This target is used by the release-PLATFORM targets as a guard to prevent builds for unsupported platforms. The support status information is also saved in freedict-database.xml
 
-dist
 
-puts a release file of the dictionary module source into $(FREEDICTDIR)/release/src.
+#### release-PLATFORM
 
-version, sourceURL, status
+This puts a release file for the specified platform into the corresponding directory of $(FREEDICTDIR)/release.
 
-extracts these pieces from the TEI header and prints them on STDOUT. Used during dbupdate.
+Example `make release-stardict`
 
-dbupdate
+#### test, test-reverse
 
-extracts interesting information from the dictionary module and writes it into freedict-database.xml.
+This tests whether all words can be looked up from the dictionary in dictd by extracting a list of headwords, starting a dictd server and looking up each headword in turn.
 
-all
+#### validation
 
-default target. It currently converts to dictd database format without packaging the result as a release. In the future it would make sense to generate the files for all supported platforms when this target is invoked.
+Tis target validates the TEI file of the dictionary module.
 
-clean
+#### version, sourceURL, status
 
-removes the non-source files generated during the build of anything from the dictionary module.
+The shown target extracts the pieces from the TEI header and prints them on STDOUT. Used during dbupdate.
 
 
 The releases directory
@@ -97,6 +101,8 @@ The releases directory is created whenever `make release` is executed. It
 contains all the files which are generated from a TEI file and are released
 through the appropriate `make` command.
 
-Currently, files for a release are the source archive and the DICT databases.
-These files are never committed to the repository, since they are generated.
+Underneath the releases directory, each export format has its own subdirectory,
+so e.g. `startdict` would be the directory name for the output format with the
+same name.
+
 
