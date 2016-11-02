@@ -13,7 +13,7 @@ Formats for end users
 - Structure: indexed Headwords linked to a plaintext body
 - Used by: [Dict Clients](Dict Clients) and [Dict Servers](Dict Servers), [GoldenDict](GoldenDict.org), GNOME Dictionary
 
-### Stardict
+### [Stardict](http://stardict-4.sourceforge.net/)
 -   Structure: see http://www.stardict.org/StarDictFileFormat
     -   can support markup of entries, but plain text is default
 -   Used by: [Stardict](http://qstardict.ylsoftware.com), [GoldenDict](GoldenDict.org), [QDict](https://play.google.com/store/apps/details?id=com.annie.dictionary&hl=en), [SDCV (command-line)](http://sdcv.sourceforge.net/)
