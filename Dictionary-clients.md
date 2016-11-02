@@ -1,11 +1,11 @@
 # Client Applications for Reading FreeDict Dictionaries
 
-This is an overview of the most useful applications for reading FreeDict dictionaries. For applications without support or untested support, please see [unsupported Clients](Unsupported Clients).
+This is an overview of the most useful applications for reading FreeDict dictionaries. For applications without support or untested support, please see [unsupported clients](Unsupported Clients).
 
 There is a large number of other clients for the DICT format, so this page focuses on the ones most interesting to FreeDict. The [DICT wiki](http://www.dict.org/w/software/software) has a full list. See also [[DICT servers|DICT-servers]].
 
 When adding new entries please try to:
-- Check if it's in [unsupported Clients](Unsupported Clients) and move the entry if it works with FreeDict, now.
+- Check if it's in [unsupported clients](Unsupported Clients) and move the entry if it works with FreeDict, now.
 - Add license information
 - Add list of supported formats if it doesn't come with FreeDict dictionaries included.
 
