@@ -52,7 +52,7 @@ Where else to go
 -   The GitHub page <https://github.com/freedict>
 -   The Debian package site with a list of all available FreeDict dictionaries
     in Debian, and in fact in Ubuntu as well: <https://packages.debian.org/source/freedict>
--   a very short list of DICT [[servers|DICT-servers]] and [[clients|DICT-clients]] (see the DICT wiki for more)
+-   a list of [[Dictionary Software|Dictionary-Clients]]
 -   [The DICT wiki](http://www.dict.org/w/start)
 -   The [TEI Guidelines](http://www.tei-c.org/Guidelines/)
 

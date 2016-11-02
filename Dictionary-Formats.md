@@ -35,3 +35,4 @@ Group](http://tei-c.org)
 ## [XDXF](https://github.com/soshial/xdxf_makedict)
 -   Aims at providing a common file format for dictionary exchange, similar to
     FreeDict's approach to have a pivot format for dictionary distribution
+
