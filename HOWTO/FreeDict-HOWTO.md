@@ -37,11 +37,6 @@ Table of Contents
     -   [[10. Editing TEI XML|FreeDict-HOWTO-–-Editing-TEI-XML]]
     -   [[11. Validating TEI Dictionaries|FreeDict-HOWTO-–-Validating-TEI-Dictionaries]]
     -   [[12. Stylesheets|FreeDict-HOWTO-–-Stylesheets]]
--   Obsolete:
-
-    This/these chapter(s) are obsolete and need to be rewritten or removed:
-
-    -   [13. Supported And Unsupported Platforms](FreeDict_HOWTO_-_13)
 
 Epigram
 -------
