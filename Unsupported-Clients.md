@@ -4,6 +4,9 @@ These client applications can't read FreeDict dictionaries or the support has no
 
 ## Android
 
+### [DictionaryForMID](http://dictionarymid.sourceforge.net/dict.html)
+- FreeDict progress see https://github.com/freedict/fd-dictionaries/issues/13
+
 ### [GoldenDict for Android](https://play.google.com/store/apps/details?id=mobi.goldendict.android)
 - Multi format (DICT, Stardict and more)
 - License: commercial
