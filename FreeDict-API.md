@@ -36,10 +36,10 @@ All other attributes are listed below.
 
 | name  			| Required | Explanation |
 | ----------------- | -------- | ------------- |
-| headwords         | yes      | Number of headwords in the dictionaries |
-| edition           | yes      | Version number in the format release.major.minor, major and minor are optional, but must be separated by a dot |
+| headwords         | yes      | number of headwords in the dictionary |
+| edition           | yes      | version number in the format release.major.minor, major and minor are optional, but must be separated by a dot |
 | date              | yes      | date in the format year-month-day (year 4 digits, month 2 digits, day 2 digits) |
-| maintainer        | yes      | Name of the maintainer or a String like "FreeDict - no maintainer assigned" |
+| maintainer        | yes      | name of the maintainer or a String like "FreeDict - no maintainer assigned" |
 | maintainer email  | no       | email address of maintainer; might be escaped |
 | status            | no       | the state of the dictionary, e.g. "too small" or "big enough to be useful" |
 | source URL 		| no       | link to the upstream project, if applicable |
@@ -50,13 +50,13 @@ All other attributes are listed below.
 Each dictionary may have one or more releases. Each release has multiple,
 required attributes, listed in the table below.
 
-| name  			| Explanation   |
-| ----------------- | ------------- |
+| name  			| Explanation                                           |
+| ----------------- | ----------------------------------------------------- |
 | platform          | target platform, e.g. dict-tgz for a file intended for the dict server in a TGZ archive |
-| version           | same format as `edition` of the Dictionary node, see [overview talbe](#dict_attributes) |
-| date              | same format as for the Dictionary node, see [overview talbe](#dict_attributes) |
+| version           | same format as `edition` of the Dictionary node, see [overview table](#dict_attributes) |
+| date              | same format as for the Dictionary node, see [overview table](#dict_attributes) |
 | date              | yes      | date in the format year-month-day (year 4 digits, month 2 digits, day 2 digits) |
-| size              | size of the download, in bytes |
+| size              | size of the download, in bytes                        |
 | URL 		        | download link |
 
 
