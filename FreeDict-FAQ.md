@@ -398,3 +398,14 @@ and GNU/Linux users should edit their shell configuration (e.g. `~/.bashrc` or
 
     FREEDICTDIR=/path/to/dir
 
+Can I Use Your Dictionaries In My Project
+-----------------------------------------
+
+Certainly you can. You have to retain a notice that you have obtained the
+dictionaries from the FreeDict project  and you need to obey the free software
+licenses of each dictionary, but no other restrictions apply.
+
+In fact, we encourage you to use our dictionaries and we provide an API to query
+for the latest versions of the dictionaries. Please have a look at our
+[[FreeDict API|FreeDict-API]] for more details.
+
