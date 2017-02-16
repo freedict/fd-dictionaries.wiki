@@ -1,7 +1,7 @@
 FreeDict API
 ============
 
-The FreeDict API is a generated file with static information about the available
+The FreeDict API is a generated file with information about the available
 dictionaries in FreeDict. It contains information such as the size, the edition, available releases (with download links) and other useful information.
 It is used for FreeDict's web site, but can be used from other
 projects too.

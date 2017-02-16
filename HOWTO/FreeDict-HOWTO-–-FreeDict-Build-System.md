@@ -9,11 +9,10 @@ Introduction
 **Overview of the FreeDict Build System** [framed|Overview of the FreeDict Build System](/Image:Build-system-overview.png)
 -->
 
-Development takes place in the Git repository. When a release takes place, the
-converted dictionaries are uploaded and made available as a download.
-The meta data from all dictionaries is collected in an XML file, which is used to build the download and details pages on the FreeDict website.\
-This file is sometimes also called **FreeDict API**, fore more details, please
-see the [corresponding chapter](FreeDict-API.html).
+The dictionaries are developed in our Git repository.  When a release takes
+place, the converted dictionaries are uploaded and made available as a download.
+The meta data from all dictionaries is collected in an XML file, which forms the FreeDict API. Please have a look at
+[[its documentation|FreeDict-API]]
 
 A strength of FreeDict is its support for different dictionary platforms. Once a dictionary is available in TEI format, it can be converted to many other formats, to be used with dictionary applications, spell checkers (for this only the headwords or translation equivalents are taken), for printing a book using XSL-FO etc.
 
