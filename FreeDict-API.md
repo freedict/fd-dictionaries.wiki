@@ -67,5 +67,5 @@ The API is build on a [RELAX NG schema,](https://en.wikipedia.org/wiki/RELAX_NG)
 which allows for validation of the produced XML file. It is located in the git
 repository at
 <https://github.com/freedict/fd-dictionaries/blob/master/freedict-database.rng>. If you compiled the latest API file using "make api" from the
-tools directory, you can use `make validate` to execute the validation.
+tools directory, you can use `make api-validation` to execute the validation.
 
