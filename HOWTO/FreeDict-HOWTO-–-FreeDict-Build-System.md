@@ -5,105 +5,234 @@ FreeDict Build System
 
 Introduction
 ------------
-<!-- image is missing
-**Overview of the FreeDict Build System** [framed|Overview of the FreeDict Build System](/Image:Build-system-overview.png)
--->
 
-The dictionaries are developed in our Git repository.  When a release takes
-place, the converted dictionaries are uploaded and made available as a download.
-The meta data from all dictionaries is collected in an XML file, which forms the FreeDict API. Please have a look at
-[[its documentation|FreeDict-API]]
+The build system is based on [make](https://www.gnu.org/software/make/) and is
+used to build/convert, validate and distribute dictionaries. It is the common
+entry point for most of the tools used within FreeDict.
+
+A dictionary is usually in our git repository. For a release, the build system
+is instructed to convert the dictionaries into the available output formats and
+creates compressed archives which can be moved to its final destination.\
+An exception to this procedure are auto-imported dictionaries. These are usually
+not in a git repository, but at a different location without version control.
+After these dictionaries have been generated, the make build system is used as described.
 
 A strength of FreeDict is its support for different dictionary platforms. Once a dictionary is available in TEI format, it can be converted to many other formats, to be used with dictionary applications, spell checkers (for this only the headwords or translation equivalents are taken), for printing a book using XSL-FO etc.
 
-Note
-
-Support for aspell and XSL-FO is still a wish.
-
 This is enabled by two factors. First, XML is purposely very flexible. Second, the tools for converting the TEI files are kept in one place (the tools module) and are shared between the dictionary modules.
 
-Makefile.common
----------------
+The subsequent sections explain the most relevant aspects of the build system,
+starting with the general structure, the involved Makefiles with their usage and
+with the API generation.
 
-The backbone of the FreeDict build system is the file `Makefile.common` in the `tools` module. It is designed to be included by the Makefile of each dictionary module.
+All paths are relative to the tools directory, if not stated otherwise.
 
-Every Makefile of a dictionary module should start with these lines:
+The environment variable FREEDICT_TOOLS
+---------------------------------------
 
-    FREEDICTDIR ?= ..
+FreeDict's build system and its scripts need to find its files, located in the
+tools directory. This is done with the `FREEDICT_TOOLS` environment variable. Is
+should be set and point to the tools directory.
 
-    # Adjust per dictionary variables like DISTFILES, TEI2DICTFLAGS, DICTFMTFLAGS etc.
-    DISTFILES = la1-la2.tei README Makefile NEWS
+On UNIX-alike systems, exporting the variable in the  shell configuration as
+`export FREEDICT_TOOLS=/path/...` is enough. On Windows, the environment
+variable must be set in the system settings. Since the approach changes over
+time, it is best to search for the exact steps on the internet.
 
-    include $(FREEDICTDIR)/tools/Makefile.common
+The tools directory contains, among other things:
 
-    # Optional, space separated list of platform identifiers:
-    # Default: all supported
-    # UNSUPPORTED_PLATFORMS = evolutionary bedic
+*   XSL conversion style sheets for conversion into other formats
+*   the `mk` directory with the heart of the make-based build system
+*   importer scripts, which export dictionaries into FreeDict
+*   the API generator
+*   and much more
 
-    # Add targets specific for this dictionary module,
-    # eg. instructions how to create the TEI file from
-    # another source format.
+mk/dicts.mk
+-----------
 
-In the first line, FREEDICTDIR is per default set to the parent directory. If you have set FREEDICTDIR to something else, that value will be used. In the next lines you can optionally adjust some variables. After that, the Makefile.common is included from the tools subdirectory of the FreeDict directory.
+This file provides all the rules for building a dictionary. It works exactly on
+one dictionary and implements all the logic for the conversion process. A
+minimal Makefile for a dictionary usually looks like this:
 
-Makefile.common provides the support for the following targets (as well as some more internally used targets):
+```
+FREEDICT_TOOLS ?= ../../tools # fallback, if variable is unset
+DISTFILES = AUTHORS ChangeLog COPYING lg1-lg2.tei \
+    freedict-P5.xml freedict-P5.rng freedict-P5.dtd freedict-dictionary.css INSTALL Makefile NEWS README
+include $(FREEDICT_TOOLS)/mk/dicts.mk
+```
+
+In the first line, the fall back for the `FREEDICT_TOOLS` variable is set. As
+said, it is better to have this variable set globally on the system.
+The second lines gives all the files which should be distributed when building a
+release archive. The contents may vary. Most of the dictionaries follow GNU
+conventions and ship files like COPYING, AUTHORS, etc. FreeDict only mandates a
+ChangeLog,  the Makefile, the dictionary (with icensing information) and some
+XML schemas.
+
+`mk/dicts.mk` provides the support for the following targets (as well as some more internally used targets). If you want a quick overview, just type `make help`.
 
 ### Public targets in Makefile.common
 
-#### all
+#### `all` 
 
-The default target currently converts to the DICT and Stardict format and compresses them as a release.
+The default target converts the TEI XML source into the supported output
+formats. Please run `make print-platforms` for a list of supported output formats.
 
-#### dbupdate
-
-This extracts interesting information from the dictionary module and writes it into freedict-database.xml.
-
-#### dist
-
-This puts a release file of the dictionary module source into $(FREEDICTDIR)/release/src.
-
-#### clean
+#### `clean`
 
 This removes the non-source files generated during the build of anything from the dictionary module.
 
-#### find-homographs
 
-Looks for "double-entries" in the TEI file of the dictionary module, ie. entries with headwords that follow the same orthography.
+#### `find-homographs`
+
+Looks for doubled entries in the TEI file of the dictionary module, i.e. entries with headwords that follow the same orthography. This is useful to remove duplicates from the dictionary.
+
+#### `install`
+
+Install the dictionary to the locale file system. The variables `DESTDIR` and
+`PREFIX` can be used to control the destination.
+
+#### `install-core`
+
+Same as `install`, but do not attempt to restart any services.
 
 
-#### query-PLATFORM
+#### `list-platforms`
 
-Make will exit with an error message and an exit status of 1 if the PLATFORM in question is not supported by this dictionary module. Which platforms are supported is determined by the UNSUPPORTED_PLATFORMS variable. This target is used by the release-PLATFORM targets as a guard to prevent builds for unsupported platforms. The support status information is also saved in freedict-database.xml
+List all available platforms.
 
 
-#### release-PLATFORM
+#### `query-PLATFORM`
 
-This puts a release file for the specified platform into the corresponding directory of $(FREEDICTDIR)/release.
+Make will exit with an error message and an exit status of 1 if the PLATFORM in question is not supported by this dictionary module. Which platforms are supported is determined by the UNSUPPORTED_PLATFORMS variable. This target is used by the release-PLATFORM targets as a guard to prevent builds for unsupported platforms.
 
-Example `make release-stardict`
+#### `release-PLATFORM`
 
-#### test, test-reverse
+This puts a release file for the specified platform into the corresponding directory below `$BUILD_DIR)`, usually `../build`.
+
+Example: `make release-dictd`
+
+#### `test`, `test-reverse`
 
 This tests whether all words can be looked up from the dictionary in dictd by extracting a list of headwords, starting a dictd server and looking up each headword in turn.
 
-#### validation
+#### `validation`
 
-Tis target validates the TEI file of the dictionary module.
+This target is used to check the TEI XML file against the FreeDict RNG schema.
+It is used to spot errors in the dictionary and should be used by each
+dictionary maintainer, to make sure that their dictionaries adhere to the rules.
 
-#### version, sourceURL, status
+`mk/dictroot.mk`
+----------------
 
-The shown target extracts the pieces from the TEI header and prints them on STDOUT. Used during dbupdate.
+This file is included by the top-level Makefile of the FreeDict repository and
+provides convenience functionality for all dictionaries at once. As for all
+Makefiles, `make help` will explain most of the relevant targets.
+
+The default target invokes a build of all dictionaries in the repository for all
+available output formats. This is potentially a very time-consuming process, so
+it can be parallelized. Try `make -j8` if you have a system with eight CPU
+cores.
+
+There is, as for each dictionary, a `install` and a `install-core` rule.
+`install-core` will install all dictionaries, where `install` will also attempt
+to restart involved services.
+The variables `DESTDIR` and `PREFIX` can be used to control the
+destination of the installed dictionaries.
+
+`tools/Makefile`
+--------------
 
 
-The releases directory
-----------------------
+Within the tools directory, there is a Makefile which defines targets  relevant
+for the management of the tools.
 
-The releases directory is created whenever `make release` is executed. It
-contains all the files which are generated from a TEI file and are released
-through the appropriate `make` command.
+### Creating A FreeDict Configuration
 
-Underneath the releases directory, each export format has its own subdirectory,
-so e.g. `startdict` would be the directory name for the output format with the
-same name.
+Some of the commands available in the tools directory commands require a
+configuration. This configuration configures
+paths and user credential to access certain parts of FreeDict's release
+infrastructure. This is probably only relevant if you intend to make a release
+yourself (which is the job of a project administrator). You can skip this
+section otherwise.
 
+A configuration has to be in `%LOCALAPPDATA%` on Windows and in
+`$HOME/.config/freedict/freedictrc` on UNIX-alike systems. A absolute minimal
+configuration could look like this:
+
+```
+[DEFAULT]
+file_access_via = sshfs
+api_output_path = ~/daten/quellen/freedict/git/crafted/build/freedict-database.xml
+
+[release]
+user = humenda,freedict
+local_path = ~/daten/quellen/freedict/release
+
+[generated]
+user=humenda
+local_path = ~/daten/quellen/freedict/generated
+
+[crafted]
+local_path = ~/daten/quellen/freedict/git/crafted
+```
+
+The default section  contains global options. The `file_access_via` can be set
+to either sshfs or rsync and specifies how remote files (e.g. releases) are made
+available. Sshfs will mount the files as a remote file system and rsync will
+synchronize these files locally.\
+The `api_output_path` specifies the resulting file name of the API file (AKA
+freedict-database.xml).
+
+The subsequent sections described different dictionary locations. The crafted
+location is the repository with all hand-crafted dictionaries. The section for
+`generated` dictionaries is a remote folder which contains all automatically
+imported dictionaries. Since these dictionaries are generated, it doesn't make
+sense to version-control them, only the script needs to be under version
+control. To access these generated files, a local path and a user name is
+mandatory. Other fields are the `server` and the `remote_path`, but these values
+should be set to the correct values by default. The sections `generated` and `release` work the same way, the section crafted has only the option to set a local path. For the `crafted` section, it is assumed that the dictionaries are accessed using git and hence this can be kept up-to-date by different procedures.
+
+If you want to skip a section for testing, e.gg. the `generated` section, you
+can just write `skip = yes` as first argument into the section.
+
+
+### Make Rules
+
+As usual, `make help` gives an overview about
+all commands, the following are used most frequently
+
+#### `api`
+
+This generates the FreeDict API file with information about all available
+dictionaries and their release candidates. This target assumes that you have
+python3 and sshfs or rsync and have set up a configuration file as explained in
+the previous section.
+
+#### `api-clean`
+
+If there was a problem during the API generation, it might be necessary to
+umount the remote file systems, if they had been mounted with sshfs previously.
+This rule will invoke the umount commands.
+
+#### `api-validation`
+
+
+There is a Relax NG schema to validate the contents of the generated API. For
+this to work, the configuration option `api_output_path' has to be set and a
+file has to exist at the specified location. This is the case, if you have run
+`make api` before.
+
+Beside the XML structure, the validation step will also check whether the date
+format specified is correct and whether the version adheres to the
+`version.major.minor` versioning schema.
+
+#### `install`
+
+This will install the tools to `$DESTDIR/$PREFIX/share/freedict`. Default is
+`/usr/local/share/freedict`.
+
+#### `release`
+
+This builds a release tarball for the tools directory.
 
