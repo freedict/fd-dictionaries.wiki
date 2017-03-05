@@ -31,7 +31,7 @@ The environment variable FREEDICT_TOOLS
 ---------------------------------------
 
 FreeDict's build system and its scripts need to find its files, located in the
-tools directory. This is done with the `FREEDICT_TOOLS` environment variable. Is
+tools directory. This is done with the `FREEDICT_TOOLS` environment variable. It
 should be set and point to the tools directory.
 
 On UNIX-alike systems, exporting the variable in the  shell configuration as
@@ -50,9 +50,10 @@ The tools directory contains, among other things:
 mk/dicts.mk
 -----------
 
-This file provides all the rules for building a dictionary. It works exactly on
-one dictionary and implements all the logic for the conversion process. A
-minimal Makefile for a dictionary usually looks like this:
+This file provides all the rules for building a dictionary and is included by
+the dictionary Makefile. It works exactly on one dictionary and implements all
+the logic for the conversion process. A minimal Makefile for a dictionary
+usually looks like this:
 
 ```
 FREEDICT_TOOLS ?= ../../tools # fallback, if variable is unset
@@ -71,52 +72,54 @@ XML schemas.
 
 `mk/dicts.mk` provides the support for the following targets (as well as some more internally used targets). If you want a quick overview, just type `make help`.
 
-### Public targets in Makefile.common
-
-#### `all` 
+### `all`  (or `build`)
 
 The default target converts the TEI XML source into the supported output
-formats. Please run `make print-platforms` for a list of supported output formats.
+formats. Please run `make list-platforms` for a list of supported output formats.
 
-#### `clean`
+### `clean`
 
 This removes the non-source files generated during the build of anything from the dictionary module.
 
 
-#### `find-homographs`
+### `find-homographs`
 
 Looks for doubled entries in the TEI file of the dictionary module, i.e. entries with headwords that follow the same orthography. This is useful to remove duplicates from the dictionary.
 
-#### `install`
+### `list-platforms`
+
+This lists all supported output formats / platforms.
+
+### `install`
 
 Install the dictionary to the locale file system. The variables `DESTDIR` and
 `PREFIX` can be used to control the destination.
 
-#### `install-core`
+### `install-core`
 
 Same as `install`, but do not attempt to restart any services.
 
 
-#### `list-platforms`
+### `list-platforms`
 
 List all available platforms.
 
 
-#### `query-PLATFORM`
+### `query-PLATFORM`
 
 Make will exit with an error message and an exit status of 1 if the PLATFORM in question is not supported by this dictionary module. Which platforms are supported is determined by the UNSUPPORTED_PLATFORMS variable. This target is used by the release-PLATFORM targets as a guard to prevent builds for unsupported platforms.
 
-#### `release-PLATFORM`
+### `release-PLATFORM`
 
 This puts a release file for the specified platform into the corresponding directory below `$BUILD_DIR)`, usually `../build`.
 
 Example: `make release-dictd`
 
-#### `test`, `test-reverse`
+### `test`, `test-reverse`
 
 This tests whether all words can be looked up from the dictionary in dictd by extracting a list of headwords, starting a dictd server and looking up each headword in turn.
 
-#### `validation`
+### `validation`
 
 This target is used to check the TEI XML file against the FreeDict RNG schema.
 It is used to spot errors in the dictionary and should be used by each
@@ -145,7 +148,8 @@ destination of the installed dictionaries.
 
 
 Within the tools directory, there is a Makefile which defines targets  relevant
-for the management of the tools.
+for the management of the tools. These targets are mostly relevant for project administrators.
+
 
 ### Creating A FreeDict Configuration
 
@@ -174,7 +178,7 @@ user=humenda
 local_path = ~/daten/quellen/freedict/generated
 
 [crafted]
-local_path = ~/daten/quellen/freedict/git/crafted
+local_path = ~/freedict/git/fd-dictionaries
 ```
 
 The default section  contains global options. The `file_access_via` can be set
@@ -231,6 +235,15 @@ format specified is correct and whether the version adheres to the
 
 This will install the tools to `$DESTDIR/$PREFIX/share/freedict`. Default is
 `/usr/local/share/freedict`.
+
+#### `need-update`
+
+This will parse the source of all dictionaries and the list of released files to
+detect unreleased changes. It will present a table with dictionaries to release.
+
+To execute this target, a configuration has to exist. Please see the
+corresponding section of this chapter.
+
 
 #### `release`
 

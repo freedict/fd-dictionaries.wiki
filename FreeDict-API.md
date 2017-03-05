@@ -11,7 +11,7 @@ continously updated view on all available dictionaries. It can be also used for
 upgrading already installed dictionaries by watching for new releases.
 
 The API file can be retrieved from <https://freedict.org/freedict-database.xml>.
-The following sections will explain through the general structure of this file.
+The following sections will explain the the general structure of this file.
 
 Document Structure
 ------------------
