@@ -95,11 +95,6 @@ This lists all supported output formats / platforms.
 Install the dictionary to the locale file system. The variables `DESTDIR` and
 `PREFIX` can be used to control the destination.
 
-### `install-core`
-
-Same as `install`, but do not attempt to restart any services.
-
-
 ### `list-platforms`
 
 List all available platforms.
@@ -137,7 +132,9 @@ available output formats. This is potentially a very time-consuming process, so
 it can be parallelized. Try `make -j8` if you have a system with eight CPU
 cores.
 
-There is, as for each dictionary, a `install` and a `install-core` rule.
+There is, as for each dictionary, a `install` rule exist. Additionally, there's
+a rule `make install-restart`, which will also attempt to restart the dictd
+daemon after a successful installation.
 `install-core` will install all dictionaries, where `install` will also attempt
 to restart involved services.
 The variables `DESTDIR` and `PREFIX` can be used to control the
