@@ -409,3 +409,18 @@ In fact, we encourage you to use our dictionaries and we provide an API to query
 for the latest versions of the dictionaries. Please have a look at our
 [[FreeDict API|FreeDict-API]] for more details.
 
+How Can I Contribute, Contact You, Etc.?
+-----------------------------------------
+
+We do have a [mailing
+list](https://lists.sourceforge.net/lists/listinfo/freedict-beta), which is best
+for general question on getting started or for one project or the other.
+Browsing through its
+[archive](https://sourceforge.net/p/freedict/mailman/freedict-beta/) is a good
+idea.
+
+If you want interactive answers or just say hi to us, you can find us on
+`#freedict` on the OFTC network. If you have never used IRC before, please
+search and download an IRC client, enter `irc.oftc.net` as server name and join
+the channel `#freedict`.
+
