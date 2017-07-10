@@ -420,7 +420,10 @@ Browsing through its
 idea.
 
 If you want interactive answers or just say hi to us, you can find us on
-`#freedict` on the OFTC network. If you have never used IRC before, please
-search and download an IRC client, enter `irc.oftc.net` as server name and join
-the channel `#freedict`.
+`#freedict` on the OFTC network. If you have never used IRC before, you have two
+options:
+
+-   Try the online version: <http://webchat.oftc.net/?channels=freedict>
+-   Search for an IRC client for your operating system and install it; enter
+    `irc.oftc.net` as server name and join the channel `#freedict`.
 
