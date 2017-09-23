@@ -41,11 +41,15 @@ FreeDict uses [ISO 639-3](http://www.sil.org/iso639-3/codes.asp) language codes 
 I want to contribute to the project. What can I do?
 --------------------------------------------------
 
-Great news :-). Now, the first thing that will never hurt is to announce your plans on [Freedict-beta](https://lists.sourceforge.net/lists/listinfo/freedict-beta), the project mailing list. The next step depends on a lot of issues, here are a few possibilities:
+Great news :-). First, it is a good idea to announce your plans on the
+[Freedict mailing list](https://www.freelists.org/list/freedict).
+The next step depends on a lot of issues, here are a few possibilities:
 
 ### I have access to an interesting dictionary in a different format
 
-The dictionary is on a **free license**, right? We have a few tools in the making, for translating into TEI P5, so please post on Freedict-beta, and we'll see what can be done.
+The dictionary is on a **free license**, right? We have tools for importing
+different formats into our TEI P5 subset, so please post on  our
+[mailing list](https://www.freelists.org/list/freedict), and we'll see what can be done.
 
 Depending on whether we already have a dictionary for the given language pair, and on the quality of your source and (possibly) our source, we can think of several ways to proceed (creating a new dictionary, merger, parallel distribution, etc.).
 
@@ -95,7 +99,7 @@ Read from /{TEI,TEI.2}/teiHeader/fileDesc/titleStmt/respStmt/ where the &lt;resp
                 <respStmt>
                    <!-- for the freedict database -->
                    <resp>Maintainer</resp>
-                   <name>[your name here] &lt;userid@sourceforge.net></name>
+                   <name>[your name here] &lt;option@email.address&gt;</name>
                 </respStmt>
 
 Note that the left angle bracket of a non-element has to be escaped in XML with `&lt;`.
@@ -165,7 +169,7 @@ Initially, it's OK to keep the equivalents inside `<def>`, and it's OK to separa
          </sense>
     </entry>
 
-And if you want to move past this stage, please contact the [Freedict-beta mailing list](https://lists.sourceforge.net/lists/listinfo/freedict-beta), so that we can talk about that. While we adhere to the schema documented in [ch. 9 of the TEI Guidelines](http://www.tei-c.org/release/doc/tei-p5-doc/en/html/DI.html), there are some constraints on what out conversion tools can digest. (BTW, above, I assumed that there is a `xml:id="eng"` attribute on the `<body>`; it is also a good idea to keep one `<pos>` per entry, and treat pairs such as the English verb and noun `<i>`record</i> as separate; if you need to handle this differently, do contact the mailing list).
+And if you want to move past this stage, please contact the [Freedict mailing list](https://www.freelists.org/list/freedict), so that we can talk about that. While we adhere to the schema documented in [ch. 9 of the TEI Guidelines](http://www.tei-c.org/release/doc/tei-p5-doc/en/html/DI.html), there are some constraints on what out conversion tools can digest. (BTW, above, I assumed that there is a `xml:id="eng"` attribute on the `<body>`; it is also a good idea to keep one `<pos>` per entry, and treat pairs such as the English verb and noun `<i>`record</i> as separate; if you need to handle this differently, do contact the mailing list).
 
 What is the minimal header allowed by the TEI?
 ----------------------------------------------
@@ -377,7 +381,7 @@ In many ways. You can for example make sure to tell us about any mistake or inco
 In general, issues are best reported at our
 [issues page](https://github.com/freedict/fd-dictionaries/issues, but it doesn't hurt to
 notify us at our
-[mailing list](https://lists.sourceforge.net/lists/listinfo/freedict-beta).
+[mailing list](https://www.freelists.org/list/freedict).
 
 
 Similarly with the dictionaries themselves. We'll be grateful for error reports. With omissions it's a bit different: if you suggest a new translation and provide a means for us to verify it (just in case -- let's say it's a prank-avoidance mechanism), it can surely be added within hours or days. If you just complain about some word missing, the procedure becomes more difficult and may take a long time to complete. Still, the project trackers are the best way to get such reports to us.
@@ -413,10 +417,11 @@ How Can I Contribute, Contact You, Etc.?
 -----------------------------------------
 
 We do have a [mailing
-list](https://lists.sourceforge.net/lists/listinfo/freedict-beta), which is best
+list](https://www.freelists.org/list/freedict), which is best
 for general question on getting started or for one project or the other.
 Browsing through its
-[archive](https://sourceforge.net/p/freedict/mailman/freedict-beta/) is a good
+[archive](https://www.freelists.org/archive/freedict/)
+and the [old archive]https://sourceforge.net/p/freedict/mailman/freedict-beta/) is a good
 idea.
 
 If you want interactive answers or just say hi to us, you can find us on

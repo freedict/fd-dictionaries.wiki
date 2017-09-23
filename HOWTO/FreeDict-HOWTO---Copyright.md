@@ -2,7 +2,7 @@ Original Copyright Notice
 -------------------------
 
 Copyright (C) 2004-2005 Peter Gossner and Michael Bunk.
-Copyright (C) 2005-2016 The FreeDict project
+Copyright (C) 2005-2017 The FreeDict project
 
 
 Permission is granted to copy, distribute and/or modify this document under the terms of the GNU Free Documentation License, Version 1.2 or [any later version](http://www.gnu.org/copyleft/fdl.html) published by the Free Software Foundation; with no Invariant Sections, no Front-Cover Texts, and no Back-Cover Texts.
@@ -14,7 +14,7 @@ Permissions are extended to copy and distribute translations of this document in
 You may also access the GNU Free Documentation License by accessing manual or info pages on your system:
 
 Try man gfdl, info gfdl, man gpl, info gpl, locate gpl or locate gfdl.
-
+<!--
 Revision History
 ----------------
 
@@ -203,6 +203,8 @@ Finished wikifying the HOWTO (with Michael's consent). From now on, the changelo
 </td>
 </tr>
 </table>
+-->
+
 About the document
 ------------------
 

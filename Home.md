@@ -31,14 +31,14 @@ Development And Contributions
 Below is a list of resources which help to understand the internals of the
 FreeDict project. If you want to contribute and 
 are unsure what to do, please ask on the
-[Freedict mailing list](https://lists.sourceforge.net/lists/listinfo/freedict-beta) or visit us in `#freedict` in the OFTC IRC network (`irc.oftc.net`) or try the [web chat](http://webchat.oftc.net/?channels=freedict).
+[Freedict mailing list](https://www.freelists.org/list/freedict) or visit us in `#freedict` in the OFTC IRC network (`irc.oftc.net`) or try the [web chat](http://webchat.oftc.net/?channels=freedict).
 If you don't have a technical background, please don't hesitate to contact us,
 you can be certainly of great help to our project. If you however are a skilled
 programmer, we definitely are in need for your skills.
 
 
 -   **[[FreeDict HOWTO|FreeDict-HOWTO]]** - a bottom-up guide to learn about FreeDict and its technology
--   [Freedict-beta](https://lists.sourceforge.net/lists/listinfo/freedict-beta) – the project mailing list; any questions should go there
+-   [Freedict-beta](https://www.freelists.org/list/freedict) – the project mailing list; any questions should go there
 -   [[the import centre|Import-Centre]], a place to document programs and scripts which we use to import dictionaries
 -   [The release page](https://sourceforge.net/projects/freedict/files/)
 -   [[Publications and presentations|Publications]] concerning the project

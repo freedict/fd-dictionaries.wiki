@@ -225,7 +225,7 @@ In the following sections, a few example entries are discussed. Please note that
 these are not all possible entries and depending on your particular needs, it
 might be necessary to use a slightly different encoding. On the other hand
 FreeDict slightly limits the TEI standard to achieve some consistancy. When in
-doubt, please ask on the [mailing list.](https://lists.sourceforge.net/lists/.../freedict-beta)
+doubt, please ask on the [mailing list.](https://www.freelists.org/list/freedict)
 
 The explanation of the tags is postponed to the next section
 

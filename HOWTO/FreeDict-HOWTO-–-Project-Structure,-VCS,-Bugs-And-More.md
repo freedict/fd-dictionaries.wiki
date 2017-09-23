@@ -59,7 +59,7 @@ we could easily include in FreeDict.
 Issues should be reported at our [FreeDict issues
 page](http://github.com/freedict/fd-dictionaries/issues), and it is even better
 if you announce your issue on the [FreeDict mailing
-list](https://lists.sourceforge.net/lists/listinfo/freedict-beta); that makes
+list](https://www.freelists.org/list/freedict); that makes
 sure that your voice is heard.
 
 Please do not issues like "please add a Language1-Language2 dictionary, I really
