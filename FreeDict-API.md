@@ -10,7 +10,7 @@ One example application could be a dictionary program, which could provide a
 continously updated view on all available dictionaries. It can be also used for
 upgrading already installed dictionaries by watching for new releases.
 
-The API file can be retrieved from <https://freedict.org/freedict-database.xml>.
+The API file can be retrieved from <http://freedict.org/freedict-database.xml>.
 The following sections will explain the the general structure of this file.
 
 Document Structure
