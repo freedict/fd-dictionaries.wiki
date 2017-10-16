@@ -164,26 +164,26 @@ configuration could look like this:
 ```
 [DEFAULT]
 file_access_via = sshfs
-api_output_path = ~/daten/quellen/freedict/git/crafted/build/freedict-database.xml
+api_output_path = ~/freedict/fd-dictionaries/build
 
 [release]
 user = humenda,freedict
-local_path = ~/daten/quellen/freedict/release
+local_path = ~/freedict/release
 
 [generated]
 user=humenda
-local_path = ~/daten/quellen/freedict/generated
+local_path = ~/freedict/generated
 
 [crafted]
-local_path = ~/freedict/git/fd-dictionaries
+local_path = ~/freedict/fd-dictionaries
 ```
 
 The default section  contains global options. The `file_access_via` can be set
 to either sshfs or rsync and specifies how remote files (e.g. releases) are made
 available. Sshfs will mount the files as a remote file system and rsync will
 synchronize these files locally.\
-The `api_output_path` specifies the resulting file name of the API file (AKA
-freedict-database.xml).
+The `api_output_path` specifies the resulting directory name of the API files (AKA
+`freedict-database.xml` and `freedict-database.json`).
 
 The subsequent sections described different dictionary locations. The crafted
 location is the repository with all hand-crafted dictionaries. The section for
