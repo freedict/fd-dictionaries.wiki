@@ -210,12 +210,6 @@ dictionaries and their release candidates. This target assumes that you have
 python3 and sshfs or rsync and have set up a configuration file as explained in
 the previous section.
 
-#### `api-clean`
-
-If there was a problem during the API generation, it might be necessary to
-umount the remote file systems, if they had been mounted with sshfs previously.
-This rule will invoke the umount commands.
-
 #### `api-validation`
 
 
@@ -233,6 +227,15 @@ format specified is correct and whether the version adheres to the
 This will install the tools to `$DESTDIR/$PREFIX/share/freedict`. Default is
 `/usr/local/share/freedict`.
 
+#### `mount`
+
+Releases and generated dictionaries are on remote machines and need to be made
+accessible. This can be done with either sshfs or rsync. Sshfs can mount remote
+volumes securely, but may be undesirable for slower internet connections. Rsync
+downloads and synchronizes remote files with a local copy and only needs to
+transfer data, if files have been changed.
+This rule will either mount or synchronize the remote data.
+
 #### `need-update`
 
 This will parse the source of all dictionaries and the list of released files to
@@ -245,4 +248,11 @@ corresponding section of this chapter.
 #### `release`
 
 This builds a release tarball for the tools directory.
+
+#### `umount`
+
+Please see the section on `mount` fore more details.
+
+This rule umounts remote shares, if they were mounted before. If your local
+configuration uses rsync, nothing happens.
 
