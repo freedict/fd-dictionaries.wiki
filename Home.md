@@ -21,7 +21,7 @@ Regarding the usage of dictionaries, the following is planned:
 
 -   support more output formats (currently only the dict server format is
     supported)
--   interface with the SimiDic project to get our dictionaries onto Android
+-   interface with Aard2 to get our dictionaries onto Android
 -   provide a more helpful web interface for dictionary lookup
 -   create a Windows installer to bundle a dictionary program with dictionaries
 
