@@ -227,6 +227,13 @@ format specified is correct and whether the version adheres to the
 This will install the tools to `$DESTDIR/$PREFIX/share/freedict`. Default is
 `/usr/local/share/freedict`.
 
+#### `install-deps`
+
+This probes the current operating systems and starts up the package manager to
+install the required dependencies for dictionary development and conversion. At
+the time of writing, Debian-based distributions and Arch GNU/Linux are
+supported.
+
 #### `mount`
 
 Releases and generated dictionaries are on remote machines and need to be made
