@@ -92,6 +92,8 @@ touch babel.cfg # Don't ask me why, it complains otherwise
 lektor build
 ```
 
+After this step, you will find a `.po` file for each language in `"$LEKTOR_PROJECT_ROOT"/i18n/`, and each of these files contains an individual msgid for all strings found in the `contents` folder. Strings which are longer than one paragraph are split up into individual msgids by `lektor-i18n`.
+
 ## Editing the generated `.po` files
 
 This is a manual step! Look into `"$LEKTOR_PROJECT_ROOT"/i18n/` and edit all the translations.
