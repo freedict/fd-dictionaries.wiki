@@ -46,7 +46,7 @@ i18npath = i18n
 
 ## Lektor alternatives/locale configuration
 
-Now edit the `.lektorproject` file in `"$LEKTOR_PROJECT_ROOT"`. This file contains some locale information for Lektor itself. Lektor already has some infrastructure for translations, where you can have multiple ["alternatives"](https://www.getlektor.com/docs/content/alts/) (*side note: I think they called it that just so when you search for Lektor alternatives on google, you still get Lektor as the first hit*) of the same page in different languages. The `lektor-i18n` plugin makes use this system, but it automatically generates these alternative pages based on the translations in the .po files.
+Now edit the `.lektorproject` file in `"$LEKTOR_PROJECT_ROOT"`. This file contains some locale information for Lektor itself. Lektor already has some infrastructure for translations, where you can have multiple ["alternatives"](https://www.getlektor.com/docs/content/alts/) (*side note: I think they called it that just so when you search for Lektor alternatives on google, you still get Lektor as the first hit*) of the same page in different languages. The `lektor-i18n` plugin makes use of this system: it automatically generates these alternative pages based on the translations in the .po files.
 
 Example for `"$LEKTOR_PROJECT_ROOT"/*.lektorproject` (modify accordingly)
 ```ini
