@@ -111,4 +111,4 @@ This populates the `"$LEKTOR_PROJECT_ROOT"/build/` directory with all the final,
 
 # Next steps
 
-We will now need to create a complete template, model, and content definition for the freedict website from scratch. Please discuss; some planning will be necessary for this, and it will take some time. I will update this section in time with a link to the repository, branch, or fork once we have agreed on something.
+We will now need to create a complete template, model, and content definition for the freedict website from scratch. Please discuss; some planning will be necessary for this, and it will take some time. The repository for the new website can be found under https://github.com/freedict/website.
