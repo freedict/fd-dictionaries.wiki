@@ -86,7 +86,7 @@ rule assists by update date, edition, extent, copyright year and change informat
 
 Please note that this rule requires the value `user_name` and optionally
 `full_name` from the FreeDict configuration. Please see the section on
-[how to create a FreeDict configuration](creating-a-freedict-configuration) for
+[how to create a FreeDict configuration](#creating-a-freedict-configuration) for
 more details.
 
 A help screen for this rule can be obtained using `make changelog-help`.
@@ -100,17 +100,13 @@ This removes the non-source files generated during the build of anything from th
 
 This builds and deploys a release to the place where releases should go to,
 something the make system knows best. It requires a
-[FreeDict configuration](creating-a-freedict-configuration). If you want to
+[FreeDict configuration](#creating-a-freedict-configuration). If you want to
 deploy a release again, use `make FORCE=y deploy`.
 
 _Note:_ After the deployment, you should use `make api` to generate a new API
 file.
 
 
-
-### `find-homographs`
-
-Looks for doubled entries in the TEI file of the dictionary module, i.e. entries with headwords that follow the same orthography. This is useful to remove duplicates from the dictionary.
 
 ### `list-platforms`
 
@@ -125,16 +121,21 @@ Install the dictionary to the locale file system. The variables `DESTDIR` and
 
 List all available platforms.
 
+### `qa`
 
-### `query-PLATFORM`
-
-Make will exit with an error message and an exit status of 1 if the PLATFORM in question is not supported by this dictionary module. Which platforms are supported is determined by the UNSUPPORTED_PLATFORMS variable. This target is used by the release-PLATFORM targets as a guard to prevent builds for unsupported platforms.
+This runs all `quality assurance` helpers of FreeDict. This is a strongly
+advised step before a new release of a dictionary.
 
 ### `release-PLATFORM`
 
 This puts a release file for the specified platform into the corresponding directory below `$BUILD_DIR)`, usually `../build`.
 
 Example: `make release-dictd`
+
+### `rm_duplicates`
+
+This tries to find duplicated entries or empty XML nodes and removes them.
+Afterwards, a human-readable diff of the changes is presented to the user.
 
 ### `validation`
 
