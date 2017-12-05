@@ -178,7 +178,7 @@ Within the tools directory, there is a Makefile which defines targets  relevant
 for the management of the tools. These targets are mostly relevant for project administrators.
 
 
-### Creating A FreeDict Configuration <a id="creating-a-freedict-configuration" />
+### Creating A FreeDict Configuration
 
 
 Some of the commands available in the tools directory commands require a
