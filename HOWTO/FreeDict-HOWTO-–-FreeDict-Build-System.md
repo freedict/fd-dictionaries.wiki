@@ -70,7 +70,9 @@ conventions and ship files like COPYING, AUTHORS, etc. FreeDict only mandates a
 ChangeLog,  the Makefile, the dictionary (with icensing information) and some
 XML schemas.
 
-`mk/dicts.mk` provides the support for the following targets (as well as some more internally used targets). If you want a quick overview, just type `make help`.
+`mk/dicts.mk` provides the support for the following targets (as well as some
+more internally used targets). If you want a quick yet mor extensive overview,
+just type `make help`.
 
 ### `all`  (or `build`)
 
@@ -176,7 +178,8 @@ Within the tools directory, there is a Makefile which defines targets  relevant
 for the management of the tools. These targets are mostly relevant for project administrators.
 
 
-### Creating A FreeDict Configuration
+### Creating A FreeDict Configuration <a id="creating-a-freedict-configuration" />
+
 
 Some of the commands available in the tools directory commands require a
 configuration. This configuration configures
