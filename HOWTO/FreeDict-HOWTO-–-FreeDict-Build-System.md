@@ -77,9 +77,35 @@ XML schemas.
 The default target converts the TEI XML source into the supported output
 formats. Please run `make list-platforms` for a list of supported output formats.
 
+### `changelog`
+
+Updating all the pieces of a TEI header for a new release can be tedious. This
+rule assists by update date, edition, extent, copyright year and change information. For  the changelog entry, an editor is opened. The edition has to be given on the command line for instance as:
+
+    make E=1.8.2 changelog
+
+Please note that this rule requires the value `user_name` and optionally
+`full_name` from the FreeDict configuration. Please see the section on
+[how to create a FreeDict configuration](creating-a-freedict-configuration) for
+more details.
+
+A help screen for this rule can be obtained using `make changelog-help`.
+
+
 ### `clean`
 
 This removes the non-source files generated during the build of anything from the dictionary module.
+
+### `deploy`
+
+This builds and deploys a release to the place where releases should go to,
+something the make system knows best. It requires a
+[FreeDict configuration](creating-a-freedict-configuration). If you want to
+deploy a release again, use `make FORCE=y deploy`.
+
+_Note:_ After the deployment, you should use `make api` to generate a new API
+file.
+
 
 
 ### `find-homographs`
@@ -110,15 +136,16 @@ This puts a release file for the specified platform into the corresponding direc
 
 Example: `make release-dictd`
 
-### `test`, `test-reverse`
-
-This tests whether all words can be looked up from the dictionary in dictd by extracting a list of headwords, starting a dictd server and looking up each headword in turn.
-
 ### `validation`
 
 This target is used to check the TEI XML file against the FreeDict RNG schema.
 It is used to spot errors in the dictionary and should be used by each
 dictionary maintainer, to make sure that their dictionaries adhere to the rules.
+
+### `version`
+
+Output the current version of the dictionary.
+
 
 `mk/dictroot.mk`
 ----------------
@@ -132,7 +159,7 @@ available output formats. This is potentially a very time-consuming process, so
 it can be parallelized. Try `make -j8` if you have a system with eight CPU
 cores.
 
-There is, as for each dictionary, a `install` rule exist. Additionally, there's
+There is, as for each dictionary, a `install` rule. Additionally, there's
 a rule `make install-restart`, which will also attempt to restart the dictd
 daemon after a successful installation.
 `install-core` will install all dictionaries, where `install` will also attempt
@@ -152,10 +179,8 @@ for the management of the tools. These targets are mostly relevant for project a
 
 Some of the commands available in the tools directory commands require a
 configuration. This configuration configures
-paths and user credential to access certain parts of FreeDict's release
-infrastructure. This is probably only relevant if you intend to make a release
-yourself (which is the job of a project administrator). You can skip this
-section otherwise.
+paths and user credentials to access certain parts of FreeDict's release
+infrastructure or to automate the changelog creation.
 
 A configuration has to be in `%LOCALAPPDATA%` on Windows and in
 `$HOME/.config/freedict/freedictrc` on UNIX-alike systems. A absolute minimal
@@ -183,11 +208,13 @@ to either sshfs or rsync and specifies how remote files (e.g. releases) are made
 available. Sshfs will mount the files as a remote file system and rsync will
 synchronize these files locally.\
 The `api_output_path` specifies the resulting directory name of the API files (AKA
-`freedict-database.xml` and `freedict-database.json`).
+`freedict-database.xml` and `freedict-database.json`). It is also advised to add
+`user_name` and `full_name` to the `DEFAULT` section to the GitHub and real name
+respectively. They will be used for instance in the `make changelog` rule.
 
-The subsequent sections described different dictionary locations. The crafted
-location is the repository with all hand-crafted dictionaries. The section for
-`generated` dictionaries is a remote folder which contains all automatically
+The subsequent sections described different locations for dictionaries. The
+crafted location is the repository with all hand-crafted dictionaries.
+The section for `generated` dictionaries is a remote folder which contains all automatically
 imported dictionaries. Since these dictionaries are generated, it doesn't make
 sense to version-control them, only the script needs to be under version
 control. To access these generated files, a local path and a user name is
