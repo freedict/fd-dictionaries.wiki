@@ -215,8 +215,6 @@ Example:
         <item>add more words</item>
       </list>
     </change>
-        </list>
-      </change>
 
 Entry Examples
 --------------
