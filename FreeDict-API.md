@@ -67,10 +67,9 @@ required attributes, listed in the table below.
 
 | name  			| Explanation                                           |
 | ----------------- | ----------------------------------------------------- |
-| platform          | target platform, e.g. dict-tgz for a file intended for the dict server in a TGZ archive |
+| platform          | target platform, e.g. dictd for a file intended for the dict server in a `.tar.xz` archive (try `make list-platforms` in a dictionary of your choice for an up-to-date list) |
 | version           | same format as `edition` of the Dictionary node, see [overview table](#dict_attributes) |
 | date              | same format as for the Dictionary node, see [overview table](#dict_attributes) |
-| date              | yes      | date in the format year-month-day (year 4 digits, month 2 digits, day 2 digits) |
 | size              | size of the download, in bytes                        |
 | URL 		        | download link |
 
