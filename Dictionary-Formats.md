@@ -17,6 +17,7 @@ Formats for end users
 -   Structure: see http://www.stardict.org/StarDictFileFormat
     -   can support markup of entries, but plain text is default
 -   Used by: [Stardict](http://qstardict.ylsoftware.com), [GoldenDict](GoldenDict.org), [QDict](https://play.google.com/store/apps/details?id=com.annie.dictionary&hl=en), [SDCV (command-line)](http://sdcv.sourceforge.net/)
+-   2017: seems inactive
 
 ### [Slob](https://github.com/itkach/slob)
 - Structure: Slob (sorted list of blobs) is a read-only, compressed data store with dictionary-like interface to look up content by text keys
@@ -35,4 +36,5 @@ Group](http://tei-c.org)
 ## [XDXF](https://github.com/soshial/xdxf_makedict)
 -   Aims at providing a common file format for dictionary exchange, similar to
     FreeDict's approach to have a pivot format for dictionary distribution
+-   seems inactive
 
