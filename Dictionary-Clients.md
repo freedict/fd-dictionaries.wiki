@@ -73,8 +73,6 @@ These client applications can't read FreeDict dictionaries or the support has no
 - License: Apache 2.0
 - Source code: https://github.com/madmanteam/QDict
 
-### Cross-Platform
-
 #### [Aard 2](http://aarddict.org/)
 - General purpose dictionary for Wikipedia and Wiktionary pages and similar data sets.
 - Uses the slob format
