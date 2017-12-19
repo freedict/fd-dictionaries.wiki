@@ -3,38 +3,21 @@ An informal and messy list of things to do. May be used for quick notes before t
 To-Dos proper
 -------------
 
-### Wiki
-
--   MFAQ: add the non-server method of access (GoldenDict)
--   check whether `[[_TOC_]]` is supported in GitHub wikis and use them for the
-    HOWTO chapters
--   update Chapter 4
-
 ### Front-End
 
--   how about upgrading Michael's freedict-editor to a simple form of TEI-P5?
--   Beata and Piotr use FLEx for the non-FreeDict Swahili-Polish dictionary; Piotr plans to create a LIFT-TEI roundtripping system that could be used for FreeDict as well
 -   introduce changes for OLAC
 -   restrict the ODD further (hmm, create a higher level ODD, that is... enumerate @type for cit ("dicteg", "trans"?), types of notes(?), etc.)
 -   think of setting up an ontology for grammatical stuff, either GOLD or (perhaps easier?) ISOCat (see [a proposal](https://github.com/freedict/fd-dictionaries/blob/master/shared/FreeDict_ontology.xml))
--   look at other dictionary formats
-    -   StarDict people seemed not interested in cooperation
-    -   SimiDic: hard to get contact to developers
 -   consider the switch to XSLT 2.0 for the style sheets
     -   2016: no full and free open-source implementation available
 -   implement symlinks to schemas and such at last (?) -- but some software (oXygen) doesn't understand symlinks (post in oXygen forums); this is **important**, because otherwise we'll have to update stuff by hand from [shared/](https://github.com/freedict/fd-dictionaries/tree/master/shared)
 -   post at least some of this list to the issue tracker...
--   don't forget about the idea of getting rid of the "Maintainer" field from dictionary headers
--   modify gender symbols to be more readable than e.g. `<n m>` (`<n masc>` seems better), e.g. in [Khasi-English](https://github.com/freedict/fd-dictionaries/tree/master/kha-eng)
 
 ### Open Issues From TEI P5-P5 migration
-notes written during the switch to TEI-P5
 
 -   introduce the header plug-in to the ontology interface
--   there are still brackets used in some of them (kha-deu, but also others)
 -   Ergane dictionaries:
     -   some multi-word entry words are trimmed -- make sure to fix that, too
-    -   some equivalents are repeated
 -   some English pronunciation info is suboptimal or just wrong; stress marks are missing, too; possibly, use the English-Polish dictionary as the template, or go for something else that is standard.
 -   the distribution of equivalents across senses or just cits within a single sense may sometimes be odd (this is a general lexicographic issue)
 -   possible task: sensible reversal of an existing monodirectional dictionary
