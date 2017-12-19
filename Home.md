@@ -1,4 +1,5 @@
-# Welcome to the wiki of the [FreeDict project](http://freedict.org)
+Welcome to the wiki of the [FreeDict project](http://freedict.org)
+==================================================================
 
 This wiki documents the software and formats that we use within FreeDict. It
 serves as an entrance point for new starters as well as for developers, which
@@ -10,18 +11,16 @@ As a normal user, you probably simply ask yourself:
 Priorities
 ----------
 
-Top priorities for the project were and still are:
+Top priorities for the project are:
 
 -   work on tightening the dictionary schemas,
--   making the databases fully machine-readable,
+    -   making the databases fully machine-readable,
 -   aligning the content of grammatical descriptions against a reference ontology.
 -   update the web site
 
 Regarding the usage of dictionaries, the following is planned:
 
--   support more output formats (currently only the dict server format is
-    supported)
--   interface with Aard2 to get our dictionaries onto Android
+-   support more output formats (we always want this)
 -   provide a more helpful web interface for dictionary lookup
 -   create a Windows installer to bundle a dictionary program with dictionaries
 
