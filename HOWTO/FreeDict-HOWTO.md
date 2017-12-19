@@ -1,6 +1,6 @@
-This document describes how to build, install and improve FreeDict project dictionaries. It is aimed at developers rather than end users and was written from the point of view of a GNU/Linux based platform. Generally the information should be portable across any open operating system. The approach is reasonably comprehensive. Information is given on installation issues, XML basics, editor selection/setup, developer tools etc.
+This document describes how to build, install and improve FreeDict project dictionaries. It is aimed at developers rather than end users and was written from the point of view of a GNU/Linux based platform. Generally the information should be portable across any unix-alike operating system. The approach is reasonably comprehensive. Information is given on installation issues, XML basics, editor selection/setup, developer tools etc.
 
-Please see the [[Copyright|FreeDict-HOWTO-Copyright]] for any licensing issues.
+Please see the [[Copyright|FreeDict-HOWTO-Copyright]] for licencing information.
 
 Table of Contents
 -----------------
@@ -15,10 +15,9 @@ Table of Contents
     -   [[2. XML Markup|FreeDict HOWTO – XML Markup]]
     -   [[3. Unicode|FreeDict-HOWTO-–-Unicode]]
 -   Part II. Constructing a translating dictionary
-    -   [[4. Installing the TEI DTDs|FreeDict-HOWTO-–-Installing-the-TEI-DTDs]]
-    -   [[5. Writing a FreeDict Dictionary|FreeDict-HOWTO-–-Writing-A-FreeDict-Dictionary]]
-    -   [[6. Writing Text Encoding Initiative XML Files|FreeDict-HOWTO-–-Writing-Text-Encoding-Initiative-XML-Files]]
-    -   [[7. Importing A Dictionary from the `.dict` Format|FreeDict-HOWTO-–-Importing-A-Dictionary-From-The-.dict-Format]]
+    -   [[4. Writing a FreeDict Dictionary|FreeDict-HOWTO-–-Writing-A-FreeDict-Dictionary]]
+    -   [[5. Writing Text Encoding Initiative XML Files|FreeDict-HOWTO-–-Writing-Text-Encoding-Initiative-XML-Files]]
+    -   [[6. Importing A Dictionary from the `.dict` Format|FreeDict-HOWTO-–-Importing-A-Dictionary-From-The-.dict-Format]]
 
 -   Part III. FreeDict Build System and Submitting New Dictionaries
 
@@ -26,17 +25,16 @@ Table of Contents
     for inclusion into FreeDict, you can read now about the steps and
     background to get your dictionary into FreeDict.
 
-    -   [[8. FreeDict Build System|FreeDict-HOWTO-–-FreeDict-Build-System]]
-    -   [[9. Project Structure, VCS, Bugs And More|FreeDict-HOWTO-–-Project-Structure,-VCS,-Bugs-And-More]]
+    -   [[7. FreeDict Build System|FreeDict-HOWTO-–-FreeDict-Build-System]]
+    -   [[8. Project Structure, VCS, Bugs And More|FreeDict-HOWTO-–-Project-Structure,-VCS,-Bugs-And-More]]
 -   Part IV. Developer's toolkit
 
-    <small>Here we outline the tools needed or useful for building, editing and maintaining translating dictionaries.</small>
+    This part discusses building, editing and maintaining translating dictionaries.
+    The scripts and stylesheets mentioned in the following chapters can be found in the [tools Git repository](https://github.com/freedict/tools) of the FreeDict project.
 
-    <small>Most scripts and stylesheets mentioned in the following chapters can be found in the [tools module in the Git repository](http://github.com/freedict/fd-dictionaries/tree/master/tools) of the FreeDict project.</small>
-
-    -   [[10. Editing TEI XML|FreeDict-HOWTO-–-Editing-TEI-XML]]
-    -   [[11. Validating TEI Dictionaries|FreeDict-HOWTO-–-Validating-TEI-Dictionaries]]
-    -   [[12. Stylesheets|FreeDict-HOWTO-–-Stylesheets]]
+    -   [[9. Editing TEI XML|FreeDict-HOWTO-–-Editing-TEI-XML]]
+    -   [[10. Validating TEI Dictionaries|FreeDict-HOWTO-–-Validating-TEI-Dictionaries]]
+    -   [[11. Stylesheets|FreeDict-HOWTO-–-Stylesheets]]
 
 Epigram
 -------

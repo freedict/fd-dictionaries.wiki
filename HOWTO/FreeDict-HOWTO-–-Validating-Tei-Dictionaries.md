@@ -5,18 +5,20 @@ title: FreeDict HOWTO - Validating TEI dictionaries
 Validating TEI dictionaries
 ===========================
 
-[[__TOC__]]
+Before releasing a new version, you should validate your dictionary.
+This makes sure that the markup is correct, both on a syntactic and to some
+extent also on a semantic level. This requires a FreeDict RNG schema to be
+present in the same directory as your dictionary. This is usually the case and
+is often a symlink to the directory called `shared`.
 
-Validating TEI files requires an installed version of the TEI DTD and a validating XML parser. It is assumed you have sp or opensp installed. These make the commands nsgmls respective onsgmls available.
+The validation is started by issuing
 
-Validation should be available as a target in the Makefile of each dictionary module. Try make validation for the dictionary module you want to validate (cd to it first).
+    $ make validation
 
-The Makefile target itself is simple. It sets some environment variables, so that nsgmls can find the DTDs, tells it to handle XML data and then calls it.
+A valid TEI file isn't necessarily a guarantee for a good dictionary. Therefore,
+a few helper scripts check the content of the dictionary and report problems. To
+run these, just execute
 
-This is what is done:
+    $ make qa
 
-            test -e $(XMLSOC) || (echo "Please set path to xml.soc file!"; exit 1)
-            export SP_ENCODING=XML
-            export SP_CHARSET_FIXED=YES
-            export SGML_CATALOG_FILES="$(XMLSOC):$(CATALOGS)"
-            nsgmls -s -E 10 $(LANGUAGE).tei
+Qa stands for quality assurance and also includes the validation target.
