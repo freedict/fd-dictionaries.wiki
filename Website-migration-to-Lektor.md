@@ -1,16 +1,19 @@
+# Lektor Migration Plan
+
 This page collects some guidance about how to set up a first static website using [Lektor](https://github.com/lektor/lektor) and how to integrate `gettext` translations with the [lektor-i18n plugin](https://github.com/numericube/lektor-i18n-plugin). This is by no means final and is primarily aimed at warming everybody up with the tools and getting a first working build.
 
-# Prerequisites
+## Prerequisites
 
 Install the following packages on the system where you want to build the website:
 * Lektor and its dependencies, most notably Python 3(?)
 * [`python-babel`](https://github.com/python-babel/babel)
+    * gettext
 
 If you want to host the website and look at it in the browser, you will need a HTTP server as well. Take whichever you prefer.
 
-# Tutorial: Initial project setup
+## Tutorial: Initial project setup
 
-## Creating the Lektor-specific folder structure
+### Creating the Lektor-specific folder structure
 
 The first step to set up any Lektor project is to `cd` your way into the folder where you want to create the project, and then invoke:
 
@@ -22,7 +25,7 @@ This step is interactive and creates a subfolder in `pwd` with the project name 
 
 Go into the newly created subdirectory with `cd`. I will from now on refer to this as `$LEKTOR_PROJECT_ROOT`.
 
-## `lektor-i18n` plugin-specific configuration
+### `lektor-i18n` plugin-specific configuration
 
 Execute the following commands:
 
@@ -42,9 +45,10 @@ Example for `"$LEKTOR_PROJECT_ROOT"/configs/i18n.ini` (modify accordingly)
 content = en
 translations = da,de
 i18npath = i18n
+translate_paragraphwise = True
 ```
 
-## Lektor alternatives/locale configuration
+### Lektor alternatives/locale configuration
 
 Now edit the `.lektorproject` file in `"$LEKTOR_PROJECT_ROOT"`. This file contains some locale information for Lektor itself. Lektor already has some infrastructure for translations, where you can have multiple ["alternatives"](https://www.getlektor.com/docs/content/alts/) (*side note: I think they called it that just so when you search for Lektor alternatives on google, you still get Lektor as the first hit*) of the same page in different languages. The `lektor-i18n` plugin makes use of this system: it automatically generates these alternative pages based on the translations in the .po files.
 
@@ -74,7 +78,7 @@ locale = de
 
 *Note: this file should of course have as many "alternatives" sections as there are languages in the `translations` variable in `"$LEKTOR_PROJECT_ROOT"/configs/i18n.ini`.*
 
-## Marking the translatable parts of the website
+#### Marking the translatable parts of the website
 
 Now as a next step, we must mark all the strings that `lektor-i18n` should care about, i.e. which parts of the website should be translated. For this, mark all translatable fields in any of the `.ini` files inside `"$LEKTOR_PROJECT_ROOT"/models/` with an additional `translate = True`.
 
@@ -82,7 +86,7 @@ Now as a next step, we must mark all the strings that `lektor-i18n` should care 
 
 **Example**: the variable `{{ this.title }}` in line 3 of `"$LEKTOR_PROJECT_ROOT"/templates/blog-post.html` is defined by the `[fields.title]` section of `"$LEKTOR_PROJECT_ROOT"/models/blog-post.ini` and the actual content which will be replaced in this case can be found in the `title` variable of `"$LEKTOR_PROJECT_ROOT"/content/blog/first-post/contents.lr`.
 
-## Generating the initial `.pot` file
+#### Generating the initial `.pot` file
 
 In the next step, `lektor-i18n` will create the `.pot` and `.po` files containing all the strings in the `"$LEKTOR_PROJECT_ROOT"/contents/` folder which match any of the fields marked as translatable. The `.po` files will end up in `"$LEKTOR_PROJECT_ROOT"/i18n/`, as discussed before. To do this, run:
 
@@ -94,9 +98,16 @@ lektor build
 
 After this step, you will find a `.po` file for each language in `"$LEKTOR_PROJECT_ROOT"/i18n/`, and each of these files contains an individual msgid for all strings found in the `contents` folder. Strings which are longer than one paragraph are split up into individual msgids by `lektor-i18n`.
 
-## Editing the generated `.po` files
+#### Editing the generated `.po` files
 
 This is a manual step! Look into `"$LEKTOR_PROJECT_ROOT"/i18n/` and edit all the translations.
+
+### Adding the `lektor-markdown-header-anchors = 0.2` plugin
+
+
+lektor plugins add lektor-markdown-header-anchors = 0.2
+
+This plugin is required to build the table of contents for certain pages.
 
 ## Building the resulting static website
 
@@ -109,6 +120,4 @@ lektor build --output-path build
 
 This populates the `"$LEKTOR_PROJECT_ROOT"/build/` directory with all the final, translated `.html` files. It can be hosted by any moderately decent HTTP(s) server.
 
-# Next steps
 
-We will now need to create a complete template, model, and content definition for the freedict website from scratch. Please discuss; some planning will be necessary for this, and it will take some time. The repository for the new website can be found under https://github.com/freedict/website.
