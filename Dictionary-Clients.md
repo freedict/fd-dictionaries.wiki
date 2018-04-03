@@ -16,14 +16,19 @@ When adding new entries please try to:
 
 ## Web
 
-### [FreeDict Online Query at Uni-Leipzig](http://dict.uni-leipzig.de/dictd)
-basic web interface for dictd using FreeDict dictionaries
-
 ### [Dict, the Firefox/Thunderbird extension](<https://sourceforge.net/projects/dictextension/>) (offers right-mouse-button lookup)
 The freshest FreeDict dictionaries are available from dict.uni-leipzig.de and amos.klf.uw.edu.pl (you need to set one of them as the default server in the configuration options of the extension)
 
 
 ## GNU/Linux and Windows
+
+### Dictd
+
+-   The dictd is a service to provide a dictionary server for both local and
+    online usage. It comes with a simple command-line client called "dict". Its
+    simplicity make it suitable for quick testing of dictionaries.  
+-  Debian and derivatives (as Ubuntu): `apt install dict-client`
+    -   optionally `sudo apt install dictd` for the server)
 
 ### Gnome-Dictionary <https://wiki.gnome.org/Apps/Dictionary>
 -   default GNOME desktop dictionary
