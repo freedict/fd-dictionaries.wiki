@@ -1,6 +1,6 @@
 This is a page that attempts to list the currently working dictionary servers.
 
-The most important dict server is is `dictd` from the DICT Development Group, available almost locally, at <http://sourceforge.net/projects/dict/>
+The most important dict server is `dictd` from the DICT Development Group, available almost locally, at <http://sourceforge.net/projects/dict/>
 
 Others include:
 

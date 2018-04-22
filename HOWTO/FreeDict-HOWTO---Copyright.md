@@ -184,8 +184,7 @@ Added section about bedic platform.
 </tr>
 <tr>
 <td align="left">
-Revision 0.0.8 ([FreeDict Wiki](http://apps.sourceforge.net/mediawiki/freedict/index.php?title=Main_Page)!)
-
+Revision 0.1
 </td>
 <td align="left">
 Sun Nov 15 2008

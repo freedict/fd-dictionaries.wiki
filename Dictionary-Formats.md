@@ -16,7 +16,7 @@ Formats for end users
 ### [Stardict](http://stardict-4.sourceforge.net/)
 -   Structure: see http://www.stardict.org/StarDictFileFormat
     -   can support markup of entries, but plain text is default
--   Used by: [Stardict](http://qstardict.ylsoftware.com), [GoldenDict](GoldenDict.org), [QDict](https://play.google.com/store/apps/details?id=com.annie.dictionary&hl=en), [SDCV (command-line)](http://sdcv.sourceforge.net/)
+-   Used by: [Stardict](http://qstardict.ylsoftware.com), [GoldenDict](GoldenDict.org), [QDict](https://play.google.com/store/apps/details?id=com.annie.dictionary&hl=en), [SDCV (command-line)](http://dushistov.github.io/sdcv/)
 -   2017: seems inactive
 
 ### [Slob](https://github.com/itkach/slob)

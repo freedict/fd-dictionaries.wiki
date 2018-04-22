@@ -39,7 +39,7 @@ programmer, we definitely are in need for your skills.
 -   **[[FreeDict HOWTO|FreeDict-HOWTO]]** - a bottom-up guide to learn about FreeDict and its technology
 -   [Freedict Mailing List](https://www.freelists.org/list/freedict) – any questions should go there
 -   [[the import centre|Import-Centre]], a place to document programs and scripts which we use to import dictionaries
--   [The release page](https://sourceforge.net/projects/freedict/files/)
+-   [The downloads page](https://freedict.org/downloads)
 -   [[Publications and presentations|Publications]] concerning the project
 -   **[[Adopt a dictionary|Dictionary-Maintainers]]** – a community programme for those who care about neglected dictionaries!
 -   [[To Do list|To-Do-list]]
