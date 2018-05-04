@@ -49,6 +49,10 @@ The freshest FreeDict dictionaries are available from dict.uni-leipzig.de and am
 -   dictionary, <http://www.myrkr.in-berlin.de/dictionary/index.html>
 -   lookup, <http://packages.ubuntu.com/hu/dapper-updates/text/lookup-el> (find a better link)
 
+### XFCE4 Dictionary <https://goodies.xfce.org/projects/applications/xfce4-dict>
+-   Allows to search different dictionary services, including a local dictd instance (see above).
+-   Features a plugin for the XFCE panel.
+
 Unsupported Dictionary Software
 ===============================
 
