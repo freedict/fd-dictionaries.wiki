@@ -4,7 +4,9 @@ FreeDict API
 Overview
 --------
 
-The FreeDict API is a statically generated resource. It comes in two flavours:
+The FreeDict API is a statically generated resource, providing information about
+all available dictionaries, including name, headword count, maintainer, download
+links and checksums of the downloads. It comes in two flavours:
 XML and JSON. Most of the FreeDict tooling uses the XML version, but new
 projects are free to choose whatever version. The API allows retrieving
 information about the dictionaries, their meta data and their releases (with
@@ -71,7 +73,8 @@ required attributes, listed in the table below.
 | version           | same format as `edition` of the Dictionary node, see [overview table](#dict_attributes) |
 | date              | same format as for the Dictionary node, see [overview table](#dict_attributes) |
 | size              | size of the download, in bytes                        |
-| URL 		        | download link |
+| size              | size of the download, in bytes                        |
+| checksum          | SHA512 checksum of the downloadable file to validate its integrity after download |
 
 
 ### Validation / Schema
