@@ -27,8 +27,18 @@ with the API generation.
 
 All paths are relative to the tools directory, if not stated otherwise.
 
-The environment variable FREEDICT_TOOLS
----------------------------------------
+Installation
+---------
+
+You should have a local copy of the tools repository, for instance, by cloning
+it:
+
+    git clone https://github.com/freedict/tools
+
+The path to this directory may not contain space, this is a restriction Make
+puts on us.
+
+### The environment variable FREEDICT_TOOLS
 
 FreeDict's build system and its scripts need to find its files, located in the
 tools directory. This is done with the `FREEDICT_TOOLS` environment variable. It
@@ -38,6 +48,33 @@ On UNIX-alike systems, exporting the variable in the  shell configuration as
 `export FREEDICT_TOOLS=/path/...` is enough. On Windows, the environment
 variable must be set in the system settings. Since the approach changes over
 time, it is best to search for the exact steps on the internet.
+
+
+### Python Scripts
+
+Some bits for converting dictionaries (and for managing them) require Python. To
+make this process painless, our buildsystem will assist you in setting up the
+environment. Before you start, you should make sure that the following packages
+are installed:
+
+-   Python >= 3.4
+-   libicu-dev
+-   python3-dev
+
+(these are the names of a Debian or derived distribution).
+
+Afterwards, you can execute the `mk_venv` rule from the root directory of the
+tools repository. A virtual environment (**venv**) is Python's way of installing
+libraries and programs locally without affecting the system-wide installation.
+If you want to understand how this works and what this command does, use
+`make
+mk_venv-help`. For shortness reasons, the command for installing
+the virtual environment to the directory ../fd_venv is given below:
+
+    make mk_venv P=../fd_venv
+
+Make System Structure
+---------------------
 
 The tools directory contains, among other things:
 

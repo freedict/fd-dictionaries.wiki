@@ -45,7 +45,7 @@ The snare is the means to get the rabbit where you want it,
 catch the rabbit and forget the snare.
 Words are the means to get the idea where you want it,
 catch on to the idea and you forget about the words.
- Where shall I find a man who forgets about words, and have a word with him?
+Where shall I find a man who forgets about words, and have a word with him?
 
 Chuang Tzu
 
