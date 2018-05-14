@@ -68,7 +68,9 @@ tools repository. A virtual environment (**venv**) is Python's way of installing
 libraries and programs locally without affecting the system-wide installation.
 If you want to understand how this works and what this command does, use
 `make
-mk_venv-help`. For shortness reasons, the command for installing
+mk_venv-help` and the excellent tutorial from
+<https://developer.akamai.com/blog/2017/06/21/building-virtual-python-environment/>.
+For shortness reasons, the command for installing
 the virtual environment to the directory ../fd_venv is given below:
 
     make mk_venv P=../fd_venv
