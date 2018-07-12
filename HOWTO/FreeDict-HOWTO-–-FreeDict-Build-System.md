@@ -246,10 +246,13 @@ local_path = ~/freedict/generated
 local_path = ~/freedict/fd-dictionaries
 ```
 
-The default section  contains global options. The `file_access_via` can be set
-to either sshfs or rsync and specifies how remote files (e.g. releases) are made
-available. Sshfs will mount the files as a remote file system and rsync will
-synchronize these files locally.\
+The default section  contains global options. The `file_access_via` is used to
+determine the method to access remote files of the project, including releases
+and auto-importred dictionaries.  At the moment, SSHFS and unison are supported
+(spelled in lower case in the configuration).
+SSHFS will mount the files as a remote file system (UNIX only) and Unison will
+synchronise these files with the server, so that you have a copy to work with.
+
 The `api_output_path` specifies the resulting directory name of the API files (AKA
 `freedict-database.xml` and `freedict-database.json`). It is also advised to add
 `user_name` and `full_name` to the `DEFAULT` section to the GitHub and real name
@@ -277,7 +280,7 @@ all commands, the following are used most frequently
 
 This generates the FreeDict API file with information about all available
 dictionaries and their release candidates. This target assumes that you have
-python3 and sshfs or rsync and have set up a configuration file as explained in
+python3 and SSHFS or Unison and have set up a configuration file as explained in
 the previous section.
 
 #### `api-validation`
@@ -307,9 +310,9 @@ supported.
 #### `mount`
 
 Releases and generated dictionaries are on remote machines and need to be made
-accessible. This can be done with either sshfs or rsync. Sshfs can mount remote
-volumes securely, but may be undesirable for slower internet connections. Rsync
-downloads and synchronizes remote files with a local copy and only needs to
+accessible. This can be done with either SSHFS or Unison. Sshfs can mount remote
+volumes securely, but may be undesirable for slower internet connections. Unison
+downloads and synchronises remote files with a local copy and only needs to
 transfer data, if files have been changed.
 This rule will either mount or synchronize the remote data.
 
@@ -330,6 +333,5 @@ This builds a release tarball for the tools directory.
 
 Please see the section on `mount` fore more details.
 
-This rule umounts remote shares, if they were mounted before. If your local
-configuration uses rsync, nothing happens.
+This rule umounts remote shares, if they were mounted before.
 
