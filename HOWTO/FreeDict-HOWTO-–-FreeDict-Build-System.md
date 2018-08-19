@@ -75,6 +75,13 @@ the virtual environment to the directory ../fd_venv is given below:
 
     make mk_venv P=../fd_venv
 
+***Note:** If the creation of your virtual environment fails with a python
+traceback ending on
+`FileNotFoundError: [Errno 2] No such file or directory: 'icu-config'` you need
+to install the libicu headers, on Debian/Ubuntu, execute
+`sudo apt install libicu-dev`.
+
+
 Make System Structure
 ---------------------
 
