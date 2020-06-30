@@ -1,13 +1,12 @@
 Writing Text Encoding Initiative XML Files
 ==========================================
 
-<!-- [[_TOC_]] -->
-
 **Abstract**
 
-**The Text Encoding Initiative.** “The TEI (Text Encoding Initiative) is an international research effort established in 1987, intended to produce a community-based standard for encoding and interchange of texts.” (<http://www.tei-c.org/About/charter.xml>)
 
-This section gives examples and explanations of using the TEI XML format to write and deliver your dictionary. At this point, you should have checked out a [clone](https://github.com/freedict/fd-dictionaries.git) of our repository to have the toold and DTD's available. However, this is not mandatory.
+This section gives examples and explanations of using the TEI XML format to write and deliver your dictionary. At this point, you should have a [clone](https://github.com/freedict/fd-dictionaries.git) of our repository to have the toold and DTD's available. However, this is not mandatory.
+
+**The Text Encoding Initiative.** “The TEI (Text Encoding Initiative) is an international research effort established in 1987, intended to produce a community-based standard for encoding and interchange of texts.” (<http://www.tei-c.org/About/charter.xml>)
 
 The XML Declaration
 -------------------
