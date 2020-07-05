@@ -1,8 +1,8 @@
 XML Markup
 ==========
 
-FreeDict dictionaries are marked up using the XML version of the [Text Encoding Initiative](https://de.wikipedia.org/wiki/Text_Encoding_Initiative), [Chapter 9 (Dictionaries)](http://www.tei-c.org/release/doc/tei-p5-doc/en/html/DI.html). This format has been widely adopted throughout the linguistics community and can serve both as base for human-readable dictionaries as well as machine-readable corpora. This section discusses technical advantages and disadvantages of this chapter. For a more practical introduction to the format, please see the section on [[Writing TEI XML|FreeDict-HOWTO---Writing-A-FreeDict-Dictionary]].
-
+FreeDict dictionaries are marked up using the XML version of the [Text Encoding Initiative](https://de.wikipedia.org/wiki/Text_Encoding_Initiative), [Chapter 9 (Dictionaries)](http://www.tei-c.org/release/doc/tei-p5-doc/en/html/DI.html). This format has been widely adopted throughout the linguistics community and can serve both as base for human-readable dictionaries as well as machine-readable corpora. This section discusses technical advantages and disadvantages of this chapter. For a more practical introduction to the format, please see the chapter on 
+[[Editing TEI XML|FreeDict-HOWTO-–-Editing-TEI-XML]].
 Full instructions are given in the "Writing a FreeDict Dictionary" section. We are also developing and testing tools that may be suitable for automating most of this.
 
 There are many advantages to using a standard content based approach like this:
