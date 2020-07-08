@@ -1,5 +1,8 @@
 This document describes how to build, install and improve FreeDict project dictionaries. It is aimed at developers rather than end users and was written from the point of view of a GNU/Linux based platform. Generally the information should be portable across any unix-alike operating system. The approach is reasonably comprehensive. Information is given on installation issues, XML basics, editor selection/setup, developer tools etc.
 
+This documentation is meant to be queried in order. In particular, chapters that
+the reader is familiar with, can be skipped.
+
 Please see the [[Copyright|FreeDict-HOWTO-Copyright]] for licencing information.
 
 Table of Contents

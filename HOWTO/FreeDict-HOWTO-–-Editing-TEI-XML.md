@@ -1,5 +1,3 @@
-<!-- [[__TOC__]] --<! 
-
 Editing TEI XML
 ===============
 
@@ -515,5 +513,3 @@ Spend some time doing the tutorials, it is time very well spent. In the meantime
 Now I have either saved you a LOT of time or confused you hopelessly. In the latter case I am very sorry. Restore the above files form your saved copies of the originals... you did that right :) and start xemacs again.
 
 Explore the GUI and buffer interfaces to the configuration settings, they really are quite extensive (you can enter your latitude and longitude and have your sunrise sunset and day lengths for example, you can have yourself psychoanalysed and play games, write mail, etc etc... Emacsen are designed to run on a X powered graphical interface or from a real console (or even a virtual terminal, they take full advantage of Unix protocols and services... you may never need another application :) They are also huge and daunting interfaces, that can use lots of system resources if poorly configured. How far you take it is of course up to you.
-
-

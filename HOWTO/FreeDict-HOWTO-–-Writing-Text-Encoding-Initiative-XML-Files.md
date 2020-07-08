@@ -1,57 +1,81 @@
 Writing Text Encoding Initiative XML Files
 ==========================================
 
-**Abstract**
+This chapter explains the format used within FreeDict to encode dictionaries. It
+is not complete and serves as an introduction into the format. A basic
+understanding of XML is required, mainly up to a syntactical familiarity.  
+For more advanced examples, the [example dictionary within the fd-dictionaries
+repository](https://github.com/freedict/fd-dictionaries/blob/master/shared/lg1-lg2/lg1-lg2.tei)
+may be a useful resource.
+
+At this stage, you should have obtained a version of our tools from
+<https://github.com/freedict/fd-dictionaries> that may assist you in validating
+your dictionary. However, this is not required.
+
+Before we dive into the TEI format specifics,  it is useful to understand that
+every dictionary consists of a header and a body. The header stores all the
+general information of the dictionary, such as the author, number of headwords
+and its edition. The body contain the actual content, i.e., the headwords and
+translations. If this is your first time with TEI (or even with XML), you might
+want to skip the header section and start straight away with the section on the
+TEI body to exprience some progress in your efforts. The header can always be
+added later. If you follow this approach, you might want to copy an existing
+header from one of the existing hand-written dictionaries, see
+<https://github.com/freedict/fd-dictionaries>.
+
+The TEI Dictionary Header
+--------------------
+
+The header of a dictionary encodes general information about the dictionary.
+This includes, but is not limited to, the author, the sources, the edition along
+with the headword count and the title. For brevity, we also include
+XML-specifics in this section. The XML-aware reader may ignore this sloppiness.
+For people with XML knowledge and an interest in a more fine-grained overview
+about the TEI header, a look into the
+[TEI Guidelines, Chapter 2](http://www.tei-c.org/release/doc/tei-p5-doc/en/html/HD.html) is recommended.
 
 
-This section gives examples and explanations of using the TEI XML format to write and deliver your dictionary. At this point, you should have a [clone](https://github.com/freedict/fd-dictionaries.git) of our repository to have the toold and DTD's available. However, this is not mandatory.
 
-**The Text Encoding Initiative.** “The TEI (Text Encoding Initiative) is an international research effort established in 1987, intended to produce a community-based standard for encoding and interchange of texts.” (<http://www.tei-c.org/About/charter.xml>)
+### Declaration and Doctype
 
-The XML Declaration
--------------------
+Each XML document starts with the XML declaration. FreeDict dictionaries are
+encoded in XML and use the
+[UTF-8 encoding](https://en.wikipedia.org/wiki/UTF-8).
+If you do not know what UTF-8 is, we advice to check the editor settings and
+change the encoding from whatever setting to UTF-8. UTF-8 allows each viewer of
+the dictionary to read the entered characters, no matter which language the
+computer uses. For our dictionaries, the line XML declaration, placed at the
+first line, looks like this:
 
-`<?xml version='1.0' encoding="UTF-8" ?>`
+The next lines of the TEI dictionaries consist of the Document Type (Doctype):
 
-The xml declaration is required on all valid xml documents. For our purposes the above is all we need. Be aware though, that this declaration can contain much more than we use here. The encoding="UTF-8" attribute and value pair is sometimes considered optional as all XML documents assume or default to this unless told otherwise. I believe it is better to add it now as future versions of XML will probably require it.
-
-It is the next section that defines our Text Encoding Initiative format in particular. So far we have just told a validating parser that this document should be valid XML version 1.0.
-
-The DOCTYPE Declaration
------------------------
+    <?xml version='1.0' encoding="UTF-8" ?>
 
     <?xml-stylesheet type="text/css" href="freedict-dictionary.css"?>
     <?oxygen RNGSchema="freedict-P5.rng" type="xml"?>
     <!DOCTYPE TEI SYSTEM "freedict-P5.dtd">
 
-The above is called the DOCTYPE declaration. The UPPER case words are all keywords that are used to set variables and types in parsing and validating tools. The rest of the definition is very carefully structured to provide absolute definitions for a number of things. These declarations are necessary to tell any parsing program which kind of standard for encoding data has been used.
+The Doctype configures parsing tools how to interpret TEI XML. For FreeDict, it
+defines the structure of the document and defines the subset of TEI that we use.
+These lines rarely change for our dictionaries and can be safely copied from an
+existing dictionary.
 
-The TEI Header
---------------
+### Header Elements
 
-### Abstract
-
-In this section we step through the structure and intent behind the TEI header section.
-
-Headers usually give meta information, i.e. information about something. The TEI header gives general information about the following text like title, authors, publisher and revision history. It is defined in
-the [TEI Guidelines, Chapter 2](http://www.tei-c.org/release/doc/tei-p5-doc/en/html/HD.html).
-
-The TEI header is used to create the 00-database-info entry in the dictd database files, as well as to convert it to meta information for other supported dictionary formats. The contents of the title element go into the 00-database-short entry; the content of the sourceDesc element goes into the 00-database-url entry.
-
-### supported elements in the TEI header (contents element `teiHeader)
-
-In the following an XPath expression is given together with the explanation what this particular is meant for. If you don't know how XPath works, then image the text just being an XML node name and the slash a symbol to represent a parent-child-relation.
+In the following an XPath expression is given together with the explanation what this particular is meant for. If you don't know how XPath works, then imagine the text to be an XML tag name and the slash a symbol to represent a parent-child-relation. So for instance, `a/b` speaks of an element *b* contained in *a*, or in XML: `<a><b>...</b></a>`.
 
 It is recommended to have a look at the [actual dictionaries](https://github.com/freedict/fd-dictionaries) to get a feeling for
 a complete TEI header.
 
 #### `fileDesc/titleStmt/title`
 
-The title of the dictionary. This becomes 00-database-short when converted to dictd database format and the id property when converted to BEDic (see the section called “Bedic”).
+The title of the dictionary. This becomes the short description of the dictionary in dictionary programs.
 
 #### `fileDesc/titleStmt/respStmt/resp`
 
-A responsibility to this database. Values with special treatment are Author and Maintainer. Both should be shown on the FreeDict website.
+Declare author and optionally a maintainer for this dictionary. A maintainer is
+responsible for keeping a dictionary in a good shape and to handle incoming
+feature requests. This may or may not be the same person as the author.
 
 **Example:**
 
@@ -62,7 +86,7 @@ A responsibility to this database. Values with special treatment are Author and 
           <name>your name</name>
         </respStmt>
         <respStmt>
-          <!-- for the freedict database -->
+          <!-- maintainer for the freedict database -->
           <resp>Maintainer</resp>
           <name>your name again</name>
         </respStmt>
@@ -71,16 +95,17 @@ A responsibility to this database. Values with special treatment are Author and 
 
 #### `fileDesc/titleStmt/respStmt/name`
 
-Name and email address of the person carrying the responsibility named in ../resp, ie. the contents should follow the form FirstName LastName <user@host>.
+Name and email address of the person carrying the responsibility named in ../resp, ie. the contents should follow the form `FirstName LastName <user@host>`.
 
 #### `fileDesc/editionStmt`
 
 This stanza must contain a tag called `edition`.
 This becomes the release version number. It is shown on the website and used in building filenames for releases. It is recommended to use only numbers and dots. Also, two levels of versioning should be enough, i.e. 0.1 is a good start.
 
-For automated imports, it is advisable to put in a versin number like YYYY.MM.DD (year.month.day).
+For automated imports, it is advisable to put in a version number like YYYY.MM.DD (year.month.day).
 
 Example
+
     <editionStmt>
       <edition>0.8</edition>
     </editionStmt>
@@ -194,7 +219,7 @@ VCS, but rather to provide an overview to the end user what happened.
 Ideally the ChangeLog files, distributed along with the released dictionaries,
 could be automatically generated using this information.
 
-##### `revisionDesc/change`
+#### `revisionDesc/change`
 
 Each version should have one `change`. The attribute `version` of a change is
 mandatory. Additionally a date may be supplied in the attribute when in the
@@ -225,6 +250,9 @@ FreeDict slightly limits the TEI standard to achieve some consistancy. When in
 doubt, please ask on the [mailing list.](https://www.freelists.org/list/freedict)
 
 The explanation of the tags is postponed to the next section
+
+TEI Body
+-------------
 
 ### A minimal entry
 
