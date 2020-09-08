@@ -164,7 +164,9 @@ set to <http://freedict.org>.
 Example:
 
     <publicationStmt>
-      <pubPlace>http://freedict.org/</pubPlace>
+      <pubPlace>
+        <ref>http://freedict.org/</ref>
+      </pubPlace>
     ...
 
 #### `notesStmt/note`
