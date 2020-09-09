@@ -223,19 +223,20 @@ could be automatically generated using this information.
 
 #### `revisionDesc/change`
 
-Each version should have one `change`. The attribute `version` of a change is
-mandatory. Additionally a date may be supplied in the attribute when in the
-format YYYY-MM-DD. Optionally the date can be documented in a subtag called
-`date`.
+Each version should have one `change`. The attribute `n` documents the version
+number to which a change corresponds to. Changes that lack the version number
+will implicitly be counted towards its more recent versioned change.
+It is advised to use the `date` attribute in the ISO format format YYYY-MM-DD.
+Optionally the date can be documented in a subtag called `date`.
 
-Within the change, paragraphs (`p`) as well as lists (`list`) are fine.
+Within the change, paragraphs (`p`) as well as lists (`list`) are allowed.
 
 
 
 Example:
 
     <change n="0.1" who="#some_user" when="2016-05-20">
-      <date>2016-05-20</date>
+      <date>2016-05-20</date> <!-- optional, may be localised -->
       <list>
         <item>increase readibility by doing xyz</item>
         <item>add more words</item>
@@ -274,6 +275,7 @@ This entry would be formatted into something like this:
     dog
         Hund
 
+Have a look at the next example for explanations.
 
 ### A more complete entry
 
@@ -306,10 +308,23 @@ After formatting it might look as:
       "The dog is barking." = "Der Hund bellt."
       (Dogs bite as well.)
 
-orth gives the orthography, ie. how the word is correctly written. If there are several ways, you can use multiple orth elements. pron gives the pronunciation (sic!), ie how the word is spoken. In FreeDict we use the IPA (International Phonetic Alphabet) that is also contained in Unicode. The FreeDict-Editor might help you in entering it here. In a gramGrp element, all grammatical information is grouped. You can give the part of speech (here n for noun), the gender and also the number (singular, plural) of the headword (Number is not given in this example). The values allowed for part-of-speech are prescribed in this document, so that one doesn't write n and the other one noun and the third one N or whatever. See [[Table 5.1|FreeDict_HOWTO_-_5#typology-pos]], “Part of Speech Typology (recommended contents of the pos element)”).
+Orth stands for the orthography (spelling) and is used as the headword of an
+entry. If multiple spellings exist, multiple orth elements can be used.
+The pron element contains the pronunciation of a word. This is optional and
+generated automatically for a lot of languages by
+[eSpeak-NG](https://github.com/espeak-ng/espeak-ng).
+FreeDict uses the IPA (International Phonetic Alphabet), the symbols are also part of Unicode.
+
+In a gramGrp element, all grammatical information is grouped. You can give the part of speech (here n for noun), the gender and also the number (singular, plural) of the headword (Number is not given in this example). The values allowed for part-of-speech are prescribed in this document, so that one doesn't write n and the other one noun and the third one N or whatever. See [[Table 5.1|FreeDict_HOWTO_-_5#typology-pos]], “Part of Speech Typology (recommended contents of the pos element)”).
+
+Translations for headwords are specified in a `cit`element, containing a
+`quote`. A `cit` element may contain multiple quotes, as may `sense` contain
+multiple `cit`'s. The `type="trans" marks a word as a translation, an example
+serves as an example to the dictionary reader. As an exception, the `trans` type
+within an `example` counts as the translation of the example, not as the one of
+the headword.
 
 You can group the different senses of [homographs](https://en.wikipedia.org/wiki/Homograph) with sense. The numbering (given with the attribute n) is optional. Translations are given in the tr element. Multiple tr elements may be given. For each grammatical information is optional.
-
 With `usg` you can give examples of usage and optionally their translation.
 
 ### Entry with a definition as well as a translation and an example sentence
@@ -404,29 +419,17 @@ no means complete and can be extended over time.
 
 ### Supported elements in entries (children of `Entry`)
 
-`form`
-:   groups `orth` and `pron` elements
-`orth`
-:   orthography; becomes a headword
-`pron`
-:   pronunciation; optional
-`gramGrp`
-:   grouping of grammatical information like pos (part of speech), gen (gender)
-  and num (number); `gramGrp` is optional, but recommended
-`sense`
-:   group senses (translations); can be numbered with the `n` attribute
-`usg type="dom"`
-:   usage domain to which a sense applies
-  Note:
-  For increasing machine-readibility the contents of this element should be standardized accross dictionaries. A table could translate the content to a specific language, if required.
-`cit type="trans"`
-:   groups information relating to a translation equivalent; the translation equivalent itself is given in a `quote` element; additional grammatical information may be given as well and can (and possibly) should be grouped again in a `gramGrp` element
-`def`
-:   contains a definition; is taken over verbatim; in a bilingual dictionary, grammatical particles sometimes cannot be translated, so a definition of their function is more appropriate
-`cit type="example"`
-:   gives an example to the given translation, should be a child of `cit type=trans"` and hence of the translation
-`xref`
-:   a cross reference (to a different headword or translation), see examples section
+| **Tag**   | Definition |
+| --------- | -------------------------------------------- |
+| `form`    | groups `orth` and `pron` elements |
+| `orth`    | orthography; becomes a headword |
+| `pron`    | pronunciation; optional |
+| `gramGrp` | grouping of grammatical information like pos (part of speech), gen (gender) and num (number); `gramGrp` is optional, but recommended|
+| `sense`   | group senses (translations); can be numbered with the `n` attribute |
+| `usg`     | Usage hints. Suggested to use a type to further clarify the exact usage hint, see [the TEI standard on `usg`](https://tei-c.org/release/doc/tei-p5-doc/fr/html/ref-usg.html). |
+| cit       | Groups information relating to a translation equivalent. A type needs to be given: "`type=trans"` for translations or `type="example"` for examples; additional grammatical information may be given as well and should be grouped again in a `gramGrp` element. |
+| def       |   contains a definition; is taken over verbatim; in a bilingual dictionary, grammatical particles sometimes cannot be translated, therefore a definition of their function is more appropriate |
+| xref      |  a cross reference (to a different headword or translation), see examples section |
 
 Please refer to the TEI Guidelines and take a look at the XML markup of a dictionary for more examples.
 
