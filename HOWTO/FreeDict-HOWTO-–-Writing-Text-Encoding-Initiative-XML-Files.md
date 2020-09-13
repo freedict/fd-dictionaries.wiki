@@ -159,13 +159,13 @@ Example:
 #### `publicationStmt/pubPlace`
 
 The place identifier from where this dictionary can be obtained. It has to be
-set to <http://freedict.org>.
+set to <https://freedict.org>.
 
 Example:
 
     <publicationStmt>
       <pubPlace>
-        <ref>http://freedict.org/</ref>
+        <ref>https://freedict.org/</ref>
       </pubPlace>
     ...
 

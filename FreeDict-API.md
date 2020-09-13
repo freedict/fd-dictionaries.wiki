@@ -17,11 +17,11 @@ Mount Point
 
 You can retrieve the API file from either
 
-    http://freedict.org/freedict-database.xml
+    https://freedict.org/freedict-database.xml
 
 or
 
-    http://freedict.org/freedict-database.json
+    https://freedict.org/freedict-database.json
 
 These are [CORS-enabled](https://enable-cors.org/), so that you can retrieve it
 across domains.

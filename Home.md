@@ -1,4 +1,4 @@
-Welcome to the wiki of the [FreeDict project](http://freedict.org)
+Welcome to the wiki of the [FreeDict project](https://freedict.org)
 ==================================================================
 
 This wiki documents the software and formats that we use within FreeDict. It
@@ -57,5 +57,5 @@ Where else to go
 
 ------------------------------------------------------------------------
 
-***Please bear in mind that our home page is located at [freedict.<span style="color:red">org</span>](http://freedict.org/). We have no affiliation with sites represented by addresses with other suffixes.  Some of them are meant to make a buck by luring people and showing them a lot of advertisements, but this is not our doing, this is just the nature of some humans.***
+***Please bear in mind that our home page is located at [freedict.<span style="color:red">org</span>](https://freedict.org/). We have no affiliation with sites represented by addresses with other suffixes.  Some of them are meant to make a buck by luring people and showing them a lot of advertisements, but this is not our doing, this is just the nature of some humans.***
 

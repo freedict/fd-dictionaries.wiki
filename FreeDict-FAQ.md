@@ -17,7 +17,7 @@ You can view it [in your browser](https://github.com/freedict/fd-dictionaries.gi
 
 If you don't know how to use Git, have a look here: <http://git-scm.com/docs/gittutorial>.
 
-If you are not a developer, you don't need to bother about the source, just have a look at [our web site](http://freedict.org) to download the latest dictionary databases.
+If you are not a developer, you don't need to bother about the source, just have a look at [our web site](https://freedict.org) to download the latest dictionary databases.
 
 What is the significance of the -nophon part of the filename in some dictionaries?
 ----------------------------------------------------------------------------------
@@ -63,7 +63,7 @@ Contact us on the list, please :-) And we'll move on from there.
 
 Again, the list is a good place to begin. Also, please have a look at the header section of the dictionary, where you may find information on the current developer and their contact details. You can view the header, along with other accompanying documents (e.g. AUTHORS, ChangeLog, etc.) in the [GitHub web view](https://github.com/freedict/fd-dictionaries) -- this is much better than downloading a distribution, because it may happen that some work is being carried out on a dictionary that has not yet been released as a new version.
 We also have a separate page listing the
-[dictionary maintainers](http://freedict.org/de/list.html).
+[dictionary maintainers](https://freedict.org/de/list.html).
 
 Is this a lexicographic project?
 --------------------------------
