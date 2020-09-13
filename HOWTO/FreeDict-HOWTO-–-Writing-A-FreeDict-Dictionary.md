@@ -42,36 +42,22 @@ For these reasons, it is part of FreeDict's agenda to develop language neutral o
 
 <span id="typology-pos">**Table 5.1. Part of Speech Typology (recommended contents of the pos element)**</span>
 
-  Element Content   Meaning
-  ----------------- ----------------------------------
-  n                 noun
-  v                 verb (transitivity unknown)
-  vt                transitive verb
-  vi                intransitive verb
-  vti               transitive and intransitive verb
-  adv               adverb
-  adj               adjective
-  conj              conjunction
-  prep              preposition
-  int               interjection
-  pron              pronoun
-  art               article
-  num               numeral
-  int               interjection
-
-
-It has been suggested to extend the TEI DTD with additional attributes to entries such as:
-
-          dictionary - which dictionary is the word in (eg.
-                       eng-deu - so entries can be distributed on their own)
-          author     - who edited the word last - it's nice to know who did the work
-          version    - which version of the word
-          date       - the time the word was last edited
-          quality    - how good do we think that the translation is
-                       this would give a hint about what words should be worked on next
-          frequency  - how frequent is the word in the language (should also be present in sense?)
-
-This is currently not pursued.
+| **Element Content** | **Meaning**                      |
+| :------------------ | :------------------------------- |
+| n                   | noun                             |
+| v                   | verb (transitivity unknown)      |
+| vt                  | transitive verb                  |
+| vi                  | intransitive verb                |
+| vti                 | transitive and intransitive verb |
+| adv                 | adverb                           |
+| adj                 | adjective                        |
+| conj                | conjunction                      |
+| prep                | preposition                      |
+| int                 | interjection                     |
+| pron                | pronoun                          |
+| art                 | article                          |
+| num                 | numeral                          |
+| int                 | interjection                     |
 
 ### Best Practices
 
