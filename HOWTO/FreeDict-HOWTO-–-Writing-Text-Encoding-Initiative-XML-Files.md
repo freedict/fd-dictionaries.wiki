@@ -176,6 +176,7 @@ special things regarding this dictionary.
 
 One note tag with the attribute `type="status"` has to exist: it documents the
 size of the database for the FreeDict XML API. See the example below.
+The possible values are documented in the [FAQ](https://github.com/freedict/fd-dictionaries/wiki/FreeDict-FAQ#user-content-what-parts-of-the-tei-source-are-read-by-freedict-scripts).
 
 The notes from this tag are put into 00-database-info and are available on the website as well. However, currently a "more info on this dictionary" page doesn't exist.
 
