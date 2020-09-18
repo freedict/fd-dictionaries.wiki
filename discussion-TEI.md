@@ -401,17 +401,18 @@ OR
 
 ## 25) `usg` inside `form[@type="inflected"]`?
 
-[0] https://dariah-eric.github.io/lexicalresources/pages/TEILex0/TEILex0.html#index.xml-body.1_div.7_div.1
-[1] https://github.com/freedict/fd-dictionaries/wiki/FreeDict-HOWTO-%E2%80%93-Writing-A-FreeDict-Dictionary
-[2] https://github.com/freedict/fd-dictionaries/blob/master/shared/lg1-lg2/lg1-lg2.tei
-[3] https://www.tei-c.org/release/doc/tei-p5-doc/en/html/DI.html#DIMV
-[4] https://en.wikipedia.org/wiki/ISO_12620
-[5] https://en.wikipedia.org/wiki/Register_(sociolinguistics)#ISO_standard
-[6] https://www.iso.org/standard/69550.html
-[7] https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-lbl.html#index-egXML-d53e79101
-[8] https://www.tei-c.org/release/doc/tei-p5-doc/en/html/CO.html#CONAAB
-[10] https://dariah-eric.github.io/lexicalresources/pages/TEILex0/TEILex0.html#index.xml-body.1_div.7_div.2
-[11] https://github.com/freedict/fd-dictionaries/wiki/FreeDict-HOWTO-%E2%80%93-Writing-Text-Encoding-Initiative-XML-Files
-[12] https://tei-c.org/release/doc/tei-p5-doc/en/html/DI.html#DITPUS
-[13] https://iso639-3.sil.org/code_tables/download_tables
-[14] https://github.com/DARIAH-ERIC/lexicalresources/blob/master/Schemas/LMFinTEI%20Specification/examplesLMFinTEI.xml
+
+[0]: https://dariah-eric.github.io/lexicalresources/pages/TEILex0/TEILex0.html#index.xml-body.1_div.7_div.1
+[1]: https://github.com/freedict/fd-dictionaries/wiki/FreeDict-HOWTO-%E2%80%93-Writing-A-FreeDict-Dictionary
+[2]: https://github.com/freedict/fd-dictionaries/blob/master/shared/lg1-lg2/lg1-lg2.tei
+[3]: https://www.tei-c.org/release/doc/tei-p5-doc/en/html/DI.html#DIMV
+[4]: https://en.wikipedia.org/wiki/ISO_12620
+[5]: https://en.wikipedia.org/wiki/Register_(sociolinguistics)#ISO_standard
+[6]: https://www.iso.org/standard/69550.html
+[7]: https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-lbl.html#index-egXML-d53e79101
+[8]: https://www.tei-c.org/release/doc/tei-p5-doc/en/html/CO.html#CONAAB
+[10]: https://dariah-eric.github.io/lexicalresources/pages/TEILex0/TEILex0.html#index.xml-body.1_div.7_div.2
+[11]: https://github.com/freedict/fd-dictionaries/wiki/FreeDict-HOWTO-%E2%80%93-Writing-Text-Encoding-Initiative-XML-Files
+[12]: https://tei-c.org/release/doc/tei-p5-doc/en/html/DI.html#DITPUS
+[13]: https://iso639-3.sil.org/code_tables/download_tables
+[14]: https://github.com/DARIAH-ERIC/lexicalresources/blob/master/Schemas/LMFinTEI%20Specification/examplesLMFinTEI.xml
