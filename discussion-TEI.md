@@ -201,7 +201,7 @@
 
 
 ### 9.3) fileDesc/publicationStmt/pubPlace
-* [HowTo][11]: `<ref>"https://freedict.org/"</ref>`
+* [HowTo][11]: `<ref>https://freedict.org/</ref>`
 * (example) TEI:
    `<ref target="http://freedict.org/">http://freedict.org/</ref>`
 
