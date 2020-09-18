@@ -305,7 +305,7 @@ A: Content!
       anyways.
   * b.3) (alternatives)
     * i) group in `<choice>` or similar.
-    * ii-iv) 
+    * ii-iv) see below
     * iii) conflicts with several subsequent `<colloc>`s
 ```
 <form><!-- ii) -->
