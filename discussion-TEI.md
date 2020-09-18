@@ -303,10 +303,12 @@ A: Content!
     * Keeping the order of the union of both is impossible with the given
       suggestion, but things like "(of a machine)" are supposed to be optional
       anyways.
-  * b.3) (alternatives) see below.
-    * second proposal conflicts with several subsequent `<colloc>`s
+  * b.3) (alternatives)
+    * i) group in `<choice>` or similar.
+    * ii-iv) 
+    * iii) conflicts with several subsequent `<colloc>`s
 ```
-<form>
+<form><!-- ii) -->
   <orth>notify</orth>
   <gramGrp><colloc>sth.</colloc></gramGrp>
   <form type="alternate">
@@ -314,7 +316,7 @@ A: Content!
      <gramGrp><colloc>sb.</colloc></gramGrp>
   </form>
 </form>
-OR
+<!-- OR iii) -->
 <form>
   <orth>notify</orth>
   <gramGrp>
@@ -322,7 +324,7 @@ OR
     <colloc>sb.</colloc>
   </gramGrp>
 </form>
-OR
+<!-- OR iv) -->
 <form>
   <orth>notify</orth>
   <gramGrp>
