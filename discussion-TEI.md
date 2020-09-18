@@ -255,8 +255,10 @@ A: Content!
 ## 15) collocates' case
 * How to encode "{+Gen.}", indicating that an object in the genitive case
   should follow?
-* `<colloc>[+ Gen.]</colloc>` (where "Gen." might be changed to something else)
+* Option: `<colloc>[+ Gen.]</colloc>` (where "Gen." might be changed to something else)
   * Derived from [TEI Lex-0](https://dariah-eric.github.io/lexicalresources/pages/TEILex0/TEILex0.html#collocates)
+  * `[]` is not very nice.
+  * Likely use a non-language-specific case-abbreviation (i.e., "gen")
 
 
 ## 16) Enoding of plain text annotations on headwords (and translations)
@@ -380,19 +382,22 @@ A: Content!
 
 
 ## 22) Q: Are entries without translations permitted?
+* A: Only if they contain any information within a sense, such as a reference (`<ref>`).
+  * only `gramGrp` or inflected forms are insufficient.
 
 
 ## 23) Q: What about several `subc`?
 * Cases
   * a) same main part: "v/trans" + "v/intr"
+    * Example: "essen {vt;vi}"
   * b) different main part (awkward): "v/trans" + "pron/rel"
 
 * Options
   * a.1) One `pos` followed by several `subc`.
-  * a.2) Two pairs of `pos`, `subc`.
-  * a.3) two `gramGrp`
-  * b.1) two pairs, like a.2)
-  * b.2) two `gramGrp`
+  * \*.2) Two pairs of `pos`, `subc`
+  * \*.3) two `gramGrp`
+  * \*.4) only (two) `pos`, content e.g. "vt".
+  * a.5) `<subc>trans/intr</subc>
 
 
 ## 24) `form` `@type`: `infl` vs. `inflected`
@@ -402,6 +407,14 @@ A: Content!
 
 
 ## 25) `usg` inside `form[@type="inflected"]`?
+
+
+## 26) Inflected forms for translations? 
+* Q: Should inflected forms only be annotated on the source side (entries), or also on translations (`cit[@type="trans"]`)?
+  * If so, how?
+
+* A: Likely yes.
+  * How: Unsure.
 
 
 [0]: https://dariah-eric.github.io/lexicalresources/pages/TEILex0/TEILex0.html#index.xml-body.1_div.7_div.1
