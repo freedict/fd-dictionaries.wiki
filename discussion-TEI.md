@@ -13,8 +13,8 @@
   * Should it be followed?
 
 * Examples
-  * a) <gram type="gender"/> instead of <gen/>.;
-  * b) <usg> with @type (and possibly @norm)
+  * a) `<gram type="gender"/>` instead of `<gen/>`.
+  * b) `<usg>` with `@type` (and possibly @norm)
 
 * Potential advantages
   * good, fixed list of `usg` types (see [this comparison table][10])
