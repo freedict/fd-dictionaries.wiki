@@ -228,14 +228,21 @@ A: Content!
 
 
 ## 11) Grouping of homographs
+* Options:
+  * `superEntry/entry`
+  * `entry/sense`
+  * `entry/hom`
+  * `entry/entry`
+    * illegal in (FreeDict) TEI, suggested in TEI Lex-0.
+
 * Q: Is superEntry ok?
   * A: No.
     "It doesn't seem necessary at all and is on its way out, in general." 
     / @bansp
-  * A: Not handle by stylsheets.  Also, `hom` is ignored.
+  * A: Not handled by stylsheets.  Also, `hom` is ignored.
 
-* Q: Should homographs be grouped somehow?
-  * A: No (unless they constitute several senses of the same word).
+* Q: \[imported dictionaries\] What if it is not clear from the source whether two homographs qualify as senses of the same word?
+  * Note: The "Ding" dictionary contains many words repeatedly, usually with (close to) identical meaning.
 
 
 ## 12) Presentational information
