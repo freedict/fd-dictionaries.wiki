@@ -413,8 +413,9 @@ A: Content!
   * TEI Guidelines, TEI Lex-0: `inflected`
 
 
-## 25) `usg` inside `form[@type="inflected"]`?
+## 25.1) `usg` inside `form[@type="inflected"]`?
 
+## 25.2) `usg` inside `colloc`?
 
 ## 26) Inflected forms for translations? 
 * Q: Should inflected forms only be annotated on the source side (entries), or also on translations (`cit[@type="trans"]`)?
