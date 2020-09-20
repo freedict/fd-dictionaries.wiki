@@ -192,7 +192,7 @@
   * Consider to change this in a future style sheet update.
 
 
-### \[imported dictionaries\] 9.2) Date of imported source
+### 9.2) \[imported dictionaries\] Date of imported source
 * Q: Where to annotate a date special to a source the final TEI was imported
   from.
 
