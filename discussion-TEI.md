@@ -14,7 +14,7 @@
 
 * Examples
   * a) `<gram type="gender"/>` instead of `<gen/>`.
-  * b) `<usg>` with `@type` (and possibly @norm)
+  * b) `<usg>` with `@type` (and possibly `@norm`)
 
 * Potential advantages
   * good, fixed list of `usg` types (see [this comparison table][10])
@@ -76,7 +76,7 @@
 
 * Notes:
   * Recommended by TEI Lex-0.
-  * The usage of @norm in <usg> might render this less an issue.
+  * The usage of `@norm` in `<usg>` might render this less an issue.
 
 * Sub-questions
   * Should they be normalised to a single label?
@@ -259,13 +259,21 @@ A: Content!
 * A: Two `<gen>` in a single `gramGrp`.
 
 
-## 15) collocates' case
+## 15) collocates' case/pos
 * How to encode "{+Gen.}", indicating that an object in the genitive case
   should follow?
-* Option: `<colloc>[+ Gen.]</colloc>` (where "Gen." might be changed to something else)
-  * Derived from [TEI Lex-0](https://dariah-eric.github.io/lexicalresources/pages/TEILex0/TEILex0.html#collocates)
-  * `[]` is not very nice.
-  * Likely use a non-language-specific case-abbreviation (i.e., "gen")
+  * Similarly: "{+conj}"
+* Option:
+  * `<colloc>[+ Gen.]</colloc>` (where "Gen." might be changed to something else)
+    * Derived from [TEI Lex-0](https://dariah-eric.github.io/lexicalresources/pages/TEILex0/TEILex0.html#collocates)
+    * `[]` is not very nice.
+    * Likely use a non-language-specific case-abbreviation (i.e., "gen")
+  * `<colloc type="case">`
+    * Would require a corresponding type for *regular* collocates, such as in the
+      TEI GUidelines' example "médire *de*".
+      * Option: `@type="plain"`.
+
+* See also: 17), in particular `@type="left"`.
 
 
 ## 16) Enoding of plain text annotations on headwords (and translations)
@@ -296,9 +304,11 @@ A: Content!
   * d) combinations of a), b), c)
 
 * Available tags
-  * `<colloc>` (occurs in `<gramGrp>`
+  * `<colloc>` (occurs in `<gramGrp>`)
+    * attribute `@type="left"`?
+      * possible conflict with `@type` as suggested in 15).
   * `<usg type="colloc">`
-  * attribute `@subtype="left"`?
+    * attribute `@subtype="left"`?
 
 * Answers
   * For a), see Y) above.
