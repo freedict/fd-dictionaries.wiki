@@ -259,23 +259,6 @@ A: Content!
 * A: Two `<gen>` in a single `gramGrp`.
 
 
-## 15) collocates' case/pos
-* How to encode "{+Gen.}", indicating that an object in the genitive case
-  should follow?
-  * Similarly: "{+conj}"
-* Option:
-  * `<colloc>[+ Gen.]</colloc>` (where "Gen." might be changed to something else)
-    * Derived from [TEI Lex-0](https://dariah-eric.github.io/lexicalresources/pages/TEILex0/TEILex0.html#collocates)
-    * `[]` is not very nice.
-    * Likely use a non-language-specific case-abbreviation (i.e., "gen")
-  * `<colloc type="case">`
-    * Would require a corresponding type for *regular* collocates, such as in the
-      TEI GUidelines' example "médire *de*".
-      * Option: `@type="plain"`.
-
-* See also: 17), in particular `@type="left"`.
-
-
 ## 16) Encoding of plain text annotations on headwords (and translations)
 * Examples:
   * "bread (baked in an oven)"
@@ -292,14 +275,15 @@ A: Content!
   * When writing by hand, try to distinguish (`def`, `usg` with specific `@type`).
 
 
-## 17) Collocates' encoding
+## 17) Collocates
 * Cases:
   * a) case information: "wegen {+Gen.}"
-    * see 15) above
+    * see 17.2)
   * b) auxiliary words representing an object
     * b.1) suffixing: "eat sth."
     * b.2) prefixing: "etw. essen"
     * b.3) alternatives: "notify sth./sb."
+      * b.3.1) switchable words: "to file away <> sth." (indicating the alternatives "to file away sth." and "to file sth. away")
     * b.4) several: "give sth. to sb."
       * potentially both prefixing and suffixing
   * c) specific word(s)
@@ -311,18 +295,22 @@ A: Content!
 * Available tags
   * `<colloc>` (occurs in `<gramGrp>`)
     * attribute `@type="left"`?
-      * possible conflict with `@type` as suggested in 15).
+      * possible conflict with `@type` as suggested in 17.2).
   * `<usg type="colloc">`
     * attribute `@subtype="left"`?
+  * `<cit type="colloc">`
+    * Nested inside `<cit type="trans">`, seen in `eng-pol`.
+      * See also 25.3)
 
 * Answers
-  * For a), see Y) above.
+  * For a), see 17.2).
 
 * Proposed answers:
-  * b): `<colloc>`.  This is grammar information.
-  * c): `<usg type="colloc">`.  This is not grammar information.
+  * b.i): `<colloc>`.  This is grammar information.
+  * b.ii): `@type` or `@subtype` with value `obj` (or similar).
+  * c): `<usg type="colloc">`/`<cit type="colloc">`.  This is not grammar information.
   * location: `@subtype="left"` resp. "right".
-  * order: keep both `<colloc>` and `<usg type="colloc">` in the original
+  * order: keep both `<colloc>` and `<usg type="colloc">` (resp. `cit`) in the original
     order.
     * Keeping the order of the union of both is impossible with the given
       suggestion, but things like "(of a machine)" are supposed to be optional
@@ -330,6 +318,7 @@ A: Content!
   * b.3) (alternatives)
     * i) group in `<choice>` or similar.
     * ii-iv) see below
+    * v) Use `@n` to define an order.  Interchangeable collocates get the same `@n'.
     * iii) conflicts with several subsequent `<colloc>`s
 ```
 <form><!-- ii) -->
@@ -356,6 +345,22 @@ A: Content!
   </gramGrp>
 </form>
 ```
+
+### 17.2) collocates' case/pos
+* How to encode "{+Gen.}", indicating that an object in the genitive case
+  should follow?
+  * Similarly: "{+conj}"
+* Option:
+  * `<colloc>[+ Gen.]</colloc>` (where "Gen." might be changed to something else)
+    * Derived from [TEI Lex-0](https://dariah-eric.github.io/lexicalresources/pages/TEILex0/TEILex0.html#collocates)
+    * `[]` is not very nice.
+    * Likely use a non-language-specific case-abbreviation (i.e., "gen")
+  * `<colloc type="case">`
+    * Would require a corresponding type for *regular* collocates, such as in the
+      TEI GUidelines' example "médire *de*".
+      * Option: `@type="plain"`.
+
+* See also: 17), in particular `@type="left"`.
 
 
 ## 18) Grouping of annotations
@@ -432,12 +437,21 @@ A: Content!
 
 ## 25.2) `usg` inside `colloc`?
 
-## 26) Inflected forms for translations? 
-* Q: Should inflected forms only be annotated on the source side (entries), or also on translations (`cit[@type="trans"]`)?
-  * If so, how?
-
-* A: Likely yes.
-  * How: Unsure.
+## 25.3) Which information to annotate to translations (`<cit type="trans" />`)?
+* Possible annotations
+  * `usg`
+    * Depending on `@type`?
+    * Q: Use nested `cit` instead?
+      * `eng-pol` has e.g.: `<cit type="colloc">`
+  * `gramGrp`
+    * Q: Exclude information that can be safely derived from the corresponding source language's `gramGrp`?
+  * `colloc`  -- probably yes
+  * `note`
+  * Abbreviations
+    * How?
+  * inflected forms  // was 26)
+    * Likely yes.
+    * How?
 
 
 [0]: https://dariah-eric.github.io/lexicalresources/pages/TEILex0/TEILex0.html#index.xml-body.1_div.7_div.1
