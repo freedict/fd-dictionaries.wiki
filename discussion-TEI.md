@@ -47,7 +47,7 @@
   on the mailing list.
 
 
-## 2) Verb & Transitivity annotation.
+## 2) \[answered\] Verb & Transitivity annotation.
 * Status quo
   * In a [HowTo][1], it is suggested to use `v`,`vt`,`vi`,`vti`, i.e., merge
     all such information into a single token.
@@ -59,7 +59,7 @@
 * *Answer:* The use of `subc` is strongly recommended.
 
 
-## 3) IPA Pronunciation.
+## 3) \[answered\] IPA Pronunciation.
 * *Question*: How can I enrich my dictionary with pronunciation, as annotated
   in `<pron>` tags?
 
@@ -150,7 +150,7 @@
 ```
 
 
-# 7) Abbreviations.
+# 7) \[answered\] Abbreviations.
 * Cases
   * a) Headwords, which are annotations.
     * rare
@@ -174,7 +174,7 @@
       `@type="lemma"`?
 
 
-## 8) entry/sense/gramGrp vs entry/gramGrp
+## 8) \[answered\] entry/sense/gramGrp vs entry/gramGrp
 
 * Answer: Both are fine (also in parallel).
   * Consider to put `gramGrp` inside `form`, when also in `sense`.
@@ -192,7 +192,7 @@
   * Consider to change this in a future style sheet update.
 
 
-### 9.2) Date of imported source
+### \[imported dictionaries\] 9.2) Date of imported source
 * Q: Where to annotate a date special to a source the final TEI was imported
   from.
 
@@ -200,7 +200,7 @@
   * Q: As plain text?
 
 
-### 9.3) fileDesc/publicationStmt/pubPlace
+### 9.3) \[answered\] fileDesc/publicationStmt/pubPlace
 * [HowTo][11]: `<ref>https://freedict.org/</ref>`
 * (example) TEI:
    `<ref target="http://freedict.org/">http://freedict.org/</ref>`
@@ -208,7 +208,7 @@
 * A: The HowTo is right.
 
 
-### 9.6) \[imported dictionaries\] fileDesc/editionStmt/edition (version)
+### 9.6) \[answered\] \[imported dictionaries\] fileDesc/editionStmt/edition (version)
 * Question: What to use when the TEI output is both influenced by a source's
   version and an importer's version?
 
@@ -217,13 +217,13 @@
   * Options: srcver.importerver | date | srcver | srcver.date
 
 
-### 9.7) \[imported dictionaries\] fileDesc/titleStmt/editor
+### 9.7) \[answered\] \[imported dictionaries\] fileDesc/titleStmt/editor
 * Q: Set author of importer as editor?
   * TEI Guidelines: "[...] acting as editor, compiler, translator, etc."
 * A: Permitted.
 
 
-## 10) Q: Should `xr/ref` have a content, or can a `@target` suffice.
+## 10) \[answered\] Q: Should `xr/ref` have a content, or can a `@target` suffice.
 A: Content!
 
 
@@ -245,16 +245,16 @@ A: Content!
   * Note: The "Ding" dictionary contains many words repeatedly, usually with (close to) identical meaning.
 
 
-## 12) Presentational information
+## 12) \[answered\] Presentational information
 * Examples: "{v}" - the braces, ";", "~" - for references
 * A: Drop
 
 
-## 13) "to" prefix for verbs
+## 13) \[answered\] "to" prefix for verbs
 * A: Drop.
 
 
-## 14) Multiple genders
+## 14) \[answered\] Multiple genders
 * Ex.: "Avis {m,n}" (german)
 * A: Two `<gen>` in a single `gramGrp`.
 
@@ -276,7 +276,7 @@ A: Content!
 * See also: 17), in particular `@type="left"`.
 
 
-## 16) Enoding of plain text annotations on headwords (and translations)
+## 16) Encoding of plain text annotations on headwords (and translations)
 * Examples:
   * "bread (baked in an oven)"
   * "bread (wheat product)"
@@ -285,6 +285,11 @@ A: Content!
   * `<note>`
   * `<usg>` -- `@type="hint"`?
     * Usually used for more specific usages, e.g. "Am.", "med.".
+  * `<def>`
+
+* Answers:
+  * \[imported dictionary\] When undistinguishable, use `<note>`
+  * When writing by hand, try to distinguish (`def`, `usg` with specific `@type`).
 
 
 ## 17) Collocates' encoding
