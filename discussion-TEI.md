@@ -243,6 +243,9 @@ A: Content!
 
 * Q: \[imported dictionaries\] What if it is not clear from the source whether two homographs qualify as senses of the same word?
   * Note: The "Ding" dictionary contains many words repeatedly, usually with (close to) identical meaning.
+  * Q: If grouping, what to do with potentially differing annotations, including abbreviations, `gramGrp`, inflected forms?
+    * Q: Only keep what applies to all on the top level?
+    * Q: Are all the tags valid e.g. on the `sense` level?
 
 
 ## 12) \[answered\] Presentational information
@@ -259,7 +262,7 @@ A: Content!
 * A: Two `<gen>` in a single `gramGrp`.
 
 
-## 16) Encoding of plain text annotations on headwords (and translations)
+## 16) \[answered\] Encoding of plain text annotations on headwords (and translations)
 * Examples:
   * "bread (baked in an oven)"
   * "bread (wheat product)"
@@ -349,7 +352,8 @@ A: Content!
 ### 17.2) collocates' case/pos
 * How to encode "{+Gen.}", indicating that an object in the genitive case
   should follow?
-  * Similarly: "{+conj}"
+  * Special case: "{wo?, wann? +Dat.}" -- further enriched with corresponding interrogative pronoun(s)
+  * Similarly for POS: "{+conj}"
 * Option:
   * `<colloc>[+ Gen.]</colloc>` (where "Gen." might be changed to something else)
     * Derived from [TEI Lex-0](https://dariah-eric.github.io/lexicalresources/pages/TEILex0/TEILex0.html#collocates)
@@ -401,13 +405,6 @@ A: Content!
     * likely only an option for translations.
 
 
-## 21) Q: May/should translations have examples?
-* It's common to have an example for a headword, together with a translation.
-  * Question is, what about examples particular to the translation.
-
-* Likely realisation: `<cit type="trans"><quote /><cit type="example" /></cit>`
-
-
 ## 22) Q: Are entries without translations permitted?
 * A: Only if they contain any information within a sense, such as a reference (`<ref>`).
   * only `gramGrp` or inflected forms are insufficient.
@@ -452,6 +449,10 @@ A: Content!
   * inflected forms  // was 26)
     * Likely yes.
     * How?
+  * examples  // was 21)
+    * (It's common to have an example for a headword, together with a translation.)
+    * (Question is, what about examples particular to the translation.)
+    * Likely realisation: `<cit type="trans"><quote /><cit type="example" /></cit>`
 
 
 [0]: https://dariah-eric.github.io/lexicalresources/pages/TEILex0/TEILex0.html#index.xml-body.1_div.7_div.1
