@@ -150,7 +150,7 @@
 ```
 
 
-# 7) \[answered\] Abbreviations.
+## 7) \[answered\] Abbreviations.
 * Cases
   * a) Headwords, which are annotations.
     * rare
