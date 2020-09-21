@@ -307,6 +307,8 @@ A: Content!
 
 * Answers
   * For a), see 17.2).
+  * b) `colloc`
+  * c) `usg[@type="colloc"]`
 
 * Proposed answers:
   * b.i): `<colloc>`.  This is grammar information.
@@ -349,7 +351,7 @@ A: Content!
 </form>
 ```
 
-### 17.2) collocates' case/pos
+### 17.2) collocates' case/pos  // was 15)
 * How to encode "{+Gen.}", indicating that an object in the genitive case
   should follow?
   * Special case: "{wo?, wann? +Dat.}" -- further enriched with corresponding interrogative pronoun(s)
@@ -424,19 +426,28 @@ A: Content!
   * a.5) `<subc>trans/intr</subc>
 
 
-## 24) `form` `@type`: `infl` vs. `inflected`
+## 24) \[answered\] `form` `@type`: `infl` vs. `inflected`
 * Status quo
   * ML, Wiki, `lg1-lg2.tei`: `infl`
   * TEI Guidelines, TEI Lex-0: `inflected`
 
+* A: `infl`
+  * FreeDict-TEI specific
+  * Consider to change someday.
 
-## 25.1) `usg` inside `form[@type="inflected"]`?
+
+## 25.1) \[answered\] `usg` inside `form[@type="inflected"]`?
+* A: OK.
 
 ## 25.2) `usg` inside `colloc`?
+* Not permitted by the TEI Guidelines.
+  * Neither is `usg` inside `usg` (where the latter might have `@type="colloc"`).
+* Example (from Ding): "{prp; +Gen.; +Dat. [ugs.]}"
+  * See also 17.2) on why "+Dat." becomes a `colloc` element.
 
-## 25.3) Which information to annotate to translations (`<cit type="trans" />`)?
+## 25.3) \[partially answered\] Which information to annotate to translations (`<cit type="trans" />`)?
 * Possible annotations
-  * `usg`
+  * \[answered\] `usg`
     * Depending on `@type`?
     * Q: Use nested `cit` instead?
       * `eng-pol` has e.g.: `<cit type="colloc">`
@@ -444,15 +455,35 @@ A: Content!
     * Q: Exclude information that can be safely derived from the corresponding source language's `gramGrp`?
   * `colloc`  -- probably yes
   * `note`
-  * Abbreviations
+    * Example: "Kleinbären {pl} (Procyonidae) (zoologische Familie) [zool.] :: procyonids (zoological family)"
+      * Suggestion: first two () become `<note>`s inside `entry/sense`, the last one a `<note>` inside
+        `<cit type="trans">`.
+  * \[answered\] Abbreviations
     * How?
   * inflected forms  // was 26)
     * Likely yes.
     * How?
-  * examples  // was 21)
+  * \[answered\] examples  // was 21)
     * (It's common to have an example for a headword, together with a translation.)
     * (Question is, what about examples particular to the translation.)
     * Likely realisation: `<cit type="trans"><quote /><cit type="example" /></cit>`
+
+* Answers
+  * Anything that is valid TEI is OK.
+  * abbreviations: `cit[@type="abbrev"]`
+  * examples: options:
+    * a) Even if particular to the translation, keep on the `<sense>` level.
+      * a.1) `<cit type="example"><quote xml:lang="SRCLANG" /><quote xml:lang="TGTLANG" /></cit>`
+      * a.2) `<cit type="example"><quote xml:lang="SRCLANG" /><cit type="trans" xml:lang="TGTLANG"><quote xml:lang="TGTLANG" /></cit></cit>`
+      * (There may be several more `quote` elements.)
+    * b) Add inside `<cit type="trans">`, next to the `<quote>` element.
+      * Translation in the source language may be added, within a nested `<cit type="trans">`, like in a.2).
+
+
+## 27) Singulare/plurale tantum
+* Such is a noun that only occurs in singular or plural form, respectively.
+* Q: How to encode?
+* Likely: `<num>pl</num><subc>no sg</subc>` (plurale tantum)
 
 
 [0]: https://dariah-eric.github.io/lexicalresources/pages/TEILex0/TEILex0.html#index.xml-body.1_div.7_div.1
