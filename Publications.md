@@ -16,4 +16,4 @@ Programming Languages and Compiler Construction Group. Advised by: Priv.-Doz. Dr
 
 - [presentation] Wójtowicz, Beata and Piotr Bański. 2009. “Swahili Lexicography in Poland: its history and immediate future”. Presentation given at the 6th World Congress of African Linguistics (WOCAL6), Köln.
 
-- [presentation] Bański, Piotr and Beata Wójtowicz. 2009. “Freedict: an Open Source repository of TEI-encoded bilingual dictionaries”. Presentation given at the 2009 Conference and Members’ Meeting of the TEI Consortium, Ann Arbor, MI.
+- [presentation] Bański, Piotr and Beata Wójtowicz. 2009. “[Freedict: an Open Source repository of TEI-encoded bilingual dictionaries](https://tei-c.org/Vault/MembersMeetings/2009/files/Banski+Wojtowicz-TEIMM-presentation.pdf)”. Presentation given at the 2009 Conference and Members’ Meeting of the TEI Consortium, Ann Arbor, MI.
