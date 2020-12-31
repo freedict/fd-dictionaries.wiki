@@ -1,4 +1,4 @@
-- Leichtfuß, Einhard. 2020. Translating the Ding dictionary to FreeDict TEI. Bachelor’s Thesis. Christian-Albrecht University of Kiel, 
+- Leichtfuß, Einhard. 2020. [Translating the Ding dictionary to FreeDict TEI](https://raw.githubusercontent.com/freedict/tools/master/importers/ding2tei/doc/thesis.pdf). Bachelor’s Thesis. Christian-Albrecht University of Kiel, 
 Programming Languages and Compiler Construction Group. Advised by: Priv.-Doz. Dr. Frank Huch. 2020-10-14
 
 - [seminar] Piotr Bański, "XML for Linguists" and "XML for Lexicographers" -- a two-part seminar taught at the Institute for Interdisciplinary Studies “Artes Liberales” (IBI AL) at the University of Warsaw, in November/December 2010.
