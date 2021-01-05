@@ -54,7 +54,7 @@ All other attributes are listed below.
 | name  			| Required | Explanation |
 | ----------------- | -------- | ------------- |
 | headwords         | yes      | number of headwords in the dictionary |
-| edition           | yes      | version number in the format release.major.minor, major and minor are optional, but must be separated by a dot |
+| edition           | yes      | version number in the format release.major.minor, major and minor are optional, but must be separated by a dot (see [semantic versioning](https://semver.org/) |
 | date              | yes      | date in the format year-month-day (year 4 digits, month 2 digits, day 2 digits) |
 | maintainer        | yes      | name of the maintainer or a String like "FreeDict - no maintainer assigned" |
 | maintainer email  | no       | email address of maintainer; might be escaped |
@@ -70,7 +70,7 @@ required attributes, listed in the table below.
 | name  			| Explanation                                           |
 | ----------------- | ----------------------------------------------------- |
 | platform          | target platform, e.g. dictd for a file intended for the dict server in a `.tar.xz` archive (try `make list-platforms` in a dictionary of your choice for an up-to-date list) |
-| version           | same format as `edition` of the Dictionary node, see [overview table](#dict_attributes) |
+| version           | same format as `edition` of the Dictionary node, see [overview table](#dict_attributes, is a [semantic version](https://semver.org/)) |
 | date              | same format as for the Dictionary node, see [overview table](#dict_attributes) |
 | size              | size of the download, in bytes                        |
 | size              | size of the download, in bytes                        |
