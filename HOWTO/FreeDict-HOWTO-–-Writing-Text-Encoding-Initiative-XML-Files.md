@@ -41,7 +41,7 @@ about the TEI header, a look into the
 Each XML document starts with the XML declaration. FreeDict dictionaries are
 encoded in XML and use the
 [UTF-8 encoding](https://en.wikipedia.org/wiki/UTF-8).
-If you do not know what UTF-8 is, we advice to check the editor settings and
+If you do not know what UTF-8 is, we advise you to check the editor settings and
 change the encoding from whatever setting to UTF-8. UTF-8 allows each viewer of
 the dictionary to read the entered characters, no matter which language the
 computer uses. For our dictionaries, the line XML declaration, placed at the
@@ -55,14 +55,14 @@ The next lines of the TEI dictionaries consist of the Document Type (Doctype):
     <?oxygen RNGSchema="freedict-P5.rng" type="xml"?>
     <!DOCTYPE TEI SYSTEM "freedict-P5.dtd">
 
-The Doctype configures parsing tools how to interpret TEI XML. For FreeDict, it
+The Doctype configures the way parsing tools interpret TEI XML. For FreeDict, it
 defines the structure of the document and defines the subset of TEI that we use.
 These lines rarely change for our dictionaries and can be safely copied from an
 existing dictionary.
 
 ### Header Elements
 
-In the following an XPath expression is given together with the explanation what this particular is meant for. If you don't know how XPath works, then imagine the text to be an XML tag name and the slash a symbol to represent a parent-child-relation. So for instance, `a/b` speaks of an element *b* contained in *a*, or in XML: `<a><b>...</b></a>`.
+In the following, an XPath expression is given ,together with the explanation of what this particular one is meant for. If you don't know how XPath works, then imagine the text to be an XML tag name and the slash a symbol to represent a parent-child-relation. So for instance, `a/b` speaks of an element *b* contained in *a*, or in XML: `<a><b>...</b></a>`.
 
 It is recommended to have a look at the [actual dictionaries](https://github.com/freedict/fd-dictionaries) to get a feeling for
 a complete TEI header.
@@ -95,14 +95,14 @@ feature requests. This may or may not be the same person as the author.
 
 #### `fileDesc/titleStmt/respStmt/name`
 
-Name and email address of the person carrying the responsibility named in ../resp, ie. the contents should follow the form `FirstName LastName <user@host>`.
+Name and email address of the person carrying the responsibility named in ../resp, i.e. the contents should follow the form `FirstName LastName <user@host>`.
 
 #### `fileDesc/editionStmt`
 
 This stanza must contain a tag called `edition`.
 This becomes the release version number. It is shown on the website and used in building filenames for releases. It is recommended to use only numbers and dots. Also, two levels of versioning should be enough, i.e. 0.1 is a good start.
 
-For automated imports, it is advisable to put in a version number like YYYY.MM.DD (year.month.day).
+For automated imports, it is advisable to use a version number such as YYYY.MM.DD (year.month.day).
 
 Example
 
@@ -114,7 +114,7 @@ Example
 
 This tag has to contain the approximate number of headwords, including the unit "headwords". It is put into 00-database-info. The headword count for the website is extracted from the .index file of the dictd database format.
 
-Ideally the headword count would be exact. If it cannot be exact, the size must be prepended with "about".
+Ideally the headword count should be exact. If it cannot be exact, the size must be prepended with "about".
 
 Example:
 
@@ -206,7 +206,9 @@ every dictionary and looks like this:
 
     <encodingDesc>
       <projectDesc>
-        <p>This dictionary comes to you through nice people making it available for free and for good. It is part of the FreeDict project, http://www.freedict.org. This project aims to make many translating dictionaries available for free. Your contributions are welcome!</p>
+        <p>This dictionary comes to you through nice people making it available for free and for good.</p>
+        <p>It is part of the FreeDict project, http://www.freedict.org.</p>
+        <p>This project aims to make many translating dictionaries available for free. Your contributions are welcome!</p>
       </projectDesc>
     </encodingDesc>
 
@@ -225,7 +227,7 @@ could be automatically generated using this information.
 #### `revisionDesc/change`
 
 Each version should have one `change`. The attribute `n` documents the version
-number to which a change corresponds to. Changes that lack the version number
+number to which a change corresponds. Changes that lack the version number
 will implicitly be counted towards its more recent versioned change.
 It is advised to use the `date` attribute in the ISO format format YYYY-MM-DD.
 Optionally the date can be documented in a subtag called `date`.
@@ -309,23 +311,23 @@ After formatting it might look as:
       "The dog is barking." = "Der Hund bellt."
       (Dogs bite as well.)
 
-Orth stands for the orthography (spelling) and is used as the headword of an
+*Orth* stands for the orthography (spelling) and is used as the headword of an
 entry. If multiple spellings exist, multiple orth elements can be used.
-The pron element contains the pronunciation of a word. This is optional and
+The *pron* element contains the pronunciation of a word. This is optional and
 generated automatically for a lot of languages by
 [eSpeak-NG](https://github.com/espeak-ng/espeak-ng).
 FreeDict uses the IPA (International Phonetic Alphabet), the symbols are also part of Unicode.
 
-In a gramGrp element, all grammatical information is grouped. You can give the part of speech (here n for noun), the gender and also the number (singular, plural) of the headword (Number is not given in this example). The values allowed for part-of-speech are prescribed in this document, so that one doesn't write n and the other one noun and the third one N or whatever. See [[Table 5.1|FreeDict_HOWTO_-_5#typology-pos]], “Part of Speech Typology (recommended contents of the pos element)”).
+In a *gramGrp* element, all grammatical information is grouped. You can give the part of speech (here n for noun), the gender and also the number (singular, plural) of the headword (Number is not given in this example). The values allowed for part-of-speech are prescribed in this document, so that one doesn't write n and the other one noun and the third one N or whatever. See [[Table 5.1|FreeDict_HOWTO_-_5#typology-pos]], “Part of Speech Typology (recommended contents of the pos element)”).
 
-Translations for headwords are specified in a `cit`element, containing a
+Translations for headwords are specified in a `cit` element, containing a
 `quote`. A `cit` element may contain multiple quotes, as may `sense` contain
-multiple `cit`'s. The `type="trans" marks a word as a translation, an example
+multiple `cit`'s. The `type="trans"` marks a word as a translation, an example
 serves as an example to the dictionary reader. As an exception, the `trans` type
 within an `example` counts as the translation of the example, not as the one of
 the headword.
 
-You can group the different senses of [homographs](https://en.wikipedia.org/wiki/Homograph) with sense. The numbering (given with the attribute n) is optional. Translations are given in the tr element. Multiple tr elements may be given. For each grammatical information is optional.
+You can group the different senses of [homographs](https://en.wikipedia.org/wiki/Homograph) with `sense`. The numbering (given with the attribute n) is optional. Translations are given in the `tr` element. Multiple tr elements may be given. For each, grammatical information is optional.
 With `usg` you can give examples of usage and optionally their translation.
 
 ### Entry with a definition as well as a translation and an example sentence
@@ -385,7 +387,7 @@ illus   illustration
 see     for loosely related entries
 ------- -------------------------
 
-Within the `xr` tag, you may also put in a short word like "compare" to plese
+Within the `xr` tag, you may also put in a short word like "compare" to please
 the eye of the human reader.
 
 The `ref` tag marks a reference to another entry. The target attribute is again
@@ -393,9 +395,9 @@ optional, but makes it 100 % clear to which headword you are linking to (useful
 for machine parsing). However, it is not mandatory and only the text within the
 `ref` tag is shown in the human-readable dictionary.
 
-The second, not fully shown entry shows how the label within the target
+The second, not fully shown, entry shows how the label within the target
 attribute of the `ref` tag has to be defined. Note that in the reference, the
-label must be preceeded with a has sign `#`.
+label must be preceded with a hash sign `#`.
 
 
 ### Entry with domain for translation
@@ -415,8 +417,7 @@ label must be preceeded with a has sign `#`.
       </sense>
     </entry>
 
-The TEI standard [lists a few example domains](http://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-usg.html) which we currently support. This by
-no means complete and can be extended over time.
+The TEI standard [lists a few example domains](http://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-usg.html) which we currently support. This is by no means complete and can be extended over time.
 
 ### Supported elements in entries (children of `Entry`)
 
@@ -425,9 +426,9 @@ no means complete and can be extended over time.
 | `form`    | groups `orth` and `pron` elements |
 | `orth`    | orthography; becomes a headword |
 | `pron`    | pronunciation; optional |
-| `gramGrp` | grouping of grammatical information like pos (part of speech), gen (gender) and num (number); `gramGrp` is optional, but recommended|
+| `gramGrp` | grouping of grammatical information like `pos` (part of speech), `gen` (gender) and `num` (number); `gramGrp` is optional, but recommended|
 | `sense`   | group senses (translations); can be numbered with the `n` attribute |
-| `usg`     | Usage hints. Suggested to use a type to further clarify the exact usage hint, see [the TEI standard on `usg`](https://tei-c.org/release/doc/tei-p5-doc/fr/html/ref-usg.html). |
+| `usg`     | Usage hints. Suggested to use a *type* to further clarify the exact usage hint, see [the TEI standard on `usg`](https://tei-c.org/release/doc/tei-p5-doc/fr/html/ref-usg.html). |
 | cit       | Groups information relating to a translation equivalent. A type needs to be given: "`type=trans"` for translations or `type="example"` for examples; additional grammatical information may be given as well and should be grouped again in a `gramGrp` element. |
 | def       |   contains a definition; is taken over verbatim; in a bilingual dictionary, grammatical particles sometimes cannot be translated, therefore a definition of their function is more appropriate |
 | xref      |  a cross reference (to a different headword or translation), see examples section |
@@ -471,7 +472,7 @@ When you write a dictionary for a language where no spellchecker wordlist exists
 
 #### Check sanity/completeness of entries
 
-Can help to spot entries without part of speech information or carrying editorial marks requesting clarification. Requires a supporting tool.
+Can help to spot entries without parts of speech information or carrying editorial marks requesting clarification. Requires a supporting tool.
 
 #### Report and fix bugs
 
@@ -479,7 +480,7 @@ This is a natural activity for Open Source Software.
 
 #### Grow the dictionary
 
-Provided there is a way to enter/submit new entries, the question arises from from where to get new entries or information to extend existing entries. This is a quite complex topic, so it might go into its own section one day when it has grown up (are there parallels to "How to grow a language" from Guy Steele?).
+Provided there is a way to enter/submit new entries, the question arises from where to get new entries or information to extend existing entries. This is a quite complex topic, so it might go into its own section one day when it has grown up (are there parallels to "How to grow a language" from Guy Steele?).
 
 Having a miss during word lookup creates a likely candidate to be added to the dictionary if the query was not misspelled. Usually the translation can be found in another dictionary (that is what I do when I have a miss). This combination of headword and translation can be added to the dictionary you want to grow.
 
@@ -489,7 +490,7 @@ Often, having parts can help get you going. Having wordlists of the headwords or
 
 Sometimes wordlists are quite easy to get. You can for example extract them from existing dictionaries or spellchecker databases. The tool index2wordlist.pl in the tools/testing directory can make a word list out of a dictd database index file. The aspell dump command can give you the wordlist of a database of the aspell spellchecker.
 
-For languages where you cannot reuse existing word lists, eg. when you are spearheading the development of the first-ever dictionary of a minority language, the situation is slightly more difficult.
+For languages where you cannot reuse existing word lists, e.g. when you are spearheading the development of the first-ever dictionary of a minority language, the situation is slightly more difficult.
 
 If electronic documents - preferably websites - in that language exist, you can use a Natural Language Processing technique that employs seed words as input. The seeds you have to give should be specific to your language, ie. they should not be used in other languages. Then you can identify the electronic documents containing those seeds. They are likely to be in your language. From the documents in your language you can extract additional words which you can reuse to find more documents in your language and more words in turn. In hypertexts you can exploit a locality feature of documents in a certain language: The links are likely to lead to documents in the same language. So you can get more words from there as well.
 
