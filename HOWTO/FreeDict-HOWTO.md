@@ -27,27 +27,13 @@ Table of Contents
     for inclusion into FreeDict, you can read now about the steps and
     background to get your dictionary into FreeDict.
 
-    -   [[7. FreeDict Build System|FreeDict-HOWTO-–-FreeDict-Build-System]]
-    -   [[8. Project Structure, VCS, Bugs And More|FreeDict-HOWTO-–-Project-Structure,-VCS,-Bugs-And-More]]
+    -   [[6. FreeDict Build System|FreeDict-HOWTO-–-FreeDict-Build-System]]
+    -   [[7. Project Structure, VCS, Bugs And More|FreeDict-HOWTO-–-Project-Structure,-VCS,-Bugs-And-More]]
 -   Part IV. Developer's toolkit
 
     This part discusses building, editing and maintaining translating dictionaries.
     The scripts and stylesheets mentioned in the following chapters can be found in the [tools Git repository](https://github.com/freedict/tools) of the FreeDict project.
 
-    -   [[9. Editing TEI XML|FreeDict-HOWTO-–-Editing-TEI-XML]]
-    -   [[10. Validating TEI Dictionaries|FreeDict-HOWTO-–-Validating-TEI-Dictionaries]]
-    -   [[11. Stylesheets|FreeDict-HOWTO-–-Stylesheets]]
-
-Epigram
--------
-
-The bait is the means to get the fish where you want it,
-catch the fish and you forget the bait.
-The snare is the means to get the rabbit where you want it,
-catch the rabbit and forget the snare.
-Words are the means to get the idea where you want it,
-catch on to the idea and you forget about the words.
-Where shall I find a man who forgets about words, and have a word with him?
-
-Chuang Tzu
-
+    -   [[8. Editing TEI XML|FreeDict-HOWTO-–-Editing-TEI-XML]]
+    -   [[9. Validating TEI Dictionaries|FreeDict-HOWTO-–-Validating-TEI-Dictionaries]]
+    -   [[10. Stylesheets|FreeDict-HOWTO-–-Stylesheets]]
