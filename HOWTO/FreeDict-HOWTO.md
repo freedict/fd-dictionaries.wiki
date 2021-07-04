@@ -20,7 +20,6 @@ Table of Contents
 -   Part II. Constructing a translating dictionary
     -   [[4. Writing a FreeDict Dictionary|FreeDict-HOWTO-–-Writing-A-FreeDict-Dictionary]]
     -   [[5. Writing Text Encoding Initiative XML Files|FreeDict-HOWTO-–-Writing-Text-Encoding-Initiative-XML-Files]]
-    -   [[6. Importing A Dictionary from the `.dict` Format|FreeDict-HOWTO-–-Importing-A-Dictionary-From-The-.dict-Format]]
 
 -   Part III. FreeDict Build System and Submitting New Dictionaries
 
