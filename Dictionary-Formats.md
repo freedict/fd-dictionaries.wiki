@@ -13,11 +13,10 @@ Formats for end users
 - Structure: indexed Headwords linked to a plaintext body
 - Used by: [Dict Clients](Dict Clients) and [Dict Servers](Dict Servers), [GoldenDict](GoldenDict.org), GNOME Dictionary
 
-### [Stardict](http://stardict-4.sourceforge.net/)
+### [StarDict](http://stardict-4.sourceforge.net/)
 -   Structure: see http://www.stardict.org/StarDictFileFormat
-    -   can support markup of entries, but plain text is default
--   Used by: [Stardict](http://qstardict.ylsoftware.com), [GoldenDict](GoldenDict.org), [QDict](https://play.google.com/store/apps/details?id=com.annie.dictionary&hl=en), [SDCV (command-line)](http://dushistov.github.io/sdcv/)
--   2017: seems inactive
+    -   Supports HTML, XDXF and plain text
+-   Used by: [StarDict](http://huzheng.org/stardict/), [GoldenDict](http://goldendict.org/), [GoldenDict by xiaoyifang](https://github.com/xiaoyifang/goldendict), [QStarDict](https://github.com/a-rodin/qstardict), [QDict](https://play.google.com/store/apps/details?id=com.annie.dictionary&hl=en), [SDCV (command-line)](http://dushistov.github.io/sdcv/)
 
 ### [Slob](https://github.com/itkach/slob)
 - Structure: Slob (sorted list of blobs) is a read-only, compressed data store with dictionary-like interface to look up content by text keys
