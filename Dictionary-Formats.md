@@ -16,7 +16,8 @@ Formats for end users
 ### [StarDict](http://stardict-4.sourceforge.net/)
 -   Structure: see http://www.stardict.org/StarDictFileFormat
     -   Supports HTML, XDXF and plain text
--   Used by: [StarDict](http://huzheng.org/stardict/), [GoldenDict](http://goldendict.org/), [GoldenDict by xiaoyifang](https://github.com/xiaoyifang/goldendict), [QStarDict](https://github.com/a-rodin/qstardict), [QDict](https://play.google.com/store/apps/details?id=com.annie.dictionary&hl=en), [SDCV (command-line)](http://dushistov.github.io/sdcv/)
+-   Used by: [StarDict](http://huzheng.org/stardict/), [GoldenDict](http://goldendict.org/), [GoldenDict by xiaoyifang](https://github.com/xiaoyifang/goldendict), [QStarDict](https://github.com/a-rodin/qstardict), [QDict](https://play.google.com/store/apps/details?id=com.annie.dictionary&hl=en) (Android), [SDCV](http://dushistov.github.io/sdcv/) (command-line)
+	- Also see [this list](https://github.com/ilius/pyglossary/blob/master/doc/p/stardict.md#dictionary-applicationstools).
 
 ### [Slob](https://github.com/itkach/slob)
 - Structure: Slob (sorted list of blobs) is a read-only, compressed data store with dictionary-like interface to look up content by text keys
