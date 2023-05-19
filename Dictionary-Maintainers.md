@@ -21,7 +21,7 @@ Get In Touch
 ------------
 
 If you are interested in maintaining a dictionary, you can have a look at
-[the list of maintainers](https://freedict.org/en/list.html) to find a dictionary that you
+[the list of maintainers](https://freedict.org/community/#active-dictionary-maintainers) to find a dictionary that you
 could potentially adopt.
 
 
