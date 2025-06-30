@@ -5,7 +5,7 @@ The dictionaries in FreeDict have a variety of sources, including external
 projects or manually written dictionaries.
 This page lists the tools that FreeDict uses to import the latest version of a
 dictionary. Please note that not all dictionaries are in the
-[fd-tools](https://github.com/freedict/fd-dictionaries) repository, generated
+[tools](https://github.com/freedict/tools) repository, generated
 ones are on <https://download.freedict.org/generated>.
 
 In most cases, dictionaries from external sources are encoded in their own
