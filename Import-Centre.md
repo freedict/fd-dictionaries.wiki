@@ -23,10 +23,6 @@ your explanations are too long.
 
 
 -   ding2tei: Haskell programm to import the DING eng-deu / deu-eng dictionary
--   hd2tei.pl - conversion of the "hd" format (which dictfmt also understands) into TEI format
--   JMdict`*.xsl`:
-    Style sheets to create dictionaries out of the JMdict project. The process
-    is documented
-    [here](https://github.com/freedict/fd-dictionaries/blob/master/tools/JMdict/README.md).
 
--   tab2tei.pl - conversion of tab delimited plain text file into TEI format
+-   `wikdict/import_wikdict.py`: import preformatted TEI dictionaries from the
+    WikDict project.
