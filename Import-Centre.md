@@ -13,9 +13,9 @@ format, requiring a specialised importer. Others use common formats.
 FreeDict's advantage is the common pivot format (TEI XML) from which we can
 export to any dictionary format, given we support the conversion from TEI.
 
-Please document importers here Include the used language, usage hints, the
+Please document importers here. Include the used language, usage hints, the
 location in the Git repository and other instructions. All importers are located
-below [`tools/`](https://github.com/freedict/fd-dictionaries/tree/master/tools).
+in [tools](https://github.com/freedict/tools) repository.
 Please create a separate wiki site, with an entry from here pointing to it, if
 your explanations are too long.
 
