@@ -1,12 +1,19 @@
 Import Centre
 =============
 
-The dictionaries in FreeDict have a variety of sources, including external
-projects or manually written dictionaries.
-This page lists the tools that FreeDict uses to import the latest version of a
-dictionary. Please note that not all dictionaries are in the
-[fd-dictionaries](https://github.com/freedict/fd-dictionaries) repository, generated
-ones are on <https://download.freedict.org/generated>.
+## Dictionary Sources
+
+The dictionaries in FreeDict have different sources:
+
+0.  *All* sources of releases are at <https://freedict.org/downloads>.
+1.  Hand-written dictionaries, found in the repository at
+    <https://github.com/freedict/fd-dictionaries>.
+2.  Automatically imported dictionaries.
+    Their sources are at <https://download.freedict.org/generated>.
+    Their importers are listed on this page below.
+
+
+## Importers
 
 In most cases, dictionaries from external sources are encoded in their own
 format, requiring a specialised importer. Others use common formats.
